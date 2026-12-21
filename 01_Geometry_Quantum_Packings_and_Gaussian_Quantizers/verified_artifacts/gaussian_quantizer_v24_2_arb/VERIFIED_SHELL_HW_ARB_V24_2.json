@@ -1,0 +1,82 @@
+{
+  "project": "God's Code v24.2 \u2014 Formal Flint/Arb Ball-Arithmetic Universal Lower-Bound Proof",
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "date_pt": "2026-12-21",
+  "label": "Computational benchmark \u2014 strictly local & secret",
+  "status": "CERTIFIED_PASS",
+  "total_elapsed_s": 39.40228056907654,
+  "results": {
+    "d8_K16": {
+      "name": "d8_K16",
+      "p_orig": 8,
+      "p_eff": 8,
+      "K": 16,
+      "library": "python-flint 0.9.0 (Flint/Arb ball arithmetic, dps=25)",
+      "gl_arb_lb": 0.5908,
+      "new_arb_certified_lb_lower": 0.5909769789789205,
+      "new_arb_certified_lb_5dec_floor": 0.59097,
+      "strict_arb_gain_lower": 0.0001769789789205886,
+      "piece_A_E_lam": "[5.81735953733422849898344 +/- 4.96e-24]",
+      "piece_B_3d_boxes": 290,
+      "piece_B_max_depth": 3,
+      "piece_B_min_margin_lower": 1.4517432356913547e-07,
+      "piece_C_1d_intervals": {
+        "left": 128,
+        "inside_I": 237,
+        "right": 112,
+        "total": 477
+      },
+      "piece_C_tail_r_ge_12_ub": 0.00010196455332068367,
+      "piece_C_sup_weff_ub": 0.06799832309622471,
+      "certificate_parameters": {
+        "a": "1.8092643178641514",
+        "z0_ref": "0.5499719541097439",
+        "c0": "0.0003630121956519352",
+        "c1": "0.002448746975863543",
+        "r_lo": "1.738",
+        "r_hi": "1.882",
+        "eta": "0.84",
+        "s_opt": "0.52",
+        "Ra": 1.0,
+        "Rb": 6.5
+      },
+      "elapsed_s": 14.353039741516113
+    },
+    "d16_K16": {
+      "name": "d16_K16",
+      "p_orig": 16,
+      "p_eff": 15,
+      "K": 16,
+      "library": "python-flint 0.9.0 (Flint/Arb ball arithmetic, dps=25)",
+      "gl_arb_lb": 0.77753,
+      "new_arb_certified_lb_lower": 0.7780230957073355,
+      "new_arb_certified_lb_5dec_floor": 0.77802,
+      "strict_arb_gain_lower": 0.0004930957073354939,
+      "piece_A_E_lam": "[12.81388668450084934029379 +/- 3.72e-24]",
+      "piece_B_3d_boxes": 329,
+      "piece_B_max_depth": 4,
+      "piece_B_min_margin_lower": 5.09895236533054e-07,
+      "piece_C_1d_intervals": {
+        "left": 79,
+        "inside_I": 262,
+        "right": 87,
+        "total": 428
+      },
+      "piece_C_tail_r_ge_12_ub": 0.0291907284195845,
+      "piece_C_sup_weff_ub": 0.0849236256134684,
+      "certificate_parameters": {
+        "a": "1.8866253808114566",
+        "z0_ref": "0.399757912657004",
+        "c0": "0.0014444323062386573",
+        "c1": "0.007007069232592595",
+        "r_lo": "1.745",
+        "r_hi": "2.035",
+        "eta": "0.82",
+        "s_opt": "0.54",
+        "Ra": 1.8,
+        "Rb": 7.5
+      },
+      "elapsed_s": 25.049218893051147
+    }
+  }
+}

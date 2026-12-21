@@ -1,0 +1,433 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "model_id": "095",
+  "tier": "calibration",
+  "name": "FISSION-YEAST-2008",
+  "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-095]__[var-9]__[in-1]__[FISSION-YEAST-2008]/model.bnet",
+  "sha256": "5aaf0fa649bb82064c17e3c9b2fc829067b05110d4031467ad3bee93fc24678b",
+  "n_nodes": 10,
+  "n_internal": 9,
+  "n_inputs": 1,
+  "gates_original": 182,
+  "gates_cse_v15_2": 76,
+  "cse_compression_ratio": 2.39,
+  "sat_fixed_points_count": 12,
+  "sat_fixed_points_exact_exhausted": true,
+  "sat_fp_time_s": 0.001,
+  "trap_spaces_count": 5,
+  "trap_space_time_s": 0.001,
+  "mean_fp_single_gene_robustness": 0.1111,
+  "fvs": {
+    "size": 5,
+    "nodes": [
+      "v_Cdc25",
+      "v_Rum1",
+      "v_Slp1",
+      "v_Ste9",
+      "v_Wee1_Mik1"
+    ],
+    "kernel_after_levy_low": 0,
+    "exact_proven": true
+  },
+  "fixed_points": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "cyclic_attractors": [
+    {
+      "period": 6,
+      "basin_hits": 1711,
+      "states": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "period": 3,
+      "basin_hits": 405,
+      "states": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "period": 3,
+      "basin_hits": 402,
+      "states": [
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "trap_spaces": [
+    {
+      "fixed": {
+        "v_Cdc2_Cdc13": 0,
+        "v_Cdc2_Cdc13_A": 0,
+        "v_PP": 0,
+        "v_Rum1": 1,
+        "v_SK": 0,
+        "v_Slp1": 0,
+        "v_Ste9": 0,
+        "v_Wee1_Mik1": 0,
+        "v_Start": 0
+      },
+      "n_fixed": 9,
+      "n_free": 1
+    },
+    {
+      "fixed": {
+        "v_Cdc2_Cdc13": 0,
+        "v_Cdc2_Cdc13_A": 0,
+        "v_PP": 0,
+        "v_Rum1": 1,
+        "v_SK": 0,
+        "v_Slp1": 0,
+        "v_Ste9": 0,
+        "v_Start": 0
+      },
+      "n_fixed": 8,
+      "n_free": 2
+    },
+    {
+      "fixed": {
+        "v_Cdc2_Cdc13": 0,
+        "v_Cdc2_Cdc13_A": 0,
+        "v_PP": 0,
+        "v_Rum1": 1,
+        "v_SK": 0,
+        "v_Slp1": 0,
+        "v_Ste9": 0,
+        "v_Wee1_Mik1": 1,
+        "v_Start": 0
+      },
+      "n_fixed": 9,
+      "n_free": 1
+    },
+    {
+      "fixed": {
+        "v_Cdc2_Cdc13": 0,
+        "v_Cdc2_Cdc13_A": 0,
+        "v_PP": 0,
+        "v_Rum1": 1,
+        "v_SK": 0,
+        "v_Slp1": 0,
+        "v_Wee1_Mik1": 1,
+        "v_Start": 0
+      },
+      "n_fixed": 8,
+      "n_free": 2
+    },
+    {
+      "fixed": {
+        "v_Cdc2_Cdc13": 0,
+        "v_Cdc2_Cdc13_A": 0,
+        "v_PP": 0,
+        "v_Rum1": 1,
+        "v_SK": 0,
+        "v_Slp1": 0,
+        "v_Ste9": 1,
+        "v_Wee1_Mik1": 1,
+        "v_Start": 0
+      },
+      "n_fixed": 9,
+      "n_free": 1
+    }
+  ],
+  "control_sets": [
+    {
+      "label": "G1_arrest_with_microenv",
+      "mode": "universal_internal_or_input",
+      "target": {
+        "v_SK": 0
+      },
+      "env_inputs": null,
+      "control": {
+        "v_Start": 0
+      },
+      "size": 1,
+      "exact_optimal": true
+    }
+  ],
+  "elapsed_s": 0.008
+}

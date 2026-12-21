@@ -1,0 +1,224 @@
+{
+  "n_lines": 69,
+  "dim": 5,
+  "elapsed_sec": 189.1,
+  "total_trials": 192,
+  "total_errors": 0,
+  "total_ties": 1,
+  "total_beats": 0,
+  "record_50d": "42.95939396256596872297248038443461706078495853296",
+  "record_float": 42.959393962565954,
+  "record_struct": {
+    "n_core": 67,
+    "n_sliders": 2,
+    "n_edges": 271,
+    "n_stressed": 259,
+    "kkt_resid": 9.471590178833367e-16
+  },
+  "best_overall": {
+    "stage": "L2A",
+    "move": "L_ZR_PLUS_HYDRAULIC",
+    "seed_tag": "record",
+    "file": "BEST_69LINES_5D_ZONE_REFINING.npy",
+    "mp50": {
+      "dps": 50,
+      "angle_deg": "42.959393962557589876012724968452784038782111379305",
+      "angle_float": 42.95939396255759,
+      "max_abs_cos": "0.73183685632030781035205376408287686788966891027865",
+      "max_abs_cos_float": 0.7318368563203078,
+      "gap_deg": -8.378846959755415e-12,
+      "strict_beat": false,
+      "exact_tie": true,
+      "max_norm_err": "1.63263e-16",
+      "worst_pair": [
+        36,
+        37
+      ]
+    },
+    "n_core": 67,
+    "n_sliders": 2,
+    "n_edges": 270,
+    "n_stressed": 259,
+    "kkt_resid": 6.540991706605048e-16
+  },
+  "by_move_overall": {
+    "L_ZR_SOLO_1PASS": {
+      "trials": 12,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.95938824810146,
+      "best_nonrec": 42.95938824810146,
+      "cores_seen": [
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    "L_ZR_SOLO_MULTIPASS": {
+      "trials": 12,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.95938904524575,
+      "best_nonrec": 42.95938904524575,
+      "cores_seen": [
+        65,
+        66,
+        67,
+        68
+      ]
+    },
+    "L_ZR_PLUS_PRY": {
+      "trials": 30,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.95939237722633,
+      "best_nonrec": 42.95939237722633,
+      "cores_seen": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    "L_ZR_PLUS_RING": {
+      "trials": 12,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.959370710210756,
+      "best_nonrec": 42.959370710210756,
+      "cores_seen": [
+        66,
+        67,
+        68
+      ]
+    },
+    "L_ZR_PLUS_HYDRAULIC": {
+      "trials": 54,
+      "ties": 1,
+      "beats": 0,
+      "best_ang": 42.95939396255757,
+      "best_nonrec": 42.959392377246644,
+      "cores_seen": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    "L_ZR_FROM_SCRATCH": {
+      "trials": 12,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.73684102393418,
+      "best_nonrec": 42.73684102393418,
+      "cores_seen": [
+        67,
+        68,
+        69
+      ]
+    },
+    "L_ZR_SLIDER_COUPLED_PRY_RING": {
+      "trials": 36,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.95939237723299,
+      "best_nonrec": 42.95939237723299,
+      "cores_seen": [
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    "L_ZR_SURGERY_RECRYSTAL": {
+      "trials": 24,
+      "ties": 0,
+      "beats": 0,
+      "best_ang": 42.95937072514732,
+      "best_nonrec": 42.95937072514732,
+      "cores_seen": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
+  },
+  "distinct_nonrec_count": 131,
+  "top5_distinct_non_record_cores": [
+    {
+      "stage": "L1A",
+      "move": "L_ZR_PLUS_HYDRAULIC",
+      "seed_tag": "bt316_nonrec",
+      "file": "L1A_0051_L_ZR_PLUS_HYDRAULIC_c67_42.95939238.npy",
+      "ang": 42.959392377246644,
+      "mp50_deg": "42.959392377246649497072626805587034996879897793192",
+      "gap_deg": -1.5853193192258999e-06,
+      "n_core": 67,
+      "n_sliders": 2,
+      "n_edges": 266,
+      "n_stressed": 259,
+      "kkt_resid": 3.5019730171281793e-16
+    },
+    {
+      "stage": "L2A",
+      "move": "L_ZR_PLUS_PRY",
+      "seed_tag": "bt316_nonrec",
+      "file": "L2A_0133_L_ZR_PLUS_PRY_c67_42.95938905.npy",
+      "ang": 42.95938904524965,
+      "mp50_deg": "42.959389045249666279514789482727593044847695713648",
+      "gap_deg": -4.917316302443458e-06,
+      "n_core": 67,
+      "n_sliders": 2,
+      "n_edges": 268,
+      "n_stressed": 259,
+      "kkt_resid": 1.3314002678121994e-16
+    },
+    {
+      "stage": "L1A",
+      "move": "L_ZR_PLUS_PRY",
+      "seed_tag": "bt316_best",
+      "file": "L1A_0032_L_ZR_PLUS_PRY_c67_42.95938651.npy",
+      "ang": 42.95938650731337,
+      "mp50_deg": "42.959386507313376551110178660842861966945448867023",
+      "gap_deg": -7.4552525921718625e-06,
+      "n_core": 67,
+      "n_sliders": 2,
+      "n_edges": 266,
+      "n_stressed": 259,
+      "kkt_resid": 5.984795992119984e-16
+    },
+    {
+      "stage": "L2A",
+      "move": "L_ZR_PLUS_PRY",
+      "seed_tag": "l1_nr1_c67",
+      "file": "L2A_0135_L_ZR_PLUS_PRY_c67_42.95937601.npy",
+      "ang": 42.959376010521886,
+      "mp50_deg": "42.959376010521884278387316797218909487864625645726",
+      "gap_deg": -1.7952044084444584e-05,
+      "n_core": 67,
+      "n_sliders": 2,
+      "n_edges": 269,
+      "n_stressed": 259,
+      "kkt_resid": 8.899673532847263e-16
+    },
+    {
+      "stage": "L2B",
+      "move": "L_ZR_SURGERY_RECRYSTAL",
+      "seed_tag": "l1_nr4_c67",
+      "file": "L2B_0161_L_ZR_SURGERY_RECRYSTAL_c66_42.95937073.npy",
+      "ang": 42.95937072514732,
+      "mp50_deg": "42.959370725147322703871266284099018035443243029226",
+      "gap_deg": -2.32374186460191e-05,
+      "n_core": 66,
+      "n_sliders": 3,
+      "n_edges": 276,
+      "n_stressed": 255,
+      "kkt_resid": 5.35162192338845e-16
+    }
+  ]
+}

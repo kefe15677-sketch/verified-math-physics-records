@@ -1,0 +1,22 @@
+{
+  "case": "LIVER",
+  "method": "fixed_nonconvex_deep",
+  "K": 7,
+  "total_beamlets": 458,
+  "elapsed_s": 31.870,
+  "feasible": true,
+  "clinical_obj_Gy": 18.0144530381,
+  "ptv_D95_Gy": 60.0000600000,
+  "max_dvh_viol": 0.0000000000,
+  "beams": [
+    {"id": 10, "gantry": 58, "couch": 0, "n_beamlets": 66},
+    {"id": 18, "gantry": 106, "couch": 0, "n_beamlets": 62},
+    {"id": 35, "gantry": 212, "couch": 0, "n_beamlets": 67},
+    {"id": 52, "gantry": 328, "couch": 0, "n_beamlets": 67},
+    {"id": 37, "gantry": 216, "couch": 32, "n_beamlets": 65},
+    {"id": 38, "gantry": 226, "couch": -13, "n_beamlets": 69},
+    {"id": 47, "gantry": 296, "couch": 17, "n_beamlets": 62}
+  ],
+  "dvh_vals": [60.0000600000, 1.9269485188, 5.8702300226, 14.4151930151, 1.9623875715, 4.9604796947, 0.0000000000, 0.0000000000],
+  "x_bin_path": "runs/liver7_craft_deep_x.bin"
+}

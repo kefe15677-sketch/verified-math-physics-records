@@ -1,0 +1,1164 @@
+[
+  {
+    "fname": "g001209.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl051000.mc",
+    "comments": "NAME: sg3dl051000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001209.zip",
+    "sha256": "070cb25bcb3ec83fe4df252b01f266f7fd8db5e17a3a62d0a751a07f4639158c",
+    "inner_file": "g001209.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002438.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl0510000.mc",
+    "comments": "NAME: sg3dl0510000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002438.zip",
+    "sha256": "214e42308e03907c49047cb9bf4bff36b1973022e2aff33146b078cfff109437",
+    "inner_file": "g002438.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000035.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl052000.mc",
+    "comments": "NAME: sg3dl052000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000035.zip",
+    "sha256": "92ce74cd5ba46ba94eb1d6c2c1f51e9139191b40107ea225b4d4e5ebedf11e03",
+    "inner_file": "g000035.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000693.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl053000.mc",
+    "comments": "NAME: sg3dl053000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000693.zip",
+    "sha256": "1d7341c2b2ab34bb050be6ed3ccb7bd9dd20a43fe25b9abb07f9aaf427ec5612",
+    "inner_file": "g000693.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000192.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl054000.mc",
+    "comments": "NAME: sg3dl054000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000192.zip",
+    "sha256": "b1784c0b240b95b239c6338e5fe3bfdbee13f8057de024a758664f3d39d6ca77",
+    "inner_file": "g000192.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g001996.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl055000.mc",
+    "comments": "NAME: sg3dl055000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001996.zip",
+    "sha256": "579055ce3bf608449f52a3143c4554b33e7750bed4e6df240e69ba71875f1c82",
+    "inner_file": "g001996.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002038.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl056000.mc",
+    "comments": "NAME: sg3dl056000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002038.zip",
+    "sha256": "eb7dc8a39e2cd87fc07da75b40eee63149d79146eef1ffd2db5b3c23bd844941",
+    "inner_file": "g002038.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002691.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl057000.mc",
+    "comments": "NAME: sg3dl057000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002691.zip",
+    "sha256": "09224baddb0a9599f3d5d78ecd3abd1b04324a227f00267a19a2438b20ffb7c4",
+    "inner_file": "g002691.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002902.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl058000.mc",
+    "comments": "NAME: sg3dl058000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002902.zip",
+    "sha256": "9fcb1216b1b86f354be7deb64965003774ef10f1ee6c9b5276819592408f399c",
+    "inner_file": "g002902.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g001202.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "sg3dl059000.mc",
+    "comments": "NAME: sg3dl059000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001202.zip",
+    "sha256": "44da299bbff177b62d22028f44313203e9ded26d6eb9f65dadae9a1cfdf526a8",
+    "inner_file": "g001202.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002720.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "t3g5_5555",
+    "comments": "NAME: t3g5_5555 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002720.zip",
+    "sha256": "92199c06cbcbd5c1945cdddc822df4344a2bdcf41b856c80ef5eb1c51dde125b",
+    "inner_file": "g002720.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 373,
+    "w_min": -294541.0,
+    "w_max": 290339.0,
+    "sum_w": 436352.0,
+    "sample_weights": [
+      -294541.0,
+      -263337.0,
+      -247395.0,
+      -242913.0,
+      -241468.0,
+      -232309.0
+    ]
+  },
+  {
+    "fname": "g002703.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "t3g5_6666",
+    "comments": "NAME: t3g5_6666 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002703.zip",
+    "sha256": "22001cac73c33814a0aa9d12cae60780bd89e7972e4facc9b8dba0bbcf6006b1",
+    "inner_file": "g002703.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 374,
+    "w_min": -240195.0,
+    "w_max": 268055.0,
+    "sum_w": 2765704.0,
+    "sample_weights": [
+      -240195.0,
+      -239344.0,
+      -223915.0,
+      -221799.0,
+      -221601.0,
+      -218136.0
+    ]
+  },
+  {
+    "fname": "g000395.zip",
+    "L": 5,
+    "n": 125,
+    "m": 375,
+    "name": "t3g5_7777",
+    "comments": "NAME: t3g5_7777 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000395.zip",
+    "sha256": "1f236bc10a661d7819a8d921dac21fbe64cc68babf4ac3e021153c9290a49eb0",
+    "inner_file": "g000395.txt",
+    "n_parsed": 125,
+    "m_parsed": 375,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 375,
+    "w_min": -238936.0,
+    "w_max": 375001.0,
+    "sum_w": 2271739.0,
+    "sample_weights": [
+      -238936.0,
+      -229637.0,
+      -220733.0,
+      -215480.0,
+      -202835.0,
+      -200435.0
+    ]
+  },
+  {
+    "fname": "g002136.zip",
+    "L": 6,
+    "n": 216,
+    "m": 648,
+    "name": "t3g6_5555",
+    "comments": "NAME: t3g6_5555 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002136.zip",
+    "sha256": "dd833e28a60c21d5c0259e94c02db318d09d80188e2b09f96b5ffc6379809047",
+    "inner_file": "g002136.txt",
+    "n_parsed": 216,
+    "m_parsed": 648,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 646,
+    "w_min": -294541.0,
+    "w_max": 308059.0,
+    "sum_w": -1976293.0,
+    "sample_weights": [
+      -294541.0,
+      -277003.0,
+      -263337.0,
+      -247395.0,
+      -244492.0,
+      -243277.0
+    ]
+  },
+  {
+    "fname": "g001368.zip",
+    "L": 6,
+    "n": 216,
+    "m": 648,
+    "name": "t3g6_6666",
+    "comments": "NAME: t3g6_6666 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001368.zip",
+    "sha256": "0f10334d343cd9578c7fb996ab13a0dec20f106d66bcee383a86fada9e170b41",
+    "inner_file": "g001368.txt",
+    "n_parsed": 216,
+    "m_parsed": 648,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 647,
+    "w_min": -265601.0,
+    "w_max": 271240.0,
+    "sum_w": 5836934.0,
+    "sample_weights": [
+      -265601.0,
+      -253764.0,
+      -240195.0,
+      -239344.0,
+      -236230.0,
+      -235334.0
+    ]
+  },
+  {
+    "fname": "g001990.zip",
+    "L": 6,
+    "n": 216,
+    "m": 648,
+    "name": "t3g6_7777",
+    "comments": "NAME: t3g6_7777 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001990.zip",
+    "sha256": "cd4784255f3f318efb276e589e0ffccd9f4a2dbedde8f6ef4223cc116cf7e607",
+    "inner_file": "g001990.txt",
+    "n_parsed": 216,
+    "m_parsed": 648,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 647,
+    "w_min": -288410.0,
+    "w_max": 375001.0,
+    "sum_w": 2901739.0,
+    "sample_weights": [
+      -288410.0,
+      -247819.0,
+      -238936.0,
+      -238649.0,
+      -229637.0,
+      -220733.0
+    ]
+  },
+  {
+    "fname": "g001071.zip",
+    "L": 7,
+    "n": 343,
+    "m": 1029,
+    "name": "t3g7_5555",
+    "comments": "NAME: t3g7_5555 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001071.zip",
+    "sha256": "66dfee4e33492bbb7a071faa232678d520dc7acb5b26e1031a481c461c6a654c",
+    "inner_file": "g001071.txt",
+    "n_parsed": 343,
+    "m_parsed": 1029,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 1025,
+    "w_min": -294541.0,
+    "w_max": 308059.0,
+    "sum_w": 73324.0,
+    "sample_weights": [
+      -294541.0,
+      -277003.0,
+      -263337.0,
+      -258418.0,
+      -247395.0,
+      -244492.0
+    ]
+  },
+  {
+    "fname": "g000335.zip",
+    "L": 7,
+    "n": 343,
+    "m": 1029,
+    "name": "t3g7_6666",
+    "comments": "NAME: t3g7_6666 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000335.zip",
+    "sha256": "0f5d9038cccd936a0750b8629e3e7306783d1bbc2994e88396ccd88fc148fd1b",
+    "inner_file": "g000335.txt",
+    "n_parsed": 343,
+    "m_parsed": 1029,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 1028,
+    "w_min": -271149.0,
+    "w_max": 315291.0,
+    "sum_w": 8233429.0,
+    "sample_weights": [
+      -271149.0,
+      -265601.0,
+      -262439.0,
+      -253764.0,
+      -244428.0,
+      -240195.0
+    ]
+  },
+  {
+    "fname": "g001176.zip",
+    "L": 7,
+    "n": 343,
+    "m": 1029,
+    "name": "t3g7_7777",
+    "comments": "NAME: t3g7_7777 || COMMENT: biqmac_all/biq/beasley data set",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001176.zip",
+    "sha256": "eef5443ab4f7f15b63422afb1d63114850700d4620ab655e8207bc0adc1dc5fe",
+    "inner_file": "g001176.txt",
+    "n_parsed": 343,
+    "m_parsed": 1029,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 1026,
+    "w_min": -298103.0,
+    "w_max": 375001.0,
+    "sum_w": 1657209.0,
+    "sample_weights": [
+      -298103.0,
+      -288410.0,
+      -273636.0,
+      -247819.0,
+      -238936.0,
+      -238649.0
+    ]
+  },
+  {
+    "fname": "g000942.zip",
+    "L": 8,
+    "n": 512,
+    "m": 1536,
+    "name": "Torus_3_8_50",
+    "comments": "NAME: Torus_3_8_50 || COMMENT: From Dimacs 7",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000942.zip",
+    "sha256": "0170cdc869afa9a5f51e0e37b631318e4066ea5e78d878e40498b70808a9ee66",
+    "inner_file": "g000942.txt",
+    "n_parsed": 512,
+    "m_parsed": 1536,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000144.zip",
+    "L": 8,
+    "n": 512,
+    "m": 1536,
+    "name": "Torusg_3_8",
+    "comments": "NAME: Torusg_3_8 || COMMENT: From Dimacs 7",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000144.zip",
+    "sha256": "d83fff19f6e87996998b492402f8e166374b534f0ee08403eeecce51aedb3837",
+    "inner_file": "g000144.txt",
+    "n_parsed": 512,
+    "m_parsed": 1536,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 1531,
+    "w_min": -327032.0,
+    "w_max": 308059.0,
+    "sum_w": -2605128.0,
+    "sample_weights": [
+      -327032.0,
+      -321428.0,
+      -300736.0,
+      -294541.0,
+      -277003.0,
+      -263337.0
+    ]
+  },
+  {
+    "fname": "g002388.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl101000.mc",
+    "comments": "NAME: sg3dl101000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002388.zip",
+    "sha256": "7903e54a22218cb4d8ac6eab23805306eff14448e35aafce83b88187e04e83ce",
+    "inner_file": "g002388.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g003185.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl1010000.mc",
+    "comments": "NAME: sg3dl1010000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g003185.zip",
+    "sha256": "60f06530481094bdb002489b80f837c31d1166f4bcca7073b18121ce19ad83e3",
+    "inner_file": "g003185.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g001715.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl102000.mc",
+    "comments": "NAME: sg3dl102000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001715.zip",
+    "sha256": "d547654f349e7a65d622281b0a3d556b35859f21fd38a93c7e2f1fa6869a879d",
+    "inner_file": "g001715.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002646.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl103000.mc",
+    "comments": "NAME: sg3dl103000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002646.zip",
+    "sha256": "30646eef5c9789d7b5bf805609790099008a84aee1dd1c15d323f7eb9fda9b7c",
+    "inner_file": "g002646.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002626.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl104000.mc",
+    "comments": "NAME: sg3dl104000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002626.zip",
+    "sha256": "14892c0a1da84fe7cf5783bdfc33f30b9a5b41922bc37f7459b70bc2ae419b2f",
+    "inner_file": "g002626.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g003014.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl105000.mc",
+    "comments": "NAME: sg3dl105000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g003014.zip",
+    "sha256": "272fd9eb13927977a63f3212dff7e37abcb433d185bad3bedfa7befc14d17fa8",
+    "inner_file": "g003014.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002487.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl106000.mc",
+    "comments": "NAME: sg3dl106000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002487.zip",
+    "sha256": "071dbbd55aadb056215b983a89d5231e09c2c87ae5480db7ef42e0bde491b686",
+    "inner_file": "g002487.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000707.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl107000.mc",
+    "comments": "NAME: sg3dl107000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000707.zip",
+    "sha256": "fd10ce170c0c68a04efb418297e45ae3d2b3b3d89a086b67a0bf5bbd52c4e775",
+    "inner_file": "g000707.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g003171.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl108000.mc",
+    "comments": "NAME: sg3dl108000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g003171.zip",
+    "sha256": "e81508b5ae978dd97b56929f83ce84a8eba03cefa3716301cc2fba422c9911f5",
+    "inner_file": "g003171.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000090.zip",
+    "L": 10,
+    "n": 1000,
+    "m": 3000,
+    "name": "sg3dl109000.mc",
+    "comments": "NAME: sg3dl109000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000090.zip",
+    "sha256": "4abd5fb37f0562e56edb5c303573540b3379e85aa48966c46508be8f7e33076d",
+    "inner_file": "g000090.txt",
+    "n_parsed": 1000,
+    "m_parsed": 3000,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002878.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl141000.mc",
+    "comments": "NAME: sg3dl141000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002878.zip",
+    "sha256": "479be8799da4895066b85d17e72fb1288f2952bd38ea958d236f4259ab82c422",
+    "inner_file": "g002878.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002192.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl1410000.mc",
+    "comments": "NAME: sg3dl1410000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002192.zip",
+    "sha256": "c5f6d08279efb34a380ddf9945f19cf35e5f8d3e506c87ddc1b8155ee9c91901",
+    "inner_file": "g002192.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000201.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl142000.mc",
+    "comments": "NAME: sg3dl142000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000201.zip",
+    "sha256": "1841a93c956023bdfe15ab39cc1afa859d71a617bcf5e8b2fb5570814b748c14",
+    "inner_file": "g000201.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g003176.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl143000.mc",
+    "comments": "NAME: sg3dl143000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g003176.zip",
+    "sha256": "2634339ddafbdad272c76651ebb37af985ac623afb69a1f6d85d13a53c8e4fe2",
+    "inner_file": "g003176.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g003144.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl144000.mc",
+    "comments": "NAME: sg3dl144000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g003144.zip",
+    "sha256": "559af18476055631d27f5bb975e0e71ee630a9241d64bcd25faed3ea41295a1b",
+    "inner_file": "g003144.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g001766.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl145000.mc",
+    "comments": "NAME: sg3dl145000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001766.zip",
+    "sha256": "ac29a1c497b151108f72aba586778b0f54da8ef4aa9273780de7cf78962a00af",
+    "inner_file": "g001766.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g001927.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl146000.mc",
+    "comments": "NAME: sg3dl146000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g001927.zip",
+    "sha256": "127b511d7f9e4c71668427be26640ebd4807bb96364f228f09c17434f121e244",
+    "inner_file": "g001927.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000949.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl147000.mc",
+    "comments": "NAME: sg3dl147000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000949.zip",
+    "sha256": "d0b111570782d32a69e0425182f56d135137398339734b95dd03b00facd33e16",
+    "inner_file": "g000949.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002893.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl148000.mc",
+    "comments": "NAME: sg3dl148000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002893.zip",
+    "sha256": "2d4dd9e70962db3ff5626c2e5baaa4f585245e5a56522d5e6305f4bab9b9e065",
+    "inner_file": "g002893.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g002507.zip",
+    "L": 14,
+    "n": 2744,
+    "m": 8232,
+    "name": "sg3dl149000.mc",
+    "comments": "NAME: sg3dl149000.mc || COMMENT: this set contains 30 instances described in festa et al (2002). the first 10 are small size instances with an average of 128 vertices and 300 edges, the second 10 are medium size graphs with 1000 vertices and density equal to 0.6% and the last 10 are large-size instances with 2744 vertices and density equal to 0.22%. the weights are either -1,0,1.",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g002507.zip",
+    "sha256": "d1d44ce1b86346aba5b230b61a53d14c1e71676e21bfcf5787eadf4eafacb713",
+    "inner_file": "g002507.txt",
+    "n_parsed": 2744,
+    "m_parsed": 8232,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 0.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000474.zip",
+    "L": 15,
+    "n": 3375,
+    "m": 10125,
+    "name": "Torus_3_15_50",
+    "comments": "NAME: Torus_3_15_50 || COMMENT: From Dimacs 7",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000474.zip",
+    "sha256": "2971798f7338fb446ebdc408b126e0050eb8edf07e61891137105c2c748e83f2",
+    "inner_file": "g000474.txt",
+    "n_parsed": 3375,
+    "m_parsed": 10125,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 2,
+    "w_min": -1.0,
+    "w_max": 1.0,
+    "sum_w": 1.0,
+    "sample_weights": [
+      -1.0,
+      1.0
+    ]
+  },
+  {
+    "fname": "g000770.zip",
+    "L": 15,
+    "n": 3375,
+    "m": 10125,
+    "name": "Torusg_3_15",
+    "comments": "NAME: Torusg_3_15 || COMMENT: From Dimacs 7",
+    "url": "https://mqlibinstances.s3.amazonaws.com/g000770.zip",
+    "sha256": "d239b87efe12ad5f73ccf13cefdf29f552baa2b9425d5fe9301df5fa9fdcfb9a",
+    "inner_file": "g000770.txt",
+    "n_parsed": 3375,
+    "m_parsed": 10125,
+    "degrees": [
+      6
+    ],
+    "std_cubic_torus_indexing": true,
+    "is_integer_weights": true,
+    "n_unique_weights": 9997,
+    "w_min": -372602.0,
+    "w_max": 375700.0,
+    "sum_w": -5352809.0,
+    "sample_weights": [
+      -372602.0,
+      -349485.0,
+      -346280.0,
+      -327032.0,
+      -321432.0,
+      -321428.0
+    ]
+  }
+]

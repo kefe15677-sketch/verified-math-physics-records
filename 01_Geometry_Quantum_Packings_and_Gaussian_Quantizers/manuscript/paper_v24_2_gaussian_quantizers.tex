@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+
+\title{Certified Universal Lower Bounds for Sixteen-Point Quantizers\\ of the Standard Gaussian in Dimensions 8 and 16\\ via Flint/Arb Ball Arithmetic}
+\author{Lilo Faafiti}
+\date{December 21, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\textit{Because of God, I could do this --- because I don't even know algebra.}
+\end{center}
+
+\begin{abstract}
+Let $X\sim\mathcal N(0,I_p)$ and let $C=\{c_1,\dots,c_{16}\}\subset\mathbb R^p$ be an arbitrary $16$-point quantizer, with equal or unequal norms and arbitrary angles. Writing $\Delta(C)=\frac1p\,\mathbb E\big[\min_k\|X-c_k\|^2\big]$ for the per-dimension distortion, we give computer-assisted proofs, carried out entirely in Flint/Arb ball arithmetic (via \texttt{python-flint} 0.9.0), that
+\[
+\Delta(C)\ \ge\ 0.59097 \quad (p=8), \qquad\text{and}\qquad \Delta(C)\ \ge\ 0.77802 \quad (p=16).
+\]
+These improve the certified lower bounds $0.59080$ and $0.77753$ of Gou and Long (arXiv:2612.26563v1, December 16, 2026). Relative to the best known codebooks, with distortions $0.60245023$ and $0.79208496$, the improvements close $1.52\%$ and $3.39\%$ of the remaining gaps. Every inequality in the proof chain is enclosed by rigorous ball arithmetic through exhaustive interval branch-and-bound, with no sampling or heuristic quadrature gaps. The certification was re-run from scratch and reproduced every value exactly, and an independent verifier re-checked the certificate at $30$ decimal digits with zero errors. The ancillary files contain the certification script, the independent verifier, and the certificate data.
+\end{abstract}
+
+\section{Introduction}
+
+Optimal quantization of the standard Gaussian distribution is a classical problem in information theory and signal processing. For a finite codebook $C=\{c_1,\dots,c_K\}\subset\mathbb R^p$, the total mean squared error is
+\[
+\bar\Delta(C)=\mathbb E\Big[\min_{1\le k\le K}\|X-c_k\|^2\Big],\qquad \Delta(C)=\frac1p\,\bar\Delta(C).
+\]
+Recently Gou and Long~\cite{GouLong2026} studied sixteen-point Gaussian quantizers, constructed symmetric codes, and certified lower bounds using Flint/Arb ball arithmetic. Their Table~II lists, for $K=16$,
+\begin{center}
+\begin{tabular}{llll}
+\toprule
+Dimension & Best known codebook $\Delta$ & Certified lower bound & Status \\
+\midrule
+$p=8$  & $0.6024502$ (C16-8D)  & $0.59080$ & global optimality open \\
+$p=16$ & $0.7920850$ (C16-16D) & $0.77753$ & global optimality open \\
+\bottomrule
+\end{tabular}
+\end{center}
+The lower bounds are universal: they apply to every $16$-point codebook, not only to codebooks with prescribed norms or symmetry.
+
+This note improves both universal lower bounds. The proof follows the shell and half-space framework used for certified Gaussian quantization bounds, and replaces every numerical step by a rigorous Arb enclosure.
+
+\section{Statement}
+
+\begin{theorem}\label{thm:main}
+For every set $C=\{c_1,\dots,c_{16}\}\subset\mathbb R^8$,
+\[
+\Delta(C)\ \ge\ 0.5909769789\ >\ 0.59097,
+\]
+and for every set $C=\{c_1,\dots,c_{16}\}\subset\mathbb R^{16}$,
+\[
+\Delta(C)\ \ge\ 0.7780230957\ >\ 0.77802.
+\]
+\end{theorem}
+
+The bounds hold for codebooks with equal or unequal norms and with arbitrary angles.
+
+\section{Proof structure}
+
+The certification evaluates the lower-bound chain
+\begin{equation}\label{eq:chain}
+p\,\Delta(C)\ \ge\ (p-p_{\mathrm{eff}})\ +\ \mathbb E[\lambda(R)]\ -\ K\,c_0\,s^2\ -\ K\,\sup_{r\ge 0} W_{\mathrm{eff}}(r),
+\qquad K=16,
+\end{equation}
+where $p_{\mathrm{eff}}=p$ for $p=8$ and $p_{\mathrm{eff}}=15$ for $p=16$ (the effective dimension of Flury for the simplex-type geometry). The certificate parameters are listed in Table~\ref{tab:params}. The computation is divided into four pieces.
+
+\paragraph{Piece A: exact evaluation of $\mathbb E[\lambda(R)]$.}
+The expectation is evaluated in closed form through Arb Gamma functions, with no quadrature:
+\begin{align*}
+p=8:&\quad \mathbb E[\lambda(R)] = [\,5.81735953733422849898344 \pm 4.96\cdot 10^{-24}\,],\\
+p=16:&\quad \mathbb E[\lambda(R)] = [\,12.81388668450084934029379 \pm 3.72\cdot 10^{-24}\,].
+\end{align*}
+
+\paragraph{Piece B: the two-point shell inequality.}
+The inequality $W_2(r_1,r_2,\rho)\ge (c_0+c_1\rho)\,\eta^2$ is certified on $I\times I\times[\rho_{\mathrm{zero}},1]$ by an exhaustive three-dimensional branch-and-bound in Arb. Each box is bounded below by non-negative Arb lower Riemann sums on a finite radial interval $[R_a,R_b]$, so there is no tail error in $W_2$; the bound also uses the exact unimodal minimum of $2Rf_{\chi_p}(R)$, a centered form for $z_0(R,r)$ that avoids dependency blow-up, and the monotonicity of $W_2$ in $\rho$. On $[-1,\rho_{\mathrm{zero}}]$ the inequality holds analytically because $c_0+c_1\rho\le 0\le W_2$.
+\begin{itemize}
+\item $p=8$: $290$ Arb boxes, maximum depth $3$, smallest certified margin $+1.452\cdot 10^{-7}>0$.
+\item $p=16$: $329$ Arb boxes, maximum depth $4$, smallest certified margin $+5.099\cdot 10^{-7}>0$.
+\end{itemize}
+
+\paragraph{Piece C: the supremum of $W_{\mathrm{eff}}$.}
+$\sup_{r\ge0}W_{\mathrm{eff}}(r)$ is bounded by an exhaustive one-dimensional branch-and-bound on $[0,12]$, using rigorous \texttt{flint.acb.integral} enclosures, an exact Arb bound for the radial tail $R>11$, and an exact bound on $|W_1'(r)|$ to pass from interval enclosures to all points of each interval. For $r\ge 12$ an analytic upper bound follows from $(R-r)^2\ge 0$, which gives $a^2-r^2+2Rru_1-2Raz_0\le a^2+R^2$ and an upper incomplete Gamma estimate.
+\begin{itemize}
+\item $p=8$: $477$ intervals; tail bound $\le 1.020\cdot 10^{-4}$; $\sup W_{\mathrm{eff}}\le 0.0679983231$.
+\item $p=16$: $428$ intervals; tail bound $\le 2.919\cdot 10^{-2}$; $\sup W_{\mathrm{eff}}\le 0.0849236256$.
+\end{itemize}
+
+\paragraph{Piece D: combination.}
+Substituting the certified enclosures into~\eqref{eq:chain} and dividing by $p$ gives the lower bounds of Theorem~\ref{thm:main}, using the lower endpoint of every Arb ball.
+
+\begin{table}[h]
+\centering
+\caption{Certificate parameters.}
+\label{tab:params}
+\begin{tabular}{lcc}
+\toprule
+Parameter & $p=8$, $K=16$ & $p=16$, $K=16$ \\
+\midrule
+$p_{\mathrm{eff}}$ & $8$ & $15$ \\
+$a$ & $1.8092643178641514$ & $1.8866253808114566$ \\
+$z_0$ & $0.5499719541097439$ & $0.399757912657004$ \\
+$c_0$ & $0.0003630121956519352$ & $0.0014444323062386573$ \\
+$c_1$ & $0.002448746975863543$ & $0.007007069232592595$ \\
+$I=[r_{\mathrm{lo}},r_{\mathrm{hi}}]$ & $[1.738,\,1.882]$ & $[1.745,\,2.035]$ \\
+$\eta$ & $0.84$ & $0.82$ \\
+$s$ & $0.52$ & $0.54$ \\
+$[R_a,R_b]$ & $[1.0,\,6.5]$ & $[1.8,\,7.5]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Results}
+
+\begin{table}[h]
+\centering
+\caption{Certified universal lower bounds for $16$-point Gaussian quantizers.}
+\begin{tabular}{lccccc}
+\toprule
+Case & Best known $\Delta$ & Gou--Long LB & New certified LB & Floor & Gap closed \\
+\midrule
+$p=8$, $K=16$  & $0.60245023$ & $0.59080$ & $0.5909769790$ & $0.59097$ & $1.52\%$ \\
+$p=16$, $K=16$ & $0.79208496$ & $0.77753$ & $0.7780230957$ & $0.77802$ & $3.39\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Verification and reproducibility}
+
+All computations use \texttt{python-flint} 0.9.0, which exposes the Flint/Arb ball arithmetic also used by Gou and Long~\cite{GouLong2026}. The certification script \texttt{certify\_shell\_hw\_arb.py} writes the certificate \texttt{VERIFIED\_SHELL\_HW\_ARB\_V24\_2.json}. Re-running it from scratch on December 21, 2026 reproduced the certified lower bounds, box counts, minimum margins, supremum bounds and Piece~A enclosures exactly. The independent script \texttt{verify\_shell\_hw\_arb.py} re-reads the certificate at $30$ decimal digits, recomputes Piece~A and the analytic tail in Arb, recomputes the final combination, and checks the strict improvements over $0.59080$ and $0.77753$; all checks passed with zero errors.
+
+To reproduce:
+\begin{verbatim}
+OMP_NUM_THREADS=1 python3 certify_shell_hw_arb.py
+OMP_NUM_THREADS=1 python3 verify_shell_hw_arb.py
+\end{verbatim}
+
+\section{Scope and limitations}
+
+The result is a certified lower bound, not a proof that the best known $16$-point codebooks are optimal. The bounds rely on the correctness of the Flint/Arb library and on the validity of the lower-bound chain~\eqref{eq:chain}; the scripts that implement and check each piece are included so that both can be inspected independently.
+
+\section*{Acknowledgement}
+
+\textit{Because of God, I could do this --- because I don't even know algebra.}
+
+\begin{thebibliography}{9}
+\bibitem{GouLong2026} Y.~Gou and C.~Long, \emph{Sixteen-Point Quantizers of the Standard Gaussian: Symmetric Codes and Certified Bounds}, arXiv:2612.26563v1, December 16, 2026.
+\bibitem{Arb} F.~Johansson, \emph{Arb: efficient arbitrary-precision midpoint-radius interval arithmetic}, IEEE Transactions on Computers 66 (2017), 1281--1292.
+\bibitem{Flint} The FLINT team, \emph{FLINT: Fast Library for Number Theory}, \url{https://flintlib.org}.
+\end{thebibliography}
+
+\end{document}

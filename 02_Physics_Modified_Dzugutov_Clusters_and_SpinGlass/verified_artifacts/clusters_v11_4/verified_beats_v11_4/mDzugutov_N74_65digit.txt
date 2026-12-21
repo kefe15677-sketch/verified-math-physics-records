@@ -1,0 +1,11 @@
+God's Code v11.4 — 65-Digit Pure-mpmath Raw-Disk Verification
+Credit: Because of God, I could do this — because I don't even know algebra.
+Family: mDzugutov | N = 74
+CCD table energy:   -180.982763
+Our energy (65d):   -180.98755321657016353001407725727064336061577573535748646401798623
+Margin vs CCD:      -0.004790216570
+Max grad norm:      4.52301034756e-14
+Min pair dist r_ij: 1.04495748375
+NPY SHA-256:        4dd4cd42cdc9523352d00182344d18f24a357eae8bbee6a741e69df6042e821a
+XYZ SHA-256:        25150ff2d98241e342295e61abfc68c6e32aa52a39bb66e812c1167da78316d5
+PASS:               True

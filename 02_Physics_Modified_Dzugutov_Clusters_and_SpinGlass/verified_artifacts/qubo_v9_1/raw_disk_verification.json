@@ -1,0 +1,11 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "verified_utc": "2026-12-21T03:34:40Z",
+  "total_npz_checked": 163,
+  "verified_ok": 163,
+  "errors_count": 0,
+  "errors": [],
+  "max_abs_maxcut_err": 5.238689482212067e-10,
+  "max_abs_energy_err": 9.89530235528946e-10,
+  "unique_graphs_sha256_checked": 69
+}

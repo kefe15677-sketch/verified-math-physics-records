@@ -1,0 +1,16 @@
+sim_env active: Python 3.13.5 at /workspace/sim_env/venv/bin/python
+PASS 69 vectors  (found 69)
+PASS each vector has 5 coordinates
+PASS all vectors nonzero
+PASS pairs checked = 2346  (2346)
+PASS lines distinct (r_max < 1)
+r_max = cos^2(min angle), exact fraction has 159-digit numerator; attained at pair (41, 62)
+r_max  ~ 0.535585184268645
+s=1-r_max (sin^2 of min angle) ~ 0.464414815731355
+PASS exact: s > 0.4644118240  (beats Cohn table 0.4644118239)  margin >= 2.991731355021548e-06
+   margin over table value 0.4644118239 itself ~ 2.992e-06
+certified min angle (degrees) in [42.9593939625659693996043873537 , 42.9593939625659693996043873537]
+width of interval = [6.07e-79, 6.07e-79]
+PASS interval: min angle lower end > 42.9592221103 + 1e-9 deg  improvement over Cohn >= 0.000171852 deg
+
+RESULT: PASS

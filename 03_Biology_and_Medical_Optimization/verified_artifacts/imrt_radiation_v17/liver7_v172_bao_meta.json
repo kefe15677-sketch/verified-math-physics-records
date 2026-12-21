@@ -1,0 +1,22 @@
+{
+  "case": "LIVER",
+  "method": "bao_v172_nonconvex_kkt",
+  "K": 7,
+  "total_beamlets": 460,
+  "elapsed_s": 322.542,
+  "feasible": true,
+  "clinical_obj_Gy": 12.6164499086,
+  "ptv_D95_Gy": 60.0742221756,
+  "max_dvh_viol": 0.0000000000,
+  "beams": [
+    {"id": 53, "gantry": 330, "couch": 59, "n_beamlets": 69},
+    {"id": 31, "gantry": 180, "couch": -90, "n_beamlets": 63},
+    {"id": 2, "gantry": 18, "couch": -32, "n_beamlets": 67},
+    {"id": 55, "gantry": 342, "couch": 32, "n_beamlets": 65},
+    {"id": 1, "gantry": 16, "couch": -90, "n_beamlets": 70},
+    {"id": 49, "gantry": 306, "couch": 32, "n_beamlets": 64},
+    {"id": 47, "gantry": 296, "couch": 17, "n_beamlets": 62}
+  ],
+  "dvh_vals": [60.0742221756, 1.9413287317, 6.2945973496, 12.0462704428, 0.7480088429, 1.2870597499, 0.0000000000, 0.0000000000],
+  "x_bin_path": "runs/liver7_v172_bao_x.bin"
+}

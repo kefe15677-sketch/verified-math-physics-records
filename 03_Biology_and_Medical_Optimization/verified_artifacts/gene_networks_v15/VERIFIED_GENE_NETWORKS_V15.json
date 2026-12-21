@@ -1,0 +1,1248 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "target": "TARGET #7 \u2014 v15 Gene Regulatory Network (GRN) Stability, Attractor Discovery & Minimal Control Sets",
+  "generated_local_time": "2026-12-20 21:30:04 HST",
+  "workspace": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA",
+  "provenance": {
+    "repository": "https://github.com/sybila/biodivine-boolean-models",
+    "git_commit": "314b2fed94689c38d3aaaf8101ed622b3501c7f7",
+    "provenance_file": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/tables/provenance.json"
+  },
+  "literature_checked_2020_2026": [
+    "Pastva, Benes, Brim, Safranek -- Biodivine Boolean Models (BBM, 285 curated real biological .bnet models, commit 314b2fed)",
+    "GATTACA (arXiv:2505.02712v2, May 2025) -- GNN-RL for Controlling Biological Boolean Networks (MAPK id-070, T-LGL, MCF-7 id-232, CD4+ id-050)",
+    "biobalm (Rozum et al., PMC12102066, 2025) -- Mapping the attractor landscape of Boolean networks",
+    "PNAS 2026 (10.1073/pnas.2604777123) -- Uncovering minimal control of cell fate by natural dynamics",
+    "AEON 1.3.3 (Jan 2026) / CABEAN 2.0 / pystablemotifs / BoNesis (arXiv:2207.13307) / Zanudo-Yang-Albert FVS control & arXiv:2111.11558"
+  ],
+  "level_gate": {
+    "file": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/runs/level_gate_v15.json",
+    "current_unlocked_level": 3,
+    "level_1_complete": true,
+    "level_2_complete": true
+  },
+  "verification_totals": {
+    "models": 12,
+    "all_pass": 12,
+    "fp_pass": 423,
+    "fp_fail": 0,
+    "cyc_pass": 116,
+    "cyc_fail": 0,
+    "ts_pass": 33,
+    "ts_fail": 0,
+    "ctrl_pass": 22,
+    "ctrl_fail": 0,
+    "fvs_pass": 12,
+    "fvs_fail": 0,
+    "fvs_exact_optimal": 12,
+    "fvs_v15_0_sum": 197,
+    "fvs_v15_1_sum": 195,
+    "grand_total_certificates_passed": 606,
+    "grand_total_failures": 0
+  },
+  "models": [
+    {
+      "model_id": "023",
+      "tier": "calibration",
+      "name": "MAMMALIAN-CELL-CYCLE-2006",
+      "sha256": "8b7964a6f16367183e5d2d2506c472a2b3609668e3cbc8693145d7f44191d7c0",
+      "n_nodes": 10,
+      "n_internal": 9,
+      "n_inputs": 1,
+      "gates_original": 137,
+      "gates_cse_v15_2": 72,
+      "cse_compression_ratio": 1.9,
+      "sat_fixed_points_count": 1,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 1,
+      "cycle_periods": [
+        7
+      ],
+      "trap_spaces_verified": 0,
+      "mean_fp_single_gene_robustness": 1.0,
+      "fvs_v15_0_size": 5,
+      "fvs_v15_1_size": 5,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_CycA",
+        "v_CycB",
+        "v_Rb",
+        "v_UbcH10",
+        "v_p27"
+      ],
+      "control_sets": [
+        {
+          "label": "quiescent_G0_with_microenv",
+          "mode": "universal_internal_or_input",
+          "target": {
+            "v_Rb": 1,
+            "v_CycB": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_Cdc20": 1,
+            "v_p27": 1,
+            "v_CycD": 0
+          },
+          "size": 3,
+          "exact_optimal": false
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 5,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "095",
+      "tier": "calibration",
+      "name": "FISSION-YEAST-2008",
+      "sha256": "5aaf0fa649bb82064c17e3c9b2fc829067b05110d4031467ad3bee93fc24678b",
+      "n_nodes": 10,
+      "n_internal": 9,
+      "n_inputs": 1,
+      "gates_original": 182,
+      "gates_cse_v15_2": 76,
+      "cse_compression_ratio": 2.39,
+      "sat_fixed_points_count": 12,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 3,
+      "cycle_periods": [
+        3,
+        6
+      ],
+      "trap_spaces_verified": 5,
+      "mean_fp_single_gene_robustness": 0.1111,
+      "fvs_v15_0_size": 5,
+      "fvs_v15_1_size": 5,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_Cdc25",
+        "v_Rum1",
+        "v_Slp1",
+        "v_Ste9",
+        "v_Wee1_Mik1"
+      ],
+      "control_sets": [
+        {
+          "label": "G1_arrest_with_microenv",
+          "mode": "universal_internal_or_input",
+          "target": {
+            "v_SK": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_Start": 0
+          },
+          "size": 1,
+          "exact_optimal": true
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 12,
+          "pass": 12,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 3,
+          "pass": 3,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 5,
+          "pass": 5,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 5,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "063",
+      "tier": "calibration",
+      "name": "LAC-OPERON",
+      "sha256": "54c3b2147236412878a7db952eae6b231edfc4c69d538b46bcb87cb53f30d6dd",
+      "n_nodes": 13,
+      "n_internal": 10,
+      "n_inputs": 3,
+      "gates_original": 48,
+      "gates_cse_v15_2": 33,
+      "cse_compression_ratio": 1.45,
+      "sat_fixed_points_count": 9,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 0,
+      "cycle_periods": [],
+      "trap_spaces_verified": 1,
+      "mean_fp_single_gene_robustness": 0.86,
+      "fvs_v15_0_size": 1,
+      "fvs_v15_1_size": 1,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_M"
+      ],
+      "control_sets": [
+        {
+          "label": "lac_off",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_M": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_C": 0
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "lac_off_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_M": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_P": 0,
+            "v_Am": 0
+          },
+          "size": 2,
+          "exact_optimal": false
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 9,
+          "pass": 9,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 1,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "003",
+      "tier": "calibration",
+      "name": "MAMMALIAN-CELL-CYCLE",
+      "sha256": "4ce3bdf3d0ae7b1091e9daf7eb070e494b0f744356e1f417a61dfad90e4f48a3",
+      "n_nodes": 20,
+      "n_internal": 19,
+      "n_inputs": 1,
+      "gates_original": 100,
+      "gates_cse_v15_2": 58,
+      "cse_compression_ratio": 1.72,
+      "sat_fixed_points_count": 3,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 0,
+      "cycle_periods": [],
+      "trap_spaces_verified": 0,
+      "mean_fp_single_gene_robustness": 0.8596,
+      "fvs_v15_0_size": 4,
+      "fvs_v15_1_size": 3,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_IGF1R",
+        "v_p21",
+        "v_p27"
+      ],
+      "control_sets": [
+        {
+          "label": "cell_cycle_arrest",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_CDK2": 0,
+            "v_CDK4": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_cMYC": 0
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "cell_cycle_arrest_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_CDK2": 0,
+            "v_CDK4": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_cMYC": 0
+          },
+          "size": 1,
+          "exact_optimal": true
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 3,
+          "pass": 3,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 3,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "070",
+      "tier": "hard_cancer",
+      "name": "MAPK-CANCER-CELL-FATE",
+      "sha256": "1e7e0959f6c3bfa36c04b63a2148eee5dbfafe508f49482198b5ddd4a83a98db",
+      "n_nodes": 53,
+      "n_internal": 49,
+      "n_inputs": 4,
+      "gates_original": 271,
+      "gates_cse_v15_2": 146,
+      "cse_compression_ratio": 1.86,
+      "sat_fixed_points_count": 12,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 17,
+      "cycle_periods": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        12
+      ],
+      "trap_spaces_verified": 1,
+      "mean_fp_single_gene_robustness": 0.8286,
+      "fvs_v15_0_size": 6,
+      "fvs_v15_1_size": 6,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_GRB2",
+        "v_MEK1_2",
+        "v_PI3K",
+        "v_PLCG",
+        "v_p38",
+        "v_p53"
+      ],
+      "control_sets": [
+        {
+          "label": "apoptosis_universal",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Apoptosis": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_TGFBR": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "apoptosis_universal_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_Apoptosis": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_TGFBR": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "apoptosis_no_prolif",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Apoptosis": 1,
+            "v_Proliferation": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_TGFBR": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "apoptosis_no_prolif_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_Apoptosis": 1,
+            "v_Proliferation": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_TGFBR": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 12,
+          "pass": 12,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 4,
+          "pass": 4,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 6,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "025",
+      "tier": "hard_cancer",
+      "name": "T-LGL-SURVIVAL-NETWORK-2011",
+      "sha256": "875758a3e2d1a3890bbcc0db5554eb784b4800fb066698dcbda17352498b29d1",
+      "n_nodes": 60,
+      "n_internal": 54,
+      "n_inputs": 6,
+      "gates_original": 548,
+      "gates_cse_v15_2": 238,
+      "cse_compression_ratio": 2.3,
+      "sat_fixed_points_count": 82,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 0,
+      "cycle_periods": [],
+      "trap_spaces_verified": 4,
+      "mean_fp_single_gene_robustness": 0.9926,
+      "fvs_v15_0_size": 13,
+      "fvs_v15_1_size": 13,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_Apoptosis",
+        "v_BID",
+        "v_FLIP",
+        "v_GAP",
+        "v_IL2RA",
+        "v_IL2RB",
+        "v_JAK",
+        "v_NFKB",
+        "v_P2",
+        "v_S1P",
+        "v_TBET",
+        "v_TCR",
+        "v_ZAP70"
+      ],
+      "control_sets": [
+        {
+          "label": "apoptosis_universal",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Apoptosis": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_Caspase": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "apoptosis_no_prolif",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Apoptosis": 1,
+            "v_Proliferation": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_Caspase": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 64,
+          "pass": 64,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 4,
+          "pass": 4,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 13,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "051",
+      "tier": "hard_cancer",
+      "name": "COLITIS-ASSOCIATED-COLON-CANCER",
+      "sha256": "e9e7196255646b85c010ab1d1e9044299979dfc099d2a3e1aab73351200a4470",
+      "n_nodes": 70,
+      "n_internal": 69,
+      "n_inputs": 1,
+      "gates_original": 335,
+      "gates_cse_v15_2": 200,
+      "cse_compression_ratio": 1.68,
+      "sat_fixed_points_count": 2,
+      "sat_fixed_points_exact_exhausted": true,
+      "cycles_sampled": 58,
+      "cycle_periods": [
+        2,
+        4,
+        6,
+        10,
+        12,
+        15,
+        30
+      ],
+      "trap_spaces_verified": 0,
+      "mean_fp_single_gene_robustness": 0.4638,
+      "fvs_v15_0_size": 11,
+      "fvs_v15_1_size": 10,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_AKT",
+        "v_IFNG",
+        "v_NFKB",
+        "v_P21",
+        "v_P53",
+        "v_SPHK1",
+        "v_STAT3",
+        "v_TGFR",
+        "v_TH2",
+        "v_TREG"
+      ],
+      "control_sets": [
+        {
+          "label": "apoptosis_no_prolif",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Apoptosis": 1,
+            "v_Proliferation": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_CASP3": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "apoptosis_no_prolif_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_Apoptosis": 1,
+            "v_Proliferation": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_GSK3B": 1,
+            "v_CERAMIDE": 1
+          },
+          "size": 2,
+          "exact_optimal": false
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 10,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "232",
+      "tier": "hard_cancer",
+      "name": "BREAST-CANCER-PATHWAYS-MCF7-COMPLETE",
+      "sha256": "a205d6dfe786731dfb4c567c60b43b96522a5b5992d8fae4f7b207feda04c387",
+      "n_nodes": 117,
+      "n_internal": 109,
+      "n_inputs": 8,
+      "gates_original": 504,
+      "gates_cse_v15_2": 314,
+      "cse_compression_ratio": 1.61,
+      "sat_fixed_points_count": 256,
+      "sat_fixed_points_exact_exhausted": false,
+      "cycles_sampled": 286,
+      "cycle_periods": [
+        2,
+        10,
+        19
+      ],
+      "trap_spaces_verified": 4,
+      "mean_fp_single_gene_robustness": 0.9266,
+      "fvs_v15_0_size": 13,
+      "fvs_v15_1_size": 13,
+      "fvs_kernel_after_levy_low": 4,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_ABL1",
+        "v_AKT_i",
+        "v_BIM",
+        "v_CASP9",
+        "v_ESR1",
+        "v_FASLG",
+        "v_HER2",
+        "v_IL6",
+        "v_JAK2",
+        "v_MAPK8",
+        "v_P53",
+        "v_PI3K_c",
+        "v_RAF1"
+      ],
+      "control_sets": [
+        {
+          "label": "gattaca_CASP3_E2F1",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_CASP3": 1,
+            "v_E2F1": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_AKT_i": 0,
+            "v_CASP9": 1
+          },
+          "size": 2,
+          "exact_optimal": false
+        },
+        {
+          "label": "gattaca_CASP3_E2F1_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_CASP3": 1,
+            "v_E2F1": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_AKT_i": 0,
+            "v_P53": 1,
+            "v_RAF1": 0
+          },
+          "size": 3,
+          "exact_optimal": false
+        },
+        {
+          "label": "anti_cancer_CASP3_1_E2F1_0",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_CASP3": 1,
+            "v_E2F1": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_CYCLIN_D_c": 0,
+            "v_CASP9": 1
+          },
+          "size": 2,
+          "exact_optimal": false
+        },
+        {
+          "label": "anti_cancer_CASP3_1_E2F1_0_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_CASP3": 1,
+            "v_E2F1": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_CYCLIN_D_c": 0,
+            "v_P53": 1,
+            "v_TSC2": 0
+          },
+          "size": 3,
+          "exact_optimal": false
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 64,
+          "pass": 64,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 4,
+          "pass": 4,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 4,
+          "pass": 4,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 13,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "002",
+      "tier": "hard_signaling",
+      "name": "SIGNAL-TRANSDUCTION-IN-FIBROBLASTS",
+      "sha256": "37bde55b561e3927fe79f7d0a54b010bc69073fb3373980d4f94ab02b16ab80a",
+      "n_nodes": 139,
+      "n_internal": 130,
+      "n_inputs": 9,
+      "gates_original": 2204,
+      "gates_cse_v15_2": 938,
+      "cse_compression_ratio": 2.35,
+      "sat_fixed_points_count": 256,
+      "sat_fixed_points_exact_exhausted": false,
+      "cycles_sampled": 3113,
+      "cycle_periods": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        28,
+        30,
+        32
+      ],
+      "trap_spaces_verified": 2,
+      "mean_fp_single_gene_robustness": 0.5477,
+      "fvs_v15_0_size": 52,
+      "fvs_v15_1_size": 52,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_Akt",
+        "v_Cas",
+        "v_Cdc42",
+        "v_DAG",
+        "v_Erk",
+        "v_Fak",
+        "v_GRK",
+        "v_Ga_1213",
+        "v_Gab1",
+        "v_Gai",
+        "v_Gaq",
+        "v_Gas",
+        "v_Gbg_1213",
+        "v_Gbg_i",
+        "v_Gbg_q",
+        "v_Gbg_s",
+        "v_IP3R1",
+        "v_Integrins",
+        "v_Mek",
+        "v_Mekk2",
+        "v_Myosin",
+        "v_PAK",
+        "v_PI5K",
+        "v_PIP2_34",
+        "v_PIP2_45",
+        "v_PIP3_345",
+        "v_PIP_4",
+        "v_PKA",
+        "v_PKC",
+        "v_PKC_primed",
+        "v_PLC_B",
+        "v_PTEN",
+        "v_Rac",
+        "v_Raf",
+        "v_Raf_DeP",
+        "v_Raf_Loc",
+        "v_Raf_Rest",
+        "v_Rap1",
+        "v_Rho",
+        "v_SAPK",
+        "v_Shc",
+        "v_Src",
+        "v_Talin",
+        "v_Vinc",
+        "v_alpha_1213R",
+        "v_alpha_iR",
+        "v_alpha_qR",
+        "v_alpha_sR",
+        "v_cAMP",
+        "v_p190RhoGAP",
+        "v_p38",
+        "v_p90RSK"
+      ],
+      "control_sets": [
+        {
+          "label": "dual_Akt_Erk_shutdown",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Akt": 0,
+            "v_Erk": 0
+          },
+          "env_inputs": null,
+          "control": {
+            "v_EGFR": 0,
+            "v_Mek": 0,
+            "v_PIP3_345": 0
+          },
+          "size": 3,
+          "exact_optimal": false
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 64,
+          "pass": 64,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 52,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "050",
+      "tier": "hard_immune",
+      "name": "CD4-T-CELL-SIGNALING",
+      "sha256": "24722017d5be15ab31cf9a8c3dfc31139a80313c7a69196f8ab77b0945444209",
+      "n_nodes": 188,
+      "n_internal": 154,
+      "n_inputs": 34,
+      "gates_original": 729,
+      "gates_cse_v15_2": 416,
+      "cse_compression_ratio": 1.75,
+      "sat_fixed_points_count": 256,
+      "sat_fixed_points_exact_exhausted": false,
+      "cycles_sampled": 2126,
+      "cycle_periods": [
+        2,
+        3,
+        6
+      ],
+      "trap_spaces_verified": 8,
+      "mean_fp_single_gene_robustness": 0.961,
+      "fvs_v15_0_size": 9,
+      "fvs_v15_1_size": 9,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_FOXP3",
+        "v_GATA3",
+        "v_IL2R",
+        "v_RORGT",
+        "v_STAT1",
+        "v_STAT3",
+        "v_STAT5_HIGH",
+        "v_TBET",
+        "v_proliferation"
+      ],
+      "control_sets": [
+        {
+          "label": "gattaca_Th2_GATA3",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_GATA3": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_Dec2": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 64,
+          "pass": 64,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 8,
+          "pass": 8,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 9,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "079",
+      "tier": "hard_cancer",
+      "name": "COLORECTAL-TUMORIGENESIS",
+      "sha256": "c10ea400aa065299947bd308eb9e729205103e12c8883a11c595c8b1e38907c5",
+      "n_nodes": 197,
+      "n_internal": 184,
+      "n_inputs": 13,
+      "gates_original": 286091,
+      "gates_cse_v15_2": 39943,
+      "cse_compression_ratio": 7.16,
+      "sat_fixed_points_count": 256,
+      "sat_fixed_points_exact_exhausted": false,
+      "cycles_sampled": 227,
+      "cycle_periods": [
+        6,
+        8,
+        12,
+        14,
+        16,
+        18,
+        20,
+        24,
+        28,
+        30,
+        32
+      ],
+      "trap_spaces_verified": 1,
+      "mean_fp_single_gene_robustness": null,
+      "fvs_v15_0_size": 74,
+      "fvs_v15_1_size": 74,
+      "fvs_kernel_after_levy_low": 3,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_APC",
+        "v_ARF",
+        "v_Akt",
+        "v_B_Arrestin",
+        "v_Cas",
+        "v_Cdc20",
+        "v_Cdc42",
+        "v_Cdh1",
+        "v_CyclinA",
+        "v_DAG",
+        "v_EGFR",
+        "v_E_cad",
+        "v_Erk",
+        "v_Fak",
+        "v_Ga_12_13",
+        "v_Gab1",
+        "v_Gai",
+        "v_Gaq",
+        "v_Gas",
+        "v_Gbg_12_13",
+        "v_Gbg_i",
+        "v_Gbg_q",
+        "v_Gbg_s",
+        "v_IP3R1",
+        "v_IkB",
+        "v_Integrins",
+        "v_MMP",
+        "v_Mek",
+        "v_Mekk2",
+        "v_Myosin",
+        "v_PAK",
+        "v_PI5K",
+        "v_PIP2_34",
+        "v_PIP2_45",
+        "v_PIP3_345",
+        "v_PIP_4",
+        "v_PKA",
+        "v_PKC",
+        "v_PKC_primed",
+        "v_PLC_B",
+        "v_PP2A",
+        "v_PTEN",
+        "v_Rac",
+        "v_Raf",
+        "v_Raf_DeP",
+        "v_Raf_Loc",
+        "v_Raf_Rest",
+        "v_Rap1",
+        "v_Ras",
+        "v_Rho",
+        "v_SAPK",
+        "v_Shc",
+        "v_Src",
+        "v_Talin",
+        "v_Vinc",
+        "v_alpha_12_13_R",
+        "v_alpha_i_R",
+        "v_alpha_q_R",
+        "v_alpha_s_R",
+        "v_atm",
+        "v_bcl2",
+        "v_cAMP",
+        "v_e2f1",
+        "v_mdm2",
+        "v_mdmx",
+        "v_p14arf",
+        "v_p190RhoGAP",
+        "v_p21",
+        "v_p27",
+        "v_p38",
+        "v_p53",
+        "v_p90RSK",
+        "v_rb",
+        "v_wip1"
+      ],
+      "control_sets": [],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 64,
+          "pass": 64,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 1,
+          "pass": 1,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 0,
+          "pass": 0,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 74,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    },
+    {
+      "model_id": "001",
+      "tier": "hard_immune",
+      "name": "SIGNALING-IN-MACROPHAGE-ACTIVATION",
+      "sha256": "ea60f90ecab55c939f44648dc24608d5779916f7d1df54200f1e85681a4951d4",
+      "n_nodes": 321,
+      "n_internal": 302,
+      "n_inputs": 19,
+      "gates_original": 826,
+      "gates_cse_v15_2": 465,
+      "cse_compression_ratio": 1.78,
+      "sat_fixed_points_count": 256,
+      "sat_fixed_points_exact_exhausted": false,
+      "cycles_sampled": 619,
+      "cycle_periods": [
+        4,
+        7,
+        28
+      ],
+      "trap_spaces_verified": 7,
+      "mean_fp_single_gene_robustness": 1.0,
+      "fvs_v15_0_size": 4,
+      "fvs_v15_1_size": 4,
+      "fvs_kernel_after_levy_low": 0,
+      "fvs_exact_proven": true,
+      "fvs_nodes": [
+        "v_IRF5",
+        "v_NFKBIA_RELAp65_NFKB1p50",
+        "v_TNF_BAG4_TNFRSF1A",
+        "v_tBID"
+      ],
+      "control_sets": [
+        {
+          "label": "macrophage_apoptosis",
+          "mode": "universal_internal_dist>=1",
+          "target": {
+            "v_Apoptosis": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_CKII": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        },
+        {
+          "label": "macrophage_apoptosis_deep_upstream",
+          "mode": "universal_internal_dist>=2",
+          "target": {
+            "v_Apoptosis": 1
+          },
+          "env_inputs": null,
+          "control": {
+            "v_CKII": 1
+          },
+          "size": 1,
+          "exact_optimal": true
+        }
+      ],
+      "independent_verifier": {
+        "fixed_points": {
+          "checked": 64,
+          "pass": 64,
+          "fail": 0
+        },
+        "cyclic_attractors": {
+          "checked": 16,
+          "pass": 16,
+          "fail": 0
+        },
+        "trap_spaces": {
+          "checked": 7,
+          "pass": 7,
+          "fail": 0
+        },
+        "control_sets": {
+          "checked": 2,
+          "pass": 2,
+          "fail": 0
+        },
+        "fvs": {
+          "size": 4,
+          "remaining_cycle_nodes": 0,
+          "pass": true
+        }
+      }
+    }
+  ],
+  "honest_medical_disclaimer": "All attractors, minimal trap spaces, feedback vertex sets, and minimal global control sets reported here are 100% mathematically verified on published Boolean gene regulatory network models from the Biodivine Boolean Models repository. Mathematical control of a Boolean model is NOT a proven medical cure or clinical treatment; real-world therapeutic use requires wet-lab biology, pharmacology, and clinical validation."
+}

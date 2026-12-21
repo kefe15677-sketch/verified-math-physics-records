@@ -1,0 +1,3515 @@
+{
+  "label": "Computational benchmark \u2014 radiation-planning benchmark on public CORT data, not clinical medical software",
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "verified_local_time": "2026-12-20 23:24:44 HST",
+  "verifier": "verify_imrt_v17.py (pure Python + SciPy/NumPy, zero C calls; dose recomputed from original CORT .mat files)",
+  "dataset": "CORT (Craft, Bangert, Long, Papp, Unkelbach 2014), GigaDB doi:10.5524/100110, cases TG119, PROSTATE, LIVER",
+  "main_14": {
+    "runs": 14,
+    "passed": 14,
+    "errors": 0
+  },
+  "all_saved_runs": {
+    "runs": 18,
+    "passed": 18,
+    "errors": 0
+  },
+  "individual_checks": {
+    "total": 180,
+    "passed": 180
+  },
+  "max_c_vs_py_abs_diff_overall": 4.680281162627864e-11,
+  "verification_seconds": 23.531355142593384,
+  "benchmark_definition": {
+    "TG119": {
+      "ptv": "OuterTarget",
+      "rx_Gy": 50.0,
+      "objective_weighted_oar_means": [
+        [
+          "Core",
+          1.0
+        ]
+      ],
+      "dvh_constraints": [
+        "OuterTarget D95 >= 50 Gy",
+        "OuterTarget V55 <= 10%",
+        "Core V25 <= 10%"
+      ]
+    },
+    "PROSTATE": {
+      "ptv": "PTV_68",
+      "rx_Gy": 68.0,
+      "objective_weighted_oar_means": [
+        [
+          "Rectum",
+          1.0
+        ],
+        [
+          "Bladder",
+          0.8
+        ],
+        [
+          "Lt_femoral_head",
+          0.3
+        ],
+        [
+          "Rt_femoral_head",
+          0.3
+        ],
+        [
+          "Penile_bulb",
+          0.2
+        ]
+      ],
+      "dvh_constraints": [
+        "PTV_68 D95 >= 68 Gy",
+        "PTV_68 V74.8 <= 2%",
+        "Rectum V65 <= 17%",
+        "Rectum V50 <= 35%",
+        "Rectum V30 <= 60%",
+        "Bladder V65 <= 25%",
+        "Bladder V50 <= 40%",
+        "Lt femoral head Dmax <= 50 Gy",
+        "Rt femoral head Dmax <= 50 Gy"
+      ]
+    },
+    "LIVER": {
+      "ptv": "PTV",
+      "rx_Gy": 60.0,
+      "objective_weighted_oar_means": [
+        [
+          "Liver_noPTV",
+          1.0
+        ],
+        [
+          "Heart",
+          1.0
+        ],
+        [
+          "Stomach",
+          0.5
+        ],
+        [
+          "SpinalCord",
+          0.3
+        ],
+        [
+          "DoseFalloff_noPTV",
+          0.2
+        ]
+      ],
+      "dvh_constraints": [
+        "PTV D95 >= 60 Gy",
+        "PTV V66 <= 2%",
+        "Liver-minus-PTV V30 <= 15%",
+        "Liver-minus-PTV V15 <= 30%",
+        "Heart V30 <= 5%",
+        "Heart V20 <= 15%",
+        "Stomach Dmax <= 45 Gy",
+        "SpinalCord Dmax <= 45 Gy"
+      ]
+    }
+  },
+  "gains": {
+    "PROSTATE_K5": {
+      "fixed_clinical_beams_v170_convex_Gy": 78.30287848139767,
+      "fixed_clinical_beams_v170_feasible": false,
+      "greedy_v170_convex_BAO_Gy": 74.92997333929405,
+      "greedy_v170_feasible": false,
+      "fixed_clinical_beams_v172_nonconvex_deep_Gy": 71.15380532733815,
+      "fixed_deep_feasible": true,
+      "v172_coupled_BAO_Gy": 54.11167024500921,
+      "v172_feasible": true,
+      "pure_BAO_gain_pct_vs_same_nonconvex_solver_on_fixed_beams": -23.95112250698017,
+      "total_gain_pct_vs_fixed_beams_v170_convex": -30.894404785049556,
+      "oar_mean_change_pct_v172_bao_vs_fixed_deep": {
+        "Rectum": -22.634231543183336,
+        "Bladder": -27.49359680163972,
+        "Lt_femoral_head": 11.189421859412798,
+        "Rt_femoral_head": -45.091571772173346,
+        "Penile_bulb": 4.803634872141796
+      },
+      "oar_max_change_pct_v172_bao_vs_fixed_deep": {
+        "Rectum": 1.412571568940025,
+        "Bladder": -0.38986063841511487,
+        "Lt_femoral_head": 2.086718446906728,
+        "Rt_femoral_head": -19.085112386773268,
+        "Penile_bulb": 21.699370027998288
+      }
+    },
+    "PROSTATE_K7": {
+      "fixed_clinical_beams_v170_convex_Gy": 77.13229589592903,
+      "fixed_clinical_beams_v170_feasible": false,
+      "greedy_v170_convex_BAO_Gy": 76.0228196286871,
+      "greedy_v170_feasible": false,
+      "fixed_clinical_beams_v172_nonconvex_deep_Gy": 48.40435246361654,
+      "fixed_deep_feasible": true,
+      "v172_coupled_BAO_Gy": 43.34076364172573,
+      "v172_feasible": true,
+      "pure_BAO_gain_pct_vs_same_nonconvex_solver_on_fixed_beams": -10.461019648381603,
+      "total_gain_pct_vs_fixed_beams_v170_convex": -43.80983589519573,
+      "oar_mean_change_pct_v172_bao_vs_fixed_deep": {
+        "Rectum": -5.537218723773343,
+        "Bladder": -11.094909211256727,
+        "Lt_femoral_head": -11.077282140070432,
+        "Rt_femoral_head": -32.44991714799541,
+        "Penile_bulb": -1.5734347729680074
+      },
+      "oar_max_change_pct_v172_bao_vs_fixed_deep": {
+        "Rectum": 1.4147498220937562,
+        "Bladder": 0.40701858017921105,
+        "Lt_femoral_head": 13.693912534489945,
+        "Rt_femoral_head": -25.337243493017148,
+        "Penile_bulb": 0.9730519770902655
+      }
+    },
+    "LIVER_K7": {
+      "fixed_clinical_beams_v170_convex_Gy": 19.411678843614684,
+      "fixed_clinical_beams_v170_feasible": false,
+      "greedy_v170_convex_BAO_Gy": 20.5187532373667,
+      "greedy_v170_feasible": false,
+      "fixed_clinical_beams_v172_nonconvex_deep_Gy": 18.014453038114237,
+      "fixed_deep_feasible": true,
+      "v172_coupled_BAO_Gy": 12.616449908569566,
+      "v172_feasible": true,
+      "pure_BAO_gain_pct_vs_same_nonconvex_solver_on_fixed_beams": -29.964846105090167,
+      "total_gain_pct_vs_fixed_beams_v170_convex": -35.00587965517653,
+      "oar_mean_change_pct_v172_bao_vs_fixed_deep": {
+        "Liver_noPTV": -21.942745173080276,
+        "Heart": -79.84643123278506,
+        "Stomach": -92.87216979651383,
+        "SpinalCord": -2.97582873176937,
+        "DoseFalloff_noPTV": -1.5469735053568179
+      },
+      "oar_max_change_pct_v172_bao_vs_fixed_deep": {
+        "Liver_noPTV": 1.475972930955185,
+        "Heart": 0.11261931578640613,
+        "Stomach": -72.62833473571942,
+        "SpinalCord": 26.12487242650656,
+        "DoseFalloff_noPTV": 2.3007240432906224
+      }
+    },
+    "TG119_K5": {
+      "v170_convex_core_mean_Gy": 15.449053289620611,
+      "v170_feasible": false,
+      "v172_nonconvex_deep_core_mean_Gy": 10.003961290921245,
+      "v172_feasible": true,
+      "core_mean_change_pct": -35.245473600363795
+    }
+  },
+  "results": {
+    "tg119_v170_convex": {
+      "run": "tg119_v170_convex",
+      "case": "TG119",
+      "method": "fixed_convex",
+      "K": 5,
+      "elapsed_s": 1.305,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 2050.408828753442,
+      "x_nonzero_beamlets": 372,
+      "total_beamlets": 418,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 15.449053289620611,
+      "max_dvh_violation": 12.0352671961233,
+      "ptv": {
+        "D95_Gy": 50.00004999999999,
+        "D98_Gy": 49.29941947205921,
+        "D2_Gy": 57.1931576784265,
+        "Dmin_Gy": 45.20748081112773,
+        "Dmax_Gy": 59.49987085664672,
+        "Dmean_Gy": 53.372129717742204,
+        "HI_D2_minus_D98_over_Rx": 0.15787476412734577,
+        "Dmax_over_Rx": 1.1899974171329344
+      },
+      "oars": {
+        "Core": {
+          "n_voxels": 1280,
+          "mean_Gy": 15.449053289620611,
+          "max_Gy": 30.116938505592092,
+          "D2_Gy": 29.61944650513501
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "OuterTarget D95 >= 50 Gy",
+          "value": 50.00004999999999,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.4210854715202004e-14
+        },
+        {
+          "constraint": "OuterTarget V55 <= 10%",
+          "value": 22.0352671961233,
+          "pass": false,
+          "c_vs_py_abs_diff": 2.3298696305573685e-11
+        },
+        {
+          "constraint": "Core V25 <= 10%",
+          "value": 7.890625,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 2.3298696305573685e-11,
+      "sha256_meta_json": "1815c73d7cce4c11b5755ed5adf612b15ef57414c406ab9b9a70257f44234445",
+      "sha256_x_bin": "905bada94450dd7f9b1ccd2f648c9494c22ee7b916a9f463a240ad36a249a6b1",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "418 vs 418"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 418 of 418"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 2.330e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=12.0352671961 C=12.0352671961"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "tg119_v172_deep": {
+      "run": "tg119_v172_deep",
+      "case": "TG119",
+      "method": "fixed_nonconvex_deep",
+      "K": 5,
+      "elapsed_s": 1.8,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 2469.146109010179,
+      "x_nonzero_beamlets": 314,
+      "total_beamlets": 418,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 10.003961290921245,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 50.000049999999995,
+        "D98_Gy": 47.710197502400206,
+        "D2_Gy": 59.56820969833462,
+        "Dmin_Gy": 43.08599427328207,
+        "Dmax_Gy": 63.28097757035617,
+        "Dmean_Gy": 52.98436280940726,
+        "HI_D2_minus_D98_over_Rx": 0.23716024391868828,
+        "Dmax_over_Rx": 1.2656195514071233
+      },
+      "oars": {
+        "Core": {
+          "n_voxels": 1280,
+          "mean_Gy": 10.003961290921245,
+          "max_Gy": 27.705750380222923,
+          "D2_Gy": 25.91166114065035
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "OuterTarget D95 >= 50 Gy",
+          "value": 50.000049999999995,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.105427357601002e-15
+        },
+        {
+          "constraint": "OuterTarget V55 <= 10%",
+          "value": 9.193700363440572,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.057199021190172e-11
+        },
+        {
+          "constraint": "Core V25 <= 10%",
+          "value": 5.3125,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.057199021190172e-11,
+      "sha256_meta_json": "4d956c6bef5f168d53c7735f6a1f339d1dc8879672382d56868452b5dc4b3efa",
+      "sha256_x_bin": "d181c4a479b40481445d008d312a8bf0af6607a5e6eba9b707016ef9a830c962",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "418 vs 418"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 418 of 418"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.057e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate5_eq_convex": {
+      "run": "prostate5_eq_convex",
+      "case": "PROSTATE",
+      "method": "fixed_convex",
+      "K": 5,
+      "elapsed_s": 5.976,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4773.7772163127265,
+      "x_nonzero_beamlets": 674,
+      "total_beamlets": 721,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 78.30287848139767,
+      "max_dvh_violation": 32.04726735598228,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 64.88751502368542,
+        "D2_Gy": 78.48580376712196,
+        "Dmin_Gy": 55.19523704958501,
+        "Dmax_Gy": 78.95391031616956,
+        "Dmean_Gy": 73.15343692210416,
+        "HI_D2_minus_D98_over_Rx": 0.19997483446230208,
+        "Dmax_over_Rx": 1.161086916414258
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 28.9899281406454,
+          "max_Gy": 71.44134858477572,
+          "D2_Gy": 66.16787045641746
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 47.574909285358316,
+          "max_Gy": 78.01815577794505,
+          "D2_Gy": 72.57014639699318
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 16.36213711692707,
+          "max_Gy": 52.58309990225128,
+          "D2_Gy": 49.18184141383865
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 16.908724421206653,
+          "max_Gy": 52.62324491357739,
+          "D2_Gy": 48.583053273154064
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 6.358822255127469,
+          "max_Gy": 18.323929525049323,
+          "D2_Gy": 17.902602562787823
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 34.04726735598228,
+          "pass": false,
+          "c_vs_py_abs_diff": 1.77209358298569e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 2.7210884353741496,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.5850432905372145e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 12.868480725623582,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.3582913399877725e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 36.904761904761905,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.809219606409897e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 16.85063815108658,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.3418599564829492e-11
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 39.5394963780614,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.859668140648864e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 1.2590229981534329,
+          "pass": false,
+          "c_vs_py_abs_diff": 4.6567194544877566e-11
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.8871777703381319,
+          "pass": false,
+          "c_vs_py_abs_diff": 3.813194204838055e-11
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.6567194544877566e-11,
+      "sha256_meta_json": "96f9ec7b7ef862fabf6333f91689b117207471d9905c18a1dce0866b3fd6df44",
+      "sha256_x_bin": "b45f73a1de3ced6ad7ecca3993b8a8f1d56ccf325a699e9355485c125b74db9e",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "721 vs 721"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 721 of 721"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.657e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=32.0472673560 C=32.0472673560"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate5_v170_greedy": {
+      "run": "prostate5_v170_greedy",
+      "case": "PROSTATE",
+      "method": "greedy_v170_convex",
+      "K": 5,
+      "elapsed_s": 73.954,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          168,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 5412.905972712743,
+      "x_nonzero_beamlets": 672,
+      "total_beamlets": 749,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 74.92997333929405,
+      "max_dvh_violation": 24.20384047267356,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 65.65393982005413,
+        "D2_Gy": 78.588690736383,
+        "Dmin_Gy": 54.09874002207374,
+        "Dmax_Gy": 79.48408521100632,
+        "Dmean_Gy": 72.85611150584405,
+        "HI_D2_minus_D98_over_Rx": 0.1902169252401304,
+        "Dmax_over_Rx": 1.1688836060442105
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 29.05883987246221,
+          "max_Gy": 70.72056446255993,
+          "D2_Gy": 65.54167165061338
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 47.99694025240576,
+          "max_Gy": 78.9455368504862,
+          "D2_Gy": 73.01805694812644
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 7.016401644382885,
+          "max_Gy": 40.383472307829415,
+          "D2_Gy": 19.330856194935798
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 13.709864655300775,
+          "max_Gy": 52.73217878533816,
+          "D2_Gy": 48.96731144286145
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 6.278506875010664,
+          "max_Gy": 18.830209186530652,
+          "D2_Gy": 18.151565127548416
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 26.20384047267356,
+          "pass": false,
+          "c_vs_py_abs_diff": 2.644284791131213e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 2.2675736961451247,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.512479279128456e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 13.88888888888889,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.1111112030448567e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 38.095238095238095,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.809219606409897e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 17.178337357709555,
+          "pass": true,
+          "c_vs_py_abs_diff": 9.556799795973347e-12
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 38.228699551569505,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.04964942188235e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 1.071309005691329,
+          "pass": false,
+          "c_vs_py_abs_diff": 8.671063866927398e-12
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.512479279128456e-11,
+      "sha256_meta_json": "49ab7cbdf6d2c4be0ed2c849a4d0d52b721f2b8ae3ba04d306e8b23d109fbadf",
+      "sha256_x_bin": "5fcc374904cfc3f7a5f18c81f495279903e5cf7014c27b0df833445b824a401b",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "749 vs 749"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (168, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (168, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 749 of 749"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.512e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=24.2038404727 C=24.2038404727"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate5_eq_deep": {
+      "run": "prostate5_eq_deep",
+      "case": "PROSTATE",
+      "method": "fixed_nonconvex_deep",
+      "K": 5,
+      "elapsed_s": 9.949,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4509.22375364075,
+      "x_nonzero_beamlets": 672,
+      "total_beamlets": 721,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 71.15380532733815,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 64.78826728943389,
+        "D2_Gy": 74.7993021802731,
+        "Dmin_Gy": 54.44024223276372,
+        "Dmax_Gy": 80.35177528669624,
+        "Dmean_Gy": 71.43401491490047,
+        "HI_D2_minus_D98_over_Rx": 0.14722110133587077,
+        "Dmax_over_Rx": 1.1816437542161211
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 26.009847733427915,
+          "max_Gy": 71.59928711877194,
+          "D2_Gy": 67.42618114012802
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 43.83225374630122,
+          "max_Gy": 76.42628117830743,
+          "D2_Gy": 73.17041581250636
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 14.659201765279004,
+          "max_Gy": 48.92645834905616,
+          "D2_Gy": 43.52387900285915
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 15.225943550126878,
+          "max_Gy": 49.87947469893738,
+          "D2_Gy": 44.09292974582067
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 5.563055011237483,
+          "max_Gy": 16.14883467343201,
+          "D2_Gy": 15.670078680739053
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 1.979320531757755,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.224509631001183e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 3.6281179138321997,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.219957633859849e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 12.755102040816327,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.6326495710927702e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 31.802721088435373,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.537437009981659e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 18.118316660917557,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.7557511000632076e-11
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 27.55260434632632,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.631850293255411e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.224509631001183e-11,
+      "sha256_meta_json": "3344da26abf7a4513303c902bd419c34a3e74ffe82adedac18df9df12663dd83",
+      "sha256_x_bin": "bea73d27e8f323600b0ceb4efc781948f651ed409c840b1a9045a17fea522f23",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "721 vs 721"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 721 of 721"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.225e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate5_v172_bao": {
+      "run": "prostate5_v172_bao",
+      "case": "PROSTATE",
+      "method": "bao_v172_nonconvex_kkt",
+      "K": 5,
+      "elapsed_s": 288.17,
+      "beams_gantry_couch": [
+        [
+          222,
+          0
+        ],
+        [
+          90,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          176,
+          0
+        ],
+        [
+          112,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4980.086499306496,
+      "x_nonzero_beamlets": 579,
+      "total_beamlets": 695,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 54.11167024500921,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 68.00006800000001,
+        "D98_Gy": 64.66603361932785,
+        "D2_Gy": 74.78671912412207,
+        "Dmin_Gy": 52.21061100264924,
+        "Dmax_Gy": 79.77246047757467,
+        "Dmean_Gy": 71.13315976040897,
+        "HI_D2_minus_D98_over_Rx": 0.14883361036462095,
+        "Dmax_over_Rx": 1.1731244187878627
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 20.122718573414417,
+          "max_Gy": 72.61067829217545,
+          "D2_Gy": 67.07185150886397
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 31.78119063222154,
+          "max_Gy": 76.12832519058875,
+          "D2_Gy": 73.68734678723831
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 16.29948169201856,
+          "max_Gy": 49.947415780844054,
+          "D2_Gy": 41.5850094070438
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 8.36032628623082,
+          "max_Gy": 40.35992089471304,
+          "D2_Gy": 30.089894144195675
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 5.830283861713719,
+          "max_Gy": 19.65303006442971,
+          "D2_Gy": 18.986465888597422
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.00006800000001,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.4210854715202004e-14
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 1.8759231905465288,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.6528780828225536e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 3.1179138321995463,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.53859172466764e-13
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 11.337868480725623,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.5623947408348613e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 25.90702947845805,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.1950443119276315e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 16.96274577440497,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.970246436641901e-12
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 23.508106243532254,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.225508748982975e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.6528780828225536e-11,
+      "sha256_meta_json": "4bc324fdd0ccd593387019ceaf309da562cdbc1d51b42827150b7a67d8f502a0",
+      "sha256_x_bin": "3091f8a2951a7fec59ceaeb6df57811eae2bdf741a40340bd324f5c668875e7c",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "695 vs 695"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(222, 0), (90, 0), (144, 0), (176, 0), (112, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(222, 0), (90, 0), (144, 0), (176, 0), (112, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 695 of 695"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.653e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate7_eq_convex": {
+      "run": "prostate7_eq_convex",
+      "case": "PROSTATE",
+      "method": "fixed_convex",
+      "K": 7,
+      "elapsed_s": 10.323,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          154,
+          0
+        ],
+        [
+          206,
+          0
+        ],
+        [
+          258,
+          0
+        ],
+        [
+          308,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 3840.246358112492,
+      "x_nonzero_beamlets": 909,
+      "total_beamlets": 989,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 77.13229589592903,
+      "max_dvh_violation": 18.974889217134418,
+      "ptv": {
+        "D95_Gy": 68.00006799999998,
+        "D98_Gy": 65.42870016938788,
+        "D2_Gy": 77.38443138274177,
+        "Dmin_Gy": 51.940333090783376,
+        "Dmax_Gy": 77.80218563052053,
+        "Dmean_Gy": 72.20511773439463,
+        "HI_D2_minus_D98_over_Rx": 0.1758195766669689,
+        "Dmax_over_Rx": 1.1441497886841254
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 25.79958942057297,
+          "max_Gy": 70.13427945755812,
+          "D2_Gy": 65.59250563204073
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 48.77139840625905,
+          "max_Gy": 76.74308159132593,
+          "D2_Gy": 71.38022617259091
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 19.46922951378822,
+          "max_Gy": 51.86011812325701,
+          "D2_Gy": 43.98958906142686
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 17.561865019941468,
+          "max_Gy": 51.68242260814627,
+          "D2_Gy": 42.32439232376717
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 6.03129695114956,
+          "max_Gy": 16.767736039621298,
+          "D2_Gy": 16.372957377266218
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.00006799999998,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.4210854715202004e-14
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 20.974889217134418,
+          "pass": false,
+          "c_vs_py_abs_diff": 3.441869012021925e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 2.494331065759637,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.036282419406234e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 10.82766439909297,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.029044013506791e-12
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 26.75736961451247,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.2470025012589758e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 16.2642290444981,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.8971491044794675e-12
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 37.17661262504312,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.312283863328048e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.18465670639583684,
+          "pass": false,
+          "c_vs_py_abs_diff": 4.163169808890643e-12
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.2008704385671242,
+          "pass": false,
+          "c_vs_py_abs_diff": 3.287581318289767e-11
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.312283863328048e-11,
+      "sha256_meta_json": "a0c5db25679b31968146bebd4631c79c9bcfd7b5b40e26d454f2f06aa3244354",
+      "sha256_x_bin": "2b58af57b2438e59fcb87bc440145961fff11346e3084fe1e730b5d651a99496",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "989 vs 989"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 989 of 989"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.312e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=18.9748892171 C=18.9748892171"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate7_v170_greedy": {
+      "run": "prostate7_v170_greedy",
+      "case": "PROSTATE",
+      "method": "greedy_v170_convex",
+      "K": 7,
+      "elapsed_s": 118.874,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          108,
+          0
+        ],
+        [
+          154,
+          0
+        ],
+        [
+          206,
+          0
+        ],
+        [
+          258,
+          0
+        ],
+        [
+          308,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 3736.985114330863,
+      "x_nonzero_beamlets": 908,
+      "total_beamlets": 994,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 76.0228196286871,
+      "max_dvh_violation": 19.3589364844904,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 65.26586154660237,
+        "D2_Gy": 77.59012555650474,
+        "Dmin_Gy": 51.67403707136258,
+        "Dmax_Gy": 77.9903754006334,
+        "Dmean_Gy": 72.27405176072264,
+        "HI_D2_minus_D98_over_Rx": 0.18123917661621144,
+        "Dmax_over_Rx": 1.1469172853034324
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 26.1396388580042,
+          "max_Gy": 70.37433173511596,
+          "D2_Gy": 65.8917848791465
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 48.6605304245967,
+          "max_Gy": 76.7209378364922,
+          "D2_Gy": 71.26457515464895
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 15.585296137221958,
+          "max_Gy": 51.87868037656968,
+          "D2_Gy": 42.584950439619234
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 16.869282513146892,
+          "max_Gy": 51.7975766841176,
+          "D2_Gy": 43.50711632452403
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 6.09191417947443,
+          "max_Gy": 17.000072288333726,
+          "D2_Gy": 16.69456489951864
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 21.3589364844904,
+          "pass": false,
+          "c_vs_py_abs_diff": 9.599432360118954e-12
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 2.6643990929705215,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.9478641749847156e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 10.82766439909297,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.029044013506791e-12
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 27.43764172335601,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.39897007709078e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 16.074508451190066,
+          "pass": true,
+          "c_vs_py_abs_diff": 9.9333874459262e-12
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 38.427043808209724,
+          "pass": true,
+          "c_vs_py_abs_diff": 9.727330052555772e-12
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.11750881316098707,
+          "pass": false,
+          "c_vs_py_abs_diff": 3.901293177399623e-11
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.1841312353531972,
+          "pass": false,
+          "c_vs_py_abs_diff": 4.680281162627864e-11
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.680281162627864e-11,
+      "sha256_meta_json": "27ed87996619095ade02cb5c76d4ee76083f9d1fdcd092249e596d2c911f6e2b",
+      "sha256_x_bin": "423516e29c71763f6122d75403962fa419e3ab65e2f9284e92b431db27d40858",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "994 vs 994"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (108, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (108, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 994 of 994"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.680e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=19.3589364845 C=19.3589364845"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate7_eq_deep": {
+      "run": "prostate7_eq_deep",
+      "case": "PROSTATE",
+      "method": "fixed_nonconvex_deep",
+      "K": 7,
+      "elapsed_s": 13.064,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          154,
+          0
+        ],
+        [
+          206,
+          0
+        ],
+        [
+          258,
+          0
+        ],
+        [
+          308,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4205.453496007041,
+      "x_nonzero_beamlets": 787,
+      "total_beamlets": 989,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 48.40435246361654,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 63.25525443599137,
+        "D2_Gy": 74.74513309306933,
+        "Dmin_Gy": 45.51248624252809,
+        "Dmax_Gy": 82.45420614107418,
+        "Dmean_Gy": 71.06822318729972,
+        "HI_D2_minus_D98_over_Rx": 0.16896880378055823,
+        "Dmax_over_Rx": 1.2125618550157968
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 17.055549145285905,
+          "max_Gy": 69.64620589709904,
+          "D2_Gy": 64.43047468730711
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 28.791154480319925,
+          "max_Gy": 78.88252155116263,
+          "D2_Gy": 73.44998186677327
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 12.683122701917288,
+          "max_Gy": 40.940303340818645,
+          "D2_Gy": 34.31723953195456
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 11.564826345685697,
+          "max_Gy": 45.418065793580794,
+          "D2_Gy": 33.784674082909625
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 5.207475098968996,
+          "max_Gy": 14.833151741173548,
+          "D2_Gy": 14.394146989196983
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 1.8168389955686854,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.1314506543367315e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 1.7573696145124718,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.2471801369429159e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 8.276643990929704,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.970423906845099e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 19.27437641723356,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.356248612362833e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 17.083477061055536,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.446576440386707e-11
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 23.490858916867886,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.211297894267773e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.446576440386707e-11,
+      "sha256_meta_json": "bbe7b4f95f5261ce4b5be7d07bc42d4a7d6e7a47db1d0fbb2621ce900f998560",
+      "sha256_x_bin": "1fad2f076983a9ddb1dc9137ebb5a956e217a31ef7a5e9cf533a37d85eb9a1c1",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "989 vs 989"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 989 of 989"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.447e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate7_v172_bao": {
+      "run": "prostate7_v172_bao",
+      "case": "PROSTATE",
+      "method": "bao_v172_nonconvex_kkt",
+      "K": 7,
+      "elapsed_s": 508.82,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          150,
+          0
+        ],
+        [
+          210,
+          0
+        ],
+        [
+          78,
+          0
+        ],
+        [
+          308,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 5252.483534956741,
+      "x_nonzero_beamlets": 686,
+      "total_beamlets": 988,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 43.34076364172573,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 68.00006799999998,
+        "D98_Gy": 63.02031141863009,
+        "D2_Gy": 74.72780476957742,
+        "Dmin_Gy": 43.706121455471674,
+        "Dmax_Gy": 85.6220050499482,
+        "Dmean_Gy": 71.05396421320997,
+        "HI_D2_minus_D98_over_Rx": 0.17216901986687252,
+        "Dmax_over_Rx": 1.2591471330874735
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 16.11114608457077,
+          "max_Gy": 70.6315254711233,
+          "D2_Gy": 64.0877415495701
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 25.596802029855755,
+          "max_Gy": 79.20358807038973,
+          "D2_Gy": 73.52412962251304
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 11.278177416054586,
+          "max_Gy": 46.546632671665215,
+          "D2_Gy": 36.72489203813565
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 7.8120497782011435,
+          "max_Gy": 33.9103798736425,
+          "D2_Gy": 24.415074862645064
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 5.125538874968168,
+          "max_Gy": 14.977486017455837,
+          "D2_Gy": 14.379370801754858
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.00006799999998,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.4210854715202004e-14
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 1.8316100443131462,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.3146150834586479e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 1.8140589569160999,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.6099788169299245e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 7.936507936507937,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.936762358440319e-12
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 18.707482993197278,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.7213786779611837e-12
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 17.385305277681958,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.8040680060948944e-11
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 23.792687133494308,
+          "pass": true,
+          "c_vs_py_abs_diff": 5.6914473134384025e-12
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 2.5728752461873228e-11,
+      "sha256_meta_json": "7189aeec82ccf03e80251e072c7893442c36f9c60fc5d9594307e4af7df9303d",
+      "sha256_x_bin": "c65010805b0e4a9f4922015e34fcf8b00920dfc0135b357ec62c213289d94ce1",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "988 vs 988"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (150, 0), (210, 0), (78, 0), (308, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (150, 0), (210, 0), (78, 0), (308, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 988 of 988"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 2.573e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "liver7_craft_convex": {
+      "run": "liver7_craft_convex",
+      "case": "LIVER",
+      "method": "fixed_convex",
+      "K": 7,
+      "elapsed_s": 25.817,
+      "beams_gantry_couch": [
+        [
+          58,
+          0
+        ],
+        [
+          106,
+          0
+        ],
+        [
+          212,
+          0
+        ],
+        [
+          328,
+          0
+        ],
+        [
+          216,
+          32
+        ],
+        [
+          226,
+          -13
+        ],
+        [
+          296,
+          17
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 5345.479748807394,
+      "x_nonzero_beamlets": 302,
+      "total_beamlets": 458,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 19.411678843614684,
+      "max_dvh_violation": 13.358067299396032,
+      "ptv": {
+        "D95_Gy": 60.000060000000005,
+        "D98_Gy": 58.31402943164599,
+        "D2_Gy": 67.1031381482397,
+        "Dmin_Gy": 52.650388293172384,
+        "Dmax_Gy": 67.46421448630802,
+        "Dmean_Gy": 63.82672570855947,
+        "HI_D2_minus_D98_over_Rx": 0.1464851452765617,
+        "Dmax_over_Rx": 1.1244035747718004
+      },
+      "oars": {
+        "Liver_noPTV": {
+          "n_voxels": 90252,
+          "mean_Gy": 6.209244034405567,
+          "max_Gy": 64.26538389922506,
+          "D2_Gy": 45.61923562536943
+        },
+        "Heart": {
+          "n_voxels": 33021,
+          "mean_Gy": 5.636726650692673,
+          "max_Gy": 65.50978446517945,
+          "D2_Gy": 30.838690529909428
+        },
+        "Stomach": {
+          "n_voxels": 24058,
+          "mean_Gy": 0.801360034277099,
+          "max_Gy": 27.837958193638272,
+          "D2_Gy": 11.123713859466639
+        },
+        "SpinalCord": {
+          "n_voxels": 1042,
+          "mean_Gy": 1.5231348472653974,
+          "max_Gy": 10.551761468667042,
+          "D2_Gy": 9.732008533832243
+        },
+        "DoseFalloff_noPTV": {
+          "n_voxels": 22734,
+          "mean_Gy": 33.54043843599137,
+          "max_Gy": 77.94197138070821,
+          "D2_Gy": 66.3565490999635
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV D95 >= 60 Gy",
+          "value": 60.000060000000005,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.105427357601002e-15
+        },
+        {
+          "constraint": "PTV V66 <= 2%",
+          "value": 15.358067299396032,
+          "pass": false,
+          "c_vs_py_abs_diff": 3.9683811792201595e-12
+        },
+        {
+          "constraint": "Liver-minus-PTV V30 <= 15%",
+          "value": 5.84474582280725,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.250200440012122e-12
+        },
+        {
+          "constraint": "Liver-minus-PTV V15 <= 30%",
+          "value": 14.561450161769269,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.073097332162433e-11
+        },
+        {
+          "constraint": "Heart V30 <= 5%",
+          "value": 2.16528875564035,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.035038969618654e-11
+        },
+        {
+          "constraint": "Heart V20 <= 15%",
+          "value": 6.32627721752824,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.8239632854365482e-11
+        },
+        {
+          "constraint": "Stomach Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "SpinalCord Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.035038969618654e-11,
+      "sha256_meta_json": "ba87040cb71957d054153e935ab6669369099f12052482e268d6d605b98f4180",
+      "sha256_x_bin": "b8c1f5f99a9f85ab15f5a306033e19aed935bd9da9b2b9a0efa64db7699571c7",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "458 vs 458"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (328, 0), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (328, 0), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 458 of 458"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.035e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=13.3580672994 C=13.3580672994"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "liver7_v170_greedy": {
+      "run": "liver7_v170_greedy",
+      "case": "LIVER",
+      "method": "greedy_v170_convex",
+      "K": 7,
+      "elapsed_s": 182.901,
+      "beams_gantry_couch": [
+        [
+          58,
+          0
+        ],
+        [
+          106,
+          0
+        ],
+        [
+          212,
+          0
+        ],
+        [
+          144,
+          32
+        ],
+        [
+          216,
+          32
+        ],
+        [
+          226,
+          -13
+        ],
+        [
+          296,
+          17
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 6613.011592202509,
+      "x_nonzero_beamlets": 302,
+      "total_beamlets": 455,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 20.5187532373667,
+      "max_dvh_violation": 9.331607707794076,
+      "ptv": {
+        "D95_Gy": 60.00005999999999,
+        "D98_Gy": 58.38080003150271,
+        "D2_Gy": 66.98433368528146,
+        "Dmin_Gy": 50.73054888860122,
+        "Dmax_Gy": 67.33274443264771,
+        "Dmean_Gy": 63.608025066359794,
+        "HI_D2_minus_D98_over_Rx": 0.14339222756297912,
+        "Dmax_over_Rx": 1.1222124072107953
+      },
+      "oars": {
+        "Liver_noPTV": {
+          "n_voxels": 90252,
+          "mean_Gy": 5.913590404998246,
+          "max_Gy": 65.71265240452531,
+          "D2_Gy": 44.929209206418406
+        },
+        "Heart": {
+          "n_voxels": 33021,
+          "mean_Gy": 5.823663009686982,
+          "max_Gy": 67.26301470921454,
+          "D2_Gy": 28.192192700185277
+        },
+        "Stomach": {
+          "n_voxels": 24058,
+          "mean_Gy": 0.8385918176865661,
+          "max_Gy": 31.524012692988983,
+          "D2_Gy": 13.53191343544519
+        },
+        "SpinalCord": {
+          "n_voxels": 1042,
+          "mean_Gy": 5.251975384206812,
+          "max_Gy": 45.905649000877865,
+          "D2_Gy": 42.99530670865494
+        },
+        "DoseFalloff_noPTV": {
+          "n_voxels": 22734,
+          "mean_Gy": 33.93305649288072,
+          "max_Gy": 85.59290144853094,
+          "D2_Gy": 66.52326486060643
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV D95 >= 60 Gy",
+          "value": 60.00005999999999,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.105427357601002e-15
+        },
+        {
+          "constraint": "PTV V66 <= 2%",
+          "value": 11.331607707794076,
+          "pass": false,
+          "c_vs_py_abs_diff": 5.924150059399835e-12
+        },
+        {
+          "constraint": "Liver-minus-PTV V30 <= 15%",
+          "value": 5.222044940832336,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.233591172602246e-11
+        },
+        {
+          "constraint": "Liver-minus-PTV V15 <= 30%",
+          "value": 13.790276115764748,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.525180147789797e-11
+        },
+        {
+          "constraint": "Heart V30 <= 5%",
+          "value": 1.7170891251022078,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.2077895067695863e-12
+        },
+        {
+          "constraint": "Heart V20 <= 15%",
+          "value": 5.184579510008782,
+          "pass": true,
+          "c_vs_py_abs_diff": 8.782308213994838e-12
+        },
+        {
+          "constraint": "Stomach Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "SpinalCord Dmax <= 45 Gy",
+          "value": 0.3838771593090211,
+          "pass": false,
+          "c_vs_py_abs_diff": 9.02111718659171e-12
+        }
+      ],
+      "max_c_vs_py_abs_diff": 3.525180147789797e-11,
+      "sha256_meta_json": "c6246409d8398f5288ea5e8d4da4734347c4151748818a9d2f0143a3e6522e35",
+      "sha256_x_bin": "bbea3304c5dc9fad0fcd27c3cad4e9401013bbadd36c745a0a992cf9811eedef",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "455 vs 455"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (144, 32), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (144, 32), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 455 of 455"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 3.525e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=9.3316077078 C=9.3316077078"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "liver7_craft_deep": {
+      "run": "liver7_craft_deep",
+      "case": "LIVER",
+      "method": "fixed_nonconvex_deep",
+      "K": 7,
+      "elapsed_s": 31.87,
+      "beams_gantry_couch": [
+        [
+          58,
+          0
+        ],
+        [
+          106,
+          0
+        ],
+        [
+          212,
+          0
+        ],
+        [
+          328,
+          0
+        ],
+        [
+          216,
+          32
+        ],
+        [
+          226,
+          -13
+        ],
+        [
+          296,
+          17
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 5142.7354541993145,
+      "x_nonzero_beamlets": 286,
+      "total_beamlets": 458,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 18.014453038114237,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 60.000060000000005,
+        "D98_Gy": 57.64336377519732,
+        "D2_Gy": 65.99196506901745,
+        "Dmin_Gy": 51.588099407712114,
+        "Dmax_Gy": 68.7351565216727,
+        "Dmean_Gy": 62.77528521398722,
+        "HI_D2_minus_D98_over_Rx": 0.1391433548970022,
+        "Dmax_over_Rx": 1.1455859420278784
+      },
+      "oars": {
+        "Liver_noPTV": {
+          "n_voxels": 90252,
+          "mean_Gy": 6.207153029457978,
+          "max_Gy": 64.26036200437784,
+          "D2_Gy": 46.285589606308534
+        },
+        "Heart": {
+          "n_voxels": 33021,
+          "mean_Gy": 4.460219964957492,
+          "max_Gy": 65.25933459961992,
+          "D2_Gy": 29.850950073583746
+        },
+        "Stomach": {
+          "n_voxels": 24058,
+          "mean_Gy": 0.7755226722597941,
+          "max_Gy": 25.482241390060153,
+          "D2_Gy": 10.720630338992507
+        },
+        "SpinalCord": {
+          "n_voxels": 1042,
+          "mean_Gy": 1.6040131182227053,
+          "max_Gy": 10.440828399204664,
+          "D2_Gy": 9.84761531841441
+        },
+        "DoseFalloff_noPTV": {
+          "n_voxels": 22734,
+          "mean_Gy": 32.39057386051029,
+          "max_Gy": 70.48446678897885,
+          "D2_Gy": 62.074519812674716
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV D95 >= 60 Gy",
+          "value": 60.000060000000005,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.105427357601002e-15
+        },
+        {
+          "constraint": "PTV V66 <= 2%",
+          "value": 1.9269485188380788,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.807887338780347e-11
+        },
+        {
+          "constraint": "Liver-minus-PTV V30 <= 15%",
+          "value": 5.870230022603377,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.376854351699876e-12
+        },
+        {
+          "constraint": "Liver-minus-PTV V15 <= 30%",
+          "value": 14.415193015113239,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.3239187524050067e-11
+        },
+        {
+          "constraint": "Heart V30 <= 5%",
+          "value": 1.9623875715453802,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.538014408694835e-11
+        },
+        {
+          "constraint": "Heart V20 <= 15%",
+          "value": 4.960479694739711,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.97113453232123e-11
+        },
+        {
+          "constraint": "Stomach Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "SpinalCord Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.538014408694835e-11,
+      "sha256_meta_json": "4c75776a959206a29b64ac5c08496c184bfd1cf4f4d08fc963e5c2ddc04dd3a0",
+      "sha256_x_bin": "7527ec88b2a56fefdc88c903484c19173d5deea2a7f2953539b6347d4c87b301",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "458 vs 458"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (328, 0), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (328, 0), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 458 of 458"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.538e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "liver7_v172_bao": {
+      "run": "liver7_v172_bao",
+      "case": "LIVER",
+      "method": "bao_v172_nonconvex_kkt",
+      "K": 7,
+      "elapsed_s": 322.542,
+      "beams_gantry_couch": [
+        [
+          330,
+          59
+        ],
+        [
+          180,
+          -90
+        ],
+        [
+          18,
+          -32
+        ],
+        [
+          342,
+          32
+        ],
+        [
+          16,
+          -90
+        ],
+        [
+          306,
+          32
+        ],
+        [
+          296,
+          17
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4145.197017254744,
+      "x_nonzero_beamlets": 298,
+      "total_beamlets": 460,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 12.616449908569566,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 60.07422217564451,
+        "D98_Gy": 56.7080354885897,
+        "D2_Gy": 65.97939811084791,
+        "Dmin_Gy": 46.78945846706607,
+        "Dmax_Gy": 70.9777594246664,
+        "Dmean_Gy": 62.7221895753461,
+        "HI_D2_minus_D98_over_Rx": 0.15452271037097015,
+        "Dmax_over_Rx": 1.1829626570777734
+      },
+      "oars": {
+        "Liver_noPTV": {
+          "n_voxels": 90252,
+          "mean_Gy": 4.845133257700882,
+          "max_Gy": 65.20882755289627,
+          "D2_Gy": 48.42056406877055
+        },
+        "Heart": {
+          "n_voxels": 33021,
+          "mean_Gy": 0.898893497806758,
+          "max_Gy": 65.33282921573277,
+          "D2_Gy": 12.38217346668832
+        },
+        "Stomach": {
+          "n_voxels": 24058,
+          "mean_Gy": 0.055277939268216524,
+          "max_Gy": 6.974913815123222,
+          "D2_Gy": 0.7769602352300131
+        },
+        "SpinalCord": {
+          "n_voxels": 1042,
+          "mean_Gy": 1.5562804349892843,
+          "max_Gy": 13.168481498767349,
+          "D2_Gy": 11.55060859310109
+        },
+        "DoseFalloff_noPTV": {
+          "n_voxels": 22734,
+          "mean_Gy": 31.88950026465516,
+          "max_Gy": 72.10611986317808,
+          "D2_Gy": 63.561283518104574
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV D95 >= 60 Gy",
+          "value": 60.07422217564451,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.4508396968012676e-11
+        },
+        {
+          "constraint": "PTV V66 <= 2%",
+          "value": 1.9413287316652286,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.477151899744513e-11
+        },
+        {
+          "constraint": "Liver-minus-PTV V30 <= 15%",
+          "value": 6.2945973496432215,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.3221426437867194e-11
+        },
+        {
+          "constraint": "Liver-minus-PTV V15 <= 30%",
+          "value": 12.046270442760271,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.97282207131866e-11
+        },
+        {
+          "constraint": "Heart V30 <= 5%",
+          "value": 0.7480088428575755,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.242450835079126e-11
+        },
+        {
+          "constraint": "Heart V20 <= 15%",
+          "value": 1.2870597498561522,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.384781426836071e-11
+        },
+        {
+          "constraint": "Stomach Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "SpinalCord Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.4508396968012676e-11,
+      "sha256_meta_json": "f961eea412c338b4cdb55347bf38ac34b4670353a78971410d63296af0f649fd",
+      "sha256_x_bin": "bfc330675791a42569710d3caaab120c39401e81445e69017fa7d9919bf8d9ff",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "460 vs 460"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(330, 59), (180, -90), (18, -32), (342, 32), (16, -90), (306, 32), (296, 17)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(330, 59), (180, -90), (18, -32), (342, 32), (16, -90), (306, 32), (296, 17)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 460 of 460"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.451e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "tg119_v172_nonconvex": {
+      "run": "tg119_v172_nonconvex",
+      "case": "TG119",
+      "method": "fixed_nonconvex",
+      "K": 5,
+      "elapsed_s": 1.052,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 2372.4305168714163,
+      "x_nonzero_beamlets": 323,
+      "total_beamlets": 418,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 10.613760767900597,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 50.000049999999995,
+        "D98_Gy": 47.82095504419978,
+        "D2_Gy": 58.76166393023294,
+        "Dmin_Gy": 43.87347204057474,
+        "Dmax_Gy": 62.02183148430448,
+        "Dmean_Gy": 52.92919537629629,
+        "HI_D2_minus_D98_over_Rx": 0.21881417772066328,
+        "Dmax_over_Rx": 1.2404366296860896
+      },
+      "oars": {
+        "Core": {
+          "n_voxels": 1280,
+          "mean_Gy": 10.613760767900597,
+          "max_Gy": 28.336130198954017,
+          "D2_Gy": 26.921576144079207
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "OuterTarget D95 >= 50 Gy",
+          "value": 50.000049999999995,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.105427357601002e-15
+        },
+        {
+          "constraint": "OuterTarget V55 <= 10%",
+          "value": 8.884102840220757,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.0756729668391927e-11
+        },
+        {
+          "constraint": "Core V25 <= 10%",
+          "value": 6.875,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 2.0756729668391927e-11,
+      "sha256_meta_json": "f00d2a49e991d8352112fcb333559ce34f68771ca500cfb5ad7025eae0439100",
+      "sha256_x_bin": "4abe1fb80f21961023303eaaa8d7668a1572854e8872a76b20c8d8c146c1539e",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "418 vs 418"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 418 of 418"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 2.076e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate5_eq_nonconvex": {
+      "run": "prostate5_eq_nonconvex",
+      "case": "PROSTATE",
+      "method": "fixed_nonconvex",
+      "K": 5,
+      "elapsed_s": 6.303,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          144,
+          0
+        ],
+        [
+          216,
+          0
+        ],
+        [
+          288,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4366.5894396989115,
+      "x_nonzero_beamlets": 682,
+      "total_beamlets": 721,
+      "feasible_all_dvh": false,
+      "weighted_oar_objective_Gy": 74.71650085242752,
+      "max_dvh_violation": 0.6440177252584935,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 64.98253229393623,
+        "D2_Gy": 74.82577074252013,
+        "Dmin_Gy": 55.33480129407474,
+        "Dmax_Gy": 80.15248309113412,
+        "Dmean_Gy": 71.51617693733442,
+        "HI_D2_minus_D98_over_Rx": 0.14475350659682212,
+        "Dmax_over_Rx": 1.1787129866343253
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 27.798208845989553,
+          "max_Gy": 71.94152989280227,
+          "D2_Gy": 67.35656422572626
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 45.91019551756502,
+          "max_Gy": 75.95185806565331,
+          "D2_Gy": 73.25656041787381
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 14.792971739038798,
+          "max_Gy": 49.06569327972676,
+          "D2_Gy": 43.71084015563414
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 15.40354727324434,
+          "max_Gy": 49.72420740731128,
+          "D2_Gy": 43.96707411602775
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 5.65589944350501,
+          "max_Gy": 16.291759633351163,
+          "D2_Gy": 15.841620717625895
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 2.6440177252584935,
+          "pass": false,
+          "c_vs_py_abs_diff": 4.150635390942625e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 3.401360544217687,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.7686740960698444e-11
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 12.868480725623582,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.3582913399877725e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 33.673469387755105,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.489209004532313e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 18.256295274232492,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.249311930630938e-11
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 29.725767506036565,
+          "pass": true,
+          "c_vs_py_abs_diff": 3.6564529182214756e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.489209004532313e-11,
+      "sha256_meta_json": "60555c144b3ba184018f1c6c155f722e6745c5216bf571a7196b4baa9f8f9a94",
+      "sha256_x_bin": "c0a44afca374524f017dc27a5dbf9977a90f16b5633fce8b329aac0d34b565e9",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "721 vs 721"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "5 vs K=5"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (72, 0), (144, 0), (216, 0), (288, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 721 of 721"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.489e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=False C=False"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.6440177253 C=0.6440177253"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "prostate7_eq_nonconvex": {
+      "run": "prostate7_eq_nonconvex",
+      "case": "PROSTATE",
+      "method": "fixed_nonconvex",
+      "K": 7,
+      "elapsed_s": 8.371,
+      "beams_gantry_couch": [
+        [
+          0,
+          0
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          102,
+          0
+        ],
+        [
+          154,
+          0
+        ],
+        [
+          206,
+          0
+        ],
+        [
+          258,
+          0
+        ],
+        [
+          308,
+          0
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 3620.617035214009,
+      "x_nonzero_beamlets": 872,
+      "total_beamlets": 989,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 58.33641790519053,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 68.000068,
+        "D98_Gy": 63.208711533854284,
+        "D2_Gy": 74.7952817852637,
+        "Dmin_Gy": 46.00806546084556,
+        "Dmax_Gy": 82.27707324736856,
+        "Dmean_Gy": 71.03575346132553,
+        "HI_D2_minus_D98_over_Rx": 0.17039073899131488,
+        "Dmax_over_Rx": 1.2099569595201258
+      },
+      "oars": {
+        "Rectum": {
+          "n_voxels": 1764,
+          "mean_Gy": 18.94789101491563,
+          "max_Gy": 68.93172175601683,
+          "D2_Gy": 64.2398652724856
+        },
+        "Bladder": {
+          "n_voxels": 11596,
+          "mean_Gy": 37.28863426499454,
+          "max_Gy": 78.72831014978937,
+          "D2_Gy": 73.35073944831181
+        },
+        "Lt_femoral_head": {
+          "n_voxels": 5957,
+          "mean_Gy": 14.79472378106925,
+          "max_Gy": 44.20661120837234,
+          "D2_Gy": 36.35896762442186
+        },
+        "Rt_femoral_head": {
+          "n_voxels": 5974,
+          "mean_Gy": 13.543714726654832,
+          "max_Gy": 45.69736695964295,
+          "D2_Gy": 35.90390058031912
+        },
+        "Penile_bulb": {
+          "n_voxels": 101,
+          "mean_Gy": 5.280439629810207,
+          "max_Gy": 14.929259137974455,
+          "D2_Gy": 14.48912373425755
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV_68 D95 >= 68 Gy",
+          "value": 68.000068,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV_68 V74.8 <= 2%",
+          "value": 1.979320531757755,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.224509631001183e-11
+        },
+        {
+          "constraint": "Rectum V65 <= 17%",
+          "value": 1.6439909297052153,
+          "pass": true,
+          "c_vs_py_abs_diff": 5.215383680479135e-12
+        },
+        {
+          "constraint": "Rectum V50 <= 35%",
+          "value": 8.219954648526077,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.6076918402395677e-11
+        },
+        {
+          "constraint": "Rectum V30 <= 60%",
+          "value": 19.671201814058957,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.104450113118219e-11
+        },
+        {
+          "constraint": "Bladder V65 <= 25%",
+          "value": 17.100724387719904,
+          "pass": true,
+          "c_vs_py_abs_diff": 1.9902302028640406e-11
+        },
+        {
+          "constraint": "Bladder V50 <= 40%",
+          "value": 24.09451535012073,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.0730084315800923e-11
+        },
+        {
+          "constraint": "Lt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "Rt femoral head Dmax <= 50 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.224509631001183e-11,
+      "sha256_meta_json": "f403556f751a999739cead877596c805fe54f569a93f75ef8530ca9c442c1dcb",
+      "sha256_x_bin": "5ab72358ecc791c9c31e275db86244935ddf759929db1b635a15fec7281d9d29",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "989 vs 989"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(0, 0), (52, 0), (102, 0), (154, 0), (206, 0), (258, 0), (308, 0)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 989 of 989"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.225e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    },
+    "liver7_craft_nonconvex": {
+      "run": "liver7_craft_nonconvex",
+      "case": "LIVER",
+      "method": "fixed_nonconvex",
+      "K": 7,
+      "elapsed_s": 23.446,
+      "beams_gantry_couch": [
+        [
+          58,
+          0
+        ],
+        [
+          106,
+          0
+        ],
+        [
+          212,
+          0
+        ],
+        [
+          328,
+          0
+        ],
+        [
+          216,
+          32
+        ],
+        [
+          226,
+          -13
+        ],
+        [
+          296,
+          17
+        ]
+      ],
+      "x_min": 0.0,
+      "x_max": 4685.390620037132,
+      "x_nonzero_beamlets": 323,
+      "total_beamlets": 458,
+      "feasible_all_dvh": true,
+      "weighted_oar_objective_Gy": 19.102820870762468,
+      "max_dvh_violation": 0.0,
+      "ptv": {
+        "D95_Gy": 60.00006,
+        "D98_Gy": 57.60611881808586,
+        "D2_Gy": 65.9850884337849,
+        "Dmin_Gy": 51.67969999778531,
+        "Dmax_Gy": 68.2385093676711,
+        "Dmean_Gy": 62.797730276465906,
+        "HI_D2_minus_D98_over_Rx": 0.1396494935949839,
+        "Dmax_over_Rx": 1.137308489461185
+      },
+      "oars": {
+        "Liver_noPTV": {
+          "n_voxels": 90252,
+          "mean_Gy": 6.282623881823212,
+          "max_Gy": 64.18435978448952,
+          "D2_Gy": 46.26862428796637
+        },
+        "Heart": {
+          "n_voxels": 33021,
+          "mean_Gy": 5.385707573045503,
+          "max_Gy": 65.18962027083606,
+          "D2_Gy": 30.411119017638377
+        },
+        "Stomach": {
+          "n_voxels": 24058,
+          "mean_Gy": 0.7914830917110706,
+          "max_Gy": 23.022127491703564,
+          "D2_Gy": 10.124578345106489
+        },
+        "SpinalCord": {
+          "n_voxels": 1042,
+          "mean_Gy": 1.6174669658255856,
+          "max_Gy": 10.132054519435343,
+          "D2_Gy": 9.489630000884649
+        },
+        "DoseFalloff_noPTV": {
+          "n_voxels": 22734,
+          "mean_Gy": 32.7675389014527,
+          "max_Gy": 70.95975323979,
+          "D2_Gy": 62.30615521995563
+        }
+      },
+      "dvh": [
+        {
+          "constraint": "PTV D95 >= 60 Gy",
+          "value": 60.00006,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "PTV V66 <= 2%",
+          "value": 1.8550474547023297,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.3296919948734285e-12
+        },
+        {
+          "constraint": "Liver-minus-PTV V30 <= 15%",
+          "value": 6.010947125825466,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.546673982806169e-11
+        },
+        {
+          "constraint": "Liver-minus-PTV V15 <= 30%",
+          "value": 15.066702122944644,
+          "pass": true,
+          "c_vs_py_abs_diff": 4.4643400087807095e-11
+        },
+        {
+          "constraint": "Heart V30 <= 5%",
+          "value": 2.0865509827079736,
+          "pass": true,
+          "c_vs_py_abs_diff": 7.973621762857874e-12
+        },
+        {
+          "constraint": "Heart V20 <= 15%",
+          "value": 5.720602041125344,
+          "pass": true,
+          "c_vs_py_abs_diff": 2.5344171206143074e-11
+        },
+        {
+          "constraint": "Stomach Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        },
+        {
+          "constraint": "SpinalCord Dmax <= 45 Gy",
+          "value": 0.0,
+          "pass": true,
+          "c_vs_py_abs_diff": 0.0
+        }
+      ],
+      "max_c_vs_py_abs_diff": 4.4643400087807095e-11,
+      "sha256_meta_json": "efa425e2aefd9c3ea5036a45d12c4e166bc024093d0c75ba0fcbe84c9e8998ce",
+      "sha256_x_bin": "09ad7ffec53e47988cdcd1da27fa4918da160cf2d123eb98aea98bffbf53bb79",
+      "checks": [
+        {
+          "check": "x length == total_beamlets",
+          "pass": true,
+          "detail": "458 vs 458"
+        },
+        {
+          "check": "x finite",
+          "pass": true,
+          "detail": "n_nonfinite=0"
+        },
+        {
+          "check": "x >= 0",
+          "pass": true,
+          "detail": "min(x)=0"
+        },
+        {
+          "check": "|B| == K",
+          "pass": true,
+          "detail": "7 vs K=7"
+        },
+        {
+          "check": "beams unique",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (328, 0), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beams are official CORT candidate angles",
+          "pass": true,
+          "detail": "[(58, 0), (106, 0), (212, 0), (328, 0), (216, 32), (226, -13), (296, 17)]"
+        },
+        {
+          "check": "beamlet counts match original .mat",
+          "pass": true,
+          "detail": "consumed 458 of 458"
+        },
+        {
+          "check": "C vs pure-Python raw-.mat agreement < 1e-9",
+          "pass": true,
+          "detail": "max abs diff = 4.464e-11"
+        },
+        {
+          "check": "feasibility flag matches C",
+          "pass": true,
+          "detail": "py=True C=True"
+        },
+        {
+          "check": "max DVH violation matches C",
+          "pass": true,
+          "detail": "py=0.0000000000 C=0.0000000000"
+        }
+      ],
+      "errors": [],
+      "PASS": true
+    }
+  },
+  "sha256": {
+    "fast_imrt_v17.c": "733dff160eb46696ac67a907295589030fdee159a763266479cd2437e6b0745c",
+    "verify_imrt_v17.py": "f11a0f6360319f3a12b82b79138c323f0ca0dcfe53eeecf6d70014209418cbd9",
+    "pack_cort_v17.py": "72bfdb374e5ac3212a8d19165eed1038b7f0e143baf9f4e5a0429b6092b5fdfa"
+  }
+}

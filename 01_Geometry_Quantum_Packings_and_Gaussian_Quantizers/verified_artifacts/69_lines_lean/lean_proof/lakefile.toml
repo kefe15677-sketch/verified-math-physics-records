@@ -1,0 +1,6 @@
+name = "lines69_lean_proof"
+defaultTargets = ["LineCert"]
+
+[[lean_lib]]
+name = "LineCert"
+roots = ["LineCert_d5_N69", "LineCert_d5_N69_Float64"]

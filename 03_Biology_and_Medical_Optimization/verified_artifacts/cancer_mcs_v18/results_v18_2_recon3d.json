@@ -1,0 +1,1184 @@
+{
+  "label": "Computational benchmark \u2014 metabolic-network benchmark, not wet-lab or clinical therapy",
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "engine": "God's Code v18.2 (Cone-Decomposition + Witness-Cached L1-Minimal BnB, 6 cores)",
+  "model": "Recon3D.json",
+  "target_blocked": "BIOMASS_reaction <= 1e-7",
+  "healthy_protected": "BIOMASS_maintenance >= 1.0 AND ATPM >= 1.0",
+  "max_k": 6,
+  "elapsed_s": 340.49,
+  "total_cmcs": 43,
+  "counts_by_size": {
+    "1": 2,
+    "2": 3,
+    "3": 8,
+    "4": 11,
+    "5": 14,
+    "6": 5
+  },
+  "exhaustiveness": {
+    "datp_n_k1": true,
+    "datp_n_k2": true,
+    "datp_n_k3": false,
+    "datp_n_k4": false,
+    "datp_n_k5": false,
+    "datp_n_k6": false,
+    "dctp_n_k1": true,
+    "dctp_n_k2": true,
+    "dctp_n_k3": false,
+    "dctp_n_k4": false,
+    "dctp_n_k5": false,
+    "dctp_n_k6": false,
+    "dgtp_n_k1": true,
+    "dgtp_n_k2": true,
+    "dgtp_n_k3": false,
+    "dgtp_n_k4": false,
+    "dgtp_n_k5": false,
+    "dgtp_n_k6": false,
+    "dttp_n_k1": true,
+    "dttp_n_k2": true,
+    "dttp_n_k3": false,
+    "dttp_n_k4": false,
+    "dttp_n_k5": false,
+    "dttp_n_k6": false
+  },
+  "stats": {
+    "lp_witness": 3861,
+    "cache_hits": 656477,
+    "lp_healthy": 120,
+    "pruned_superset": 1469,
+    "pruned_unhealthy": 77
+  },
+  "cmcs": [
+    {
+      "size": 1,
+      "reactions": [
+        "DATPtn"
+      ],
+      "reaction_names": [
+        "DATP diffusion in nucleus"
+      ],
+      "gprs": [
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "datp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 1,
+      "reactions": [
+        "DGTPtn"
+      ],
+      "reaction_names": [
+        "DGTP diffusion in nucleus"
+      ],
+      "gprs": [
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 2,
+      "reactions": [
+        "DADNK",
+        "RNDR1"
+      ],
+      "reaction_names": [
+        "Deoxyadenosine kinase",
+        "Ribonucleoside-diphosphate reductase (ADP)"
+      ],
+      "gprs": [
+        "",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "datp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 2,
+      "reactions": [
+        "DCTPtn",
+        "HMR_8476"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "HMR 8476"
+      ],
+      "gprs": [
+        "",
+        "2030_AT1 or 3177_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dctp_n"
+      ],
+      "healthy_biomass_maintenance": 746.7371,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 2,
+      "reactions": [
+        "DTDPtn",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DTDP nuclear transport",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 752.3259,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "ADKd",
+        "DADK",
+        "RNDR1"
+      ],
+      "reaction_names": [
+        "Adenylate kinase (d form)",
+        "Deoxyadenylate kinase",
+        "Ribonucleoside-diphosphate reductase (ADP)"
+      ],
+      "gprs": [
+        "26289_AT2 or 26289_AT1",
+        "204_AT1 or 203_AT1 or 122481_AT1 or 26289_AT1 or 205_AT1 or 100507855_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "datp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "DCK1n",
+        "DCTPtn",
+        "DCK2n"
+      ],
+      "reaction_names": [
+        "Deoxycytidine kinase, nuclear (ATP)",
+        "DCTP diffusion in nucleus",
+        "Deoxycytidine kinase, nuclear (UTP)"
+      ],
+      "gprs": [
+        "1633_AT1",
+        "",
+        "1633_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dctp_n"
+      ],
+      "healthy_biomass_maintenance": 746.7371,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "NDPK4n",
+        "DTTPtn",
+        "RE0453N"
+      ],
+      "reaction_names": [
+        "Nucleoside-diphosphate kinase (ATP:dTDP), nuclear",
+        "DTTP diffusion in nucleus",
+        "Nucleoside-Diphosphate Kinase"
+      ],
+      "gprs": [
+        "(4831_AT1 and 4830_AT1) or (4830_AT2 and 4831_AT1)",
+        "",
+        "4830_AT1 or 4831_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 752.3259,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "THYMDtm",
+        "r1117",
+        "DTMPK"
+      ],
+      "reaction_names": [
+        "Thymd transport",
+        "Facilitated diffusion",
+        "DTMP kinase"
+      ],
+      "gprs": [
+        "2030_AT1",
+        "",
+        "1841_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "THYMDtm",
+        "TMDS",
+        "TMDK1"
+      ],
+      "reaction_names": [
+        "Thymd transport",
+        "Thymidylate synthase",
+        "Thymidine kinase (ATP:thymidine)"
+      ],
+      "gprs": [
+        "2030_AT1",
+        "7298_AT1",
+        "7084_AT1 or 7083_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "TMDK1m",
+        "r1117",
+        "DTMPK"
+      ],
+      "reaction_names": [
+        "Thymidine kinase (ATP:thymidine)",
+        "Facilitated diffusion",
+        "DTMP kinase"
+      ],
+      "gprs": [
+        "7084_AT1",
+        "",
+        "1841_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "TMDK1m",
+        "TMDS",
+        "TMDK1"
+      ],
+      "reaction_names": [
+        "Thymidine kinase (ATP:thymidine)",
+        "Thymidylate synthase",
+        "Thymidine kinase (ATP:thymidine)"
+      ],
+      "gprs": [
+        "7084_AT1",
+        "7298_AT1",
+        "7084_AT1 or 7083_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 3,
+      "reactions": [
+        "EX_dad_2_e",
+        "PUNP2",
+        "RNDR1"
+      ],
+      "reaction_names": [
+        "Deoxyadenosine exchange",
+        "Purine-nucleoside phosphorylase (Deoxyadenosine)",
+        "Ribonucleoside-diphosphate reductase (ADP)"
+      ],
+      "gprs": [
+        "",
+        "4860_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "datp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "DGSNt",
+        "EX_thymd_e",
+        "TMDS",
+        "TMDPP"
+      ],
+      "reaction_names": [
+        "Deoyguanosine transport via diffusion",
+        "Thymidine exchange",
+        "Thymidylate synthase",
+        "Thymidine phosphorylase"
+      ],
+      "gprs": [
+        "3177_AT1",
+        "",
+        "7298_AT1",
+        "1890_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "DGSNtm",
+        "RNTR2",
+        "RNDR2",
+        "DGK1"
+      ],
+      "reaction_names": [
+        "Deoyguanosine transport in mitochondria",
+        "Ribonucleoside triphosphate reductase  GTP ",
+        "Ribonucleoside-diphosphate reductase (GDP)",
+        "Deoxyguanylate kinase (dGMP:ATP)"
+      ],
+      "gprs": [
+        "",
+        "50484_AT1 and 6240_AT1 and 6241_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "2987_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "DGSNtm",
+        "RNTR2",
+        "RNDR2",
+        "DGNSK"
+      ],
+      "reaction_names": [
+        "Deoyguanosine transport in mitochondria",
+        "Ribonucleoside triphosphate reductase  GTP ",
+        "Ribonucleoside-diphosphate reductase (GDP)",
+        "Deoxyguanosine kinase"
+      ],
+      "gprs": [
+        "",
+        "50484_AT1 and 6240_AT1 and 6241_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "1716_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "DURAD2",
+        "EX_thym_e",
+        "EX_thymd_e",
+        "TMDS"
+      ],
+      "reaction_names": [
+        "Dihydrothymin dehydrogenase (NADP)",
+        "Thymine exchange",
+        "Thymidine exchange",
+        "Thymidylate synthase"
+      ],
+      "gprs": [
+        "1806_AT1",
+        "",
+        "",
+        "7298_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "EX_thym_e",
+        "EX_56dthm_e",
+        "EX_thymd_e",
+        "TMDS"
+      ],
+      "reaction_names": [
+        "Thymine exchange",
+        "Exchange of 5, 6-Dihydrothymine",
+        "Thymidine exchange",
+        "Thymidylate synthase"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "7298_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "UMPK5",
+        "RE0452M",
+        "DTMPKm",
+        "DTMPK"
+      ],
+      "reaction_names": [
+        "UMP kinase (dATP)",
+        "DTMP Kinase",
+        "DTMP kinase in mitochondria",
+        "DTMP kinase"
+      ],
+      "gprs": [
+        "51727_AT1",
+        "",
+        "1841_AT1",
+        "1841_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "RNTR2",
+        "RNDR2",
+        "DGK2m",
+        "DGK1"
+      ],
+      "reaction_names": [
+        "Ribonucleoside triphosphate reductase  GTP ",
+        "Ribonucleoside-diphosphate reductase (GDP)",
+        "Deoxyguanylate kinase (dGMP:dATP) (mitochondrial)",
+        "Deoxyguanylate kinase (dGMP:ATP)"
+      ],
+      "gprs": [
+        "50484_AT1 and 6240_AT1 and 6241_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "",
+        "2987_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "RNTR2",
+        "RNDR2",
+        "DGNSKm",
+        "DGK1"
+      ],
+      "reaction_names": [
+        "Ribonucleoside triphosphate reductase  GTP ",
+        "Ribonucleoside-diphosphate reductase (GDP)",
+        "Deoxyguanosine kinase",
+        "Deoxyguanylate kinase (dGMP:ATP)"
+      ],
+      "gprs": [
+        "50484_AT1 and 6240_AT1 and 6241_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "1716_AT5 or 1716_AT1 or 1716_AT4 or 1716_AT2 or 1716_AT3",
+        "2987_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "RNTR2",
+        "RNDR2",
+        "DGNSKm",
+        "DGNSK"
+      ],
+      "reaction_names": [
+        "Ribonucleoside triphosphate reductase  GTP ",
+        "Ribonucleoside-diphosphate reductase (GDP)",
+        "Deoxyguanosine kinase",
+        "Deoxyguanosine kinase"
+      ],
+      "gprs": [
+        "50484_AT1 and 6240_AT1 and 6241_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "1716_AT5 or 1716_AT1 or 1716_AT4 or 1716_AT2 or 1716_AT3",
+        "1716_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "RNTR2",
+        "RNDR2",
+        "EX_dgsn_e",
+        "PUNP4"
+      ],
+      "reaction_names": [
+        "Ribonucleoside triphosphate reductase  GTP ",
+        "Ribonucleoside-diphosphate reductase (GDP)",
+        "Deoxyguanosine exchange",
+        "Purine-nucleoside phosphorylase (Deoxyguanosine)"
+      ],
+      "gprs": [
+        "50484_AT1 and 6240_AT1 and 6241_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "",
+        "4860_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dgtp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 4,
+      "reactions": [
+        "RE0452M",
+        "RE0453C",
+        "DTMPKm",
+        "DTMPK"
+      ],
+      "reaction_names": [
+        "DTMP Kinase",
+        "Nucleoside-Diphosphate Kinase",
+        "DTMP kinase in mitochondria",
+        "DTMP kinase"
+      ],
+      "gprs": [
+        "",
+        "",
+        "1841_AT1",
+        "1841_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DUDPtn",
+        "IDPtn",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "DUDP nuclear transport",
+        "IDP nuclear transport",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DUDPtn",
+        "ITPtn",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "DUDP nuclear transport",
+        "ITP nuclear transport",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "IDPtn",
+        "UTPtn",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "IDP nuclear transport",
+        "UTP diffusion in nucleus",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 746.7371,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "IDPtn",
+        "RE0456N",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "IDP nuclear transport",
+        "Ribonucleoside-Diphosphate Reductase",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "50484_AT1",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "IDPtn",
+        "DTTPtn",
+        "HMR_6617"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "IDP nuclear transport",
+        "DTTP diffusion in nucleus",
+        "HMR 6617"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "IDPtn",
+        "DTTPtn",
+        "HMR_6619"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "IDP nuclear transport",
+        "DTTP diffusion in nucleus",
+        "HMR 6619"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "IDPtn",
+        "DTTPtn",
+        "NDPK6n"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "IDP nuclear transport",
+        "DTTP diffusion in nucleus",
+        "Nucleoside-diphosphate kinase (ATP:dUDP), nuclear"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        "(4831_AT1 and 4830_AT1) or (4830_AT2 and 4831_AT1)"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "ITPtn",
+        "UTPtn",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "ITP nuclear transport",
+        "UTP diffusion in nucleus",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 746.7371,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "ITPtn",
+        "RE0456N",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "ITP nuclear transport",
+        "Ribonucleoside-Diphosphate Reductase",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "50484_AT1",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "ITPtn",
+        "DTTPtn",
+        "HMR_6617"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "ITP nuclear transport",
+        "DTTP diffusion in nucleus",
+        "HMR 6617"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "ITPtn",
+        "DTTPtn",
+        "HMR_6619"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "ITP nuclear transport",
+        "DTTP diffusion in nucleus",
+        "HMR 6619"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "ITPtn",
+        "DTTPtn",
+        "NDPK6n"
+      ],
+      "reaction_names": [
+        "DCTP diffusion in nucleus",
+        "DITP nuclear transport",
+        "ITP nuclear transport",
+        "DTTP diffusion in nucleus",
+        "Nucleoside-diphosphate kinase (ATP:dUDP), nuclear"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "",
+        "(4831_AT1 and 4830_AT1) or (4830_AT2 and 4831_AT1)"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "DNDPt14m",
+        "DNDPt37m",
+        "DNDPt5m",
+        "DNDPt61m",
+        "DTMPK"
+      ],
+      "reaction_names": [
+        "DUDP transport via dTDP antiport",
+        "DUTP transport via dTDP antiport",
+        "DATP transport via dTDP antiport",
+        "DGTP transport via dTDP antiport",
+        "DTMP kinase"
+      ],
+      "gprs": [
+        "60386_AT1",
+        "60386_AT1",
+        "60386_AT1",
+        "60386_AT1",
+        "1841_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 5,
+      "reactions": [
+        "r1043",
+        "DADNt4",
+        "PUNP2",
+        "RNDR1",
+        "HMR_6363"
+      ],
+      "reaction_names": [
+        "Concentrative Nucleoside Transporter (CNT) TCDB:2.A.41.2.3",
+        "Deoxyadenosine transport via diffusion",
+        "Purine-nucleoside phosphorylase (Deoxyadenosine)",
+        "Ribonucleoside-diphosphate reductase (ADP)",
+        "HMR 6363"
+      ],
+      "gprs": [
+        "9154_AT1 or 64078_AT1",
+        "3177_AT1",
+        "4860_AT1",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "64078_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "datp_n"
+      ],
+      "healthy_biomass_maintenance": 755.0032,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 6,
+      "reactions": [
+        "CYTK12",
+        "HMR_8476",
+        "CYTK9",
+        "NDPK7",
+        "UMPK6",
+        "RNTR3"
+      ],
+      "reaction_names": [
+        "Cytidylate kinase (dCMP,dCTP)",
+        "HMR 8476",
+        "Cytidylate kinase (CMP,dCTP)",
+        "Nucleoside-diphosphate kinase (ATP:dCDP)",
+        "UMP kinase (dCTP)",
+        "Ribonucleoside triphosphate reductase  CTP "
+      ],
+      "gprs": [
+        "51727_AT1",
+        "2030_AT1 or 3177_AT1",
+        "51727_AT1",
+        "4832_AT1 or (4831_AT1 and 4830_AT1) or 10201_AT1 or 29922_AT2 or 29922_AT1 or (4831_AT1 and 4830_AT2)",
+        "51727_AT1",
+        "50484_AT1 and 6240_AT1 and 6241_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dctp_n"
+      ],
+      "healthy_biomass_maintenance": 730.6783,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 6,
+      "reactions": [
+        "DCK1n",
+        "DITPtn",
+        "DUDPtn",
+        "IDPtn",
+        "DCK2n",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "Deoxycytidine kinase, nuclear (ATP)",
+        "DITP nuclear transport",
+        "DUDP nuclear transport",
+        "IDP nuclear transport",
+        "Deoxycytidine kinase, nuclear (UTP)",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "1633_AT1",
+        "",
+        "",
+        "",
+        "1633_AT1",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 6,
+      "reactions": [
+        "DCYTDn",
+        "DITPtn",
+        "DUDPtn",
+        "IDPtn",
+        "HMR_8476",
+        "DTTPtn"
+      ],
+      "reaction_names": [
+        "Deoxycytidine deaminase, nuclear",
+        "DITP nuclear transport",
+        "DUDP nuclear transport",
+        "IDP nuclear transport",
+        "HMR 8476",
+        "DTTP diffusion in nucleus"
+      ],
+      "gprs": [
+        "57379_AT1",
+        "",
+        "",
+        "",
+        "2030_AT1 or 3177_AT1",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 6,
+      "reactions": [
+        "DITPtn",
+        "DUDPtn",
+        "IDPtn",
+        "HMR_8476",
+        "DTTPtn",
+        "DURItn"
+      ],
+      "reaction_names": [
+        "DITP nuclear transport",
+        "DUDP nuclear transport",
+        "IDP nuclear transport",
+        "HMR 8476",
+        "DTTP diffusion in nucleus",
+        "Deoxyuridine  transport in nucleus"
+      ],
+      "gprs": [
+        "",
+        "",
+        "",
+        "2030_AT1 or 3177_AT1",
+        "",
+        ""
+      ],
+      "blocked_dna_precursors": [
+        "dttp_n"
+      ],
+      "healthy_biomass_maintenance": 731.4507,
+      "healthy_atpm": 1000.0
+    },
+    {
+      "size": 6,
+      "reactions": [
+        "GALt1r",
+        "EX_dcmp_e",
+        "RNDR3",
+        "EX_dcyt_e",
+        "DCMPDA",
+        "RNTR3"
+      ],
+      "reaction_names": [
+        "Galactose transport (uniport)",
+        "DCMP exchange",
+        "Ribonucleoside-diphosphate reductase (CDP)",
+        "Deoxycytidine exchange",
+        "DCMP deaminase",
+        "Ribonucleoside triphosphate reductase  CTP "
+      ],
+      "gprs": [
+        "29988_AT1 or 6513_AT1 or 6515_AT1 or 6514_AT1 or 81031_AT1",
+        "",
+        "(6240_AT1 and 6241_AT1) or 50484_AT1",
+        "",
+        "1635_AT1",
+        "50484_AT1 and 6240_AT1 and 6241_AT1"
+      ],
+      "blocked_dna_precursors": [
+        "dctp_n"
+      ],
+      "healthy_biomass_maintenance": 722.6488,
+      "healthy_atpm": 1000.0
+    }
+  ]
+}

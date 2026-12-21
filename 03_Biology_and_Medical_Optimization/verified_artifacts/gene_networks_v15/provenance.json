@@ -1,0 +1,226 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "source_repo": "https://github.com/sybila/biodivine-boolean-models",
+  "git_commit": "314b2fed94689c38d3aaaf8101ed622b3501c7f7",
+  "models": [
+    {
+      "id": "023",
+      "tier": "calibration",
+      "dir": "[id-023]__[var-9]__[in-1]__[MAMMALIAN-CELL-CYCLE-2006]",
+      "name": "MAMMALIAN-CELL-CYCLE-2006",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-023]__[var-9]__[in-1]__[MAMMALIAN-CELL-CYCLE-2006]/model.bnet",
+      "sha256": "8b7964a6f16367183e5d2d2506c472a2b3609668e3cbc8693145d7f44191d7c0",
+      "n_rules": 9,
+      "n_inputs_missing_lhs": 1,
+      "n_vars_meta": 9,
+      "n_inputs_meta": 1,
+      "n_regs_meta": 34,
+      "phenotype_candidates": [],
+      "bib": "@article{bbm-023,\n  title={Dynamical analysis of a generic {Boolean} model for the control of the mammalian cell cycle},"
+    },
+    {
+      "id": "095",
+      "tier": "calibration",
+      "dir": "[id-095]__[var-9]__[in-1]__[FISSION-YEAST-2008]",
+      "name": "FISSION-YEAST-2008",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-095]__[var-9]__[in-1]__[FISSION-YEAST-2008]/model.bnet",
+      "sha256": "5aaf0fa649bb82064c17e3c9b2fc829067b05110d4031467ad3bee93fc24678b",
+      "n_rules": 9,
+      "n_inputs_missing_lhs": 1,
+      "n_vars_meta": 9,
+      "n_inputs_meta": 1,
+      "n_regs_meta": 27,
+      "phenotype_candidates": [],
+      "bib": "@article{bbm-095,\n  title={Boolean network model predicts cell cycle sequence of fission yeast},\n  author={Davidich, Mar"
+    },
+    {
+      "id": "063",
+      "tier": "calibration",
+      "dir": "[id-063]__[var-10]__[in-3]__[LAC-OPERON]",
+      "name": "LAC-OPERON",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-063]__[var-10]__[in-3]__[LAC-OPERON]/model.bnet",
+      "sha256": "54c3b2147236412878a7db952eae6b231edfc4c69d538b46bcb87cb53f30d6dd",
+      "n_rules": 10,
+      "n_inputs_missing_lhs": 3,
+      "n_vars_meta": 10,
+      "n_inputs_meta": 3,
+      "n_regs_meta": 22,
+      "phenotype_candidates": [],
+      "bib": "@article{bbm-063,\n  title={Boolean models can explain bistability in the lac operon},\n  author={Veliz-Cuba, Alan and Sti"
+    },
+    {
+      "id": "003",
+      "tier": "calibration",
+      "dir": "[id-003]__[var-19]__[in-1]__[MAMMALIAN-CELL-CYCLE]",
+      "name": "MAMMALIAN-CELL-CYCLE",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-003]__[var-19]__[in-1]__[MAMMALIAN-CELL-CYCLE]/model.bnet",
+      "sha256": "4ce3bdf3d0ae7b1091e9daf7eb070e494b0f744356e1f417a61dfad90e4f48a3",
+      "n_rules": 19,
+      "n_inputs_missing_lhs": 1,
+      "n_vars_meta": 19,
+      "n_inputs_meta": 1,
+      "n_regs_meta": 51,
+      "phenotype_candidates": [],
+      "bib": "@article{bbm-003,\n  title={Modeling {ERBB} receptor-regulated {G1/S} transition to find novel targets for de novo trastu"
+    },
+    {
+      "id": "070",
+      "tier": "hard_cancer",
+      "dir": "[id-070]__[var-49]__[in-4]__[MAPK-CANCER-CELL-FATE]",
+      "name": "MAPK-CANCER-CELL-FATE",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-070]__[var-49]__[in-4]__[MAPK-CANCER-CELL-FATE]/model.bnet",
+      "sha256": "1e7e0959f6c3bfa36c04b63a2148eee5dbfafe508f49482198b5ddd4a83a98db",
+      "n_rules": 49,
+      "n_inputs_missing_lhs": 4,
+      "n_vars_meta": 49,
+      "n_inputs_meta": 4,
+      "n_regs_meta": 104,
+      "phenotype_candidates": [
+        "v_Apoptosis",
+        "v_Growth_Arrest",
+        "v_Proliferation"
+      ],
+      "bib": "@article{bbm-070,\n  title={Integrative modelling of the influence of MAPK network on cancer cell fate decision},\n  autho"
+    },
+    {
+      "id": "025",
+      "tier": "hard_cancer",
+      "dir": "[id-025]__[var-54]__[in-6]__[T-LGL-SURVIVAL-NETWORK-2011]",
+      "name": "T-LGL-SURVIVAL-NETWORK-2011",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-025]__[var-54]__[in-6]__[T-LGL-SURVIVAL-NETWORK-2011]/model.bnet",
+      "sha256": "875758a3e2d1a3890bbcc0db5554eb784b4800fb066698dcbda17352498b29d1",
+      "n_rules": 54,
+      "n_inputs_missing_lhs": 6,
+      "n_vars_meta": 54,
+      "n_inputs_meta": 6,
+      "n_regs_meta": 195,
+      "phenotype_candidates": [
+        "v_Apoptosis",
+        "v_Caspase",
+        "v_PLCG1",
+        "v_Proliferation"
+      ],
+      "bib": "@article{bbm-025,\n  title={Dynamical and structural analysis of a {T} cell survival network identifies novel candidate t"
+    },
+    {
+      "id": "051",
+      "tier": "hard_cancer",
+      "dir": "[id-051]__[var-69]__[in-1]__[COLITIS-ASSOCIATED-COLON-CANCER]",
+      "name": "COLITIS-ASSOCIATED-COLON-CANCER",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-051]__[var-69]__[in-1]__[COLITIS-ASSOCIATED-COLON-CANCER]/model.bnet",
+      "sha256": "e9e7196255646b85c010ab1d1e9044299979dfc099d2a3e1aab73351200a4470",
+      "n_rules": 69,
+      "n_inputs_missing_lhs": 1,
+      "n_vars_meta": 69,
+      "n_inputs_meta": 1,
+      "n_regs_meta": 153,
+      "phenotype_candidates": [
+        "v_Apoptosis",
+        "v_CASP3",
+        "v_CASP8",
+        "v_CASP9",
+        "v_Proliferation"
+      ],
+      "bib": "@article{bbm-051,\n  title={Network modelling reveals the mechanism underlying colitis-associated colon cancer and identi"
+    },
+    {
+      "id": "232",
+      "tier": "hard_cancer",
+      "dir": "[id-232]__[var-109]__[in-8]__[BREAST-CANCER-PATHWAYS-MCF7-COMPLETE]",
+      "name": "BREAST-CANCER-PATHWAYS-MCF7-COMPLETE",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-232]__[var-109]__[in-8]__[BREAST-CANCER-PATHWAYS-MCF7-COMPLETE]/model.bnet",
+      "sha256": "a205d6dfe786731dfb4c567c60b43b96522a5b5992d8fae4f7b207feda04c387",
+      "n_rules": 109,
+      "n_inputs_missing_lhs": 8,
+      "n_vars_meta": 109,
+      "n_inputs_meta": 8,
+      "n_regs_meta": 275,
+      "phenotype_candidates": [
+        "v_CASP3",
+        "v_CASP8",
+        "v_CASP9"
+      ],
+      "bib": "@article{bbm-232,\n\tauthor = {Taoma, Kittisak and Ruengjitchatchawalya, Marasri and Liangruksa, Monrudee and Laomettachit"
+    },
+    {
+      "id": "002",
+      "tier": "hard_signaling",
+      "dir": "[id-002]__[var-130]__[in-9]__[SIGNAL-TRANSDUCTION-IN-FIBROBLASTS]",
+      "name": "SIGNAL-TRANSDUCTION-IN-FIBROBLASTS",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-002]__[var-130]__[in-9]__[SIGNAL-TRANSDUCTION-IN-FIBROBLASTS]/model.bnet",
+      "sha256": "37bde55b561e3927fe79f7d0a54b010bc69073fb3373980d4f94ab02b16ab80a",
+      "n_rules": 130,
+      "n_inputs_missing_lhs": 9,
+      "n_vars_meta": 130,
+      "n_inputs_meta": 9,
+      "n_regs_meta": 557,
+      "phenotype_candidates": [
+        "v_B_Arrestin"
+      ],
+      "bib": "@article{bbm-002,\n  title={Emergent decision-making in biological signal transduction networks},\n  author={Helikar, Tom{"
+    },
+    {
+      "id": "050",
+      "tier": "hard_immune",
+      "dir": "[id-050]__[var-154]__[in-34]__[CD4-T-CELL-SIGNALING]",
+      "name": "CD4-T-CELL-SIGNALING",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-050]__[var-154]__[in-34]__[CD4-T-CELL-SIGNALING]/model.bnet",
+      "sha256": "24722017d5be15ab31cf9a8c3dfc31139a80313c7a69196f8ab77b0945444209",
+      "n_rules": 154,
+      "n_inputs_missing_lhs": 34,
+      "n_vars_meta": 154,
+      "n_inputs_meta": 34,
+      "n_regs_meta": 351,
+      "phenotype_candidates": [
+        "v_proliferation"
+      ],
+      "bib": "@article{bbm-050,\n  title={Design, assessment, and in vivo evaluation of a computational model illustrating the role of "
+    },
+    {
+      "id": "079",
+      "tier": "hard_cancer",
+      "dir": "[id-079]__[var-184]__[in-13]__[COLORECTAL-TUMORIGENESIS]",
+      "name": "COLORECTAL-TUMORIGENESIS",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-079]__[var-184]__[in-13]__[COLORECTAL-TUMORIGENESIS]/model.bnet",
+      "sha256": "c10ea400aa065299947bd308eb9e729205103e12c8883a11c595c8b1e38907c5",
+      "n_rules": 184,
+      "n_inputs_missing_lhs": 13,
+      "n_vars_meta": 184,
+      "n_inputs_meta": 13,
+      "n_regs_meta": 747,
+      "phenotype_candidates": [
+        "v_B_Arrestin",
+        "v_Casp_3",
+        "v_Casp_8",
+        "v_Casp_9"
+      ],
+      "bib": "@article{bbm-079,\n  title={Attractor landscape analysis of colorectal tumorigenesis and its reversion},\n  author={Cho, S"
+    },
+    {
+      "id": "001",
+      "tier": "hard_immune",
+      "dir": "[id-001]__[var-302]__[in-19]__[SIGNALING-IN-MACROPHAGE-ACTIVATION]",
+      "name": "SIGNALING-IN-MACROPHAGE-ACTIVATION",
+      "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-001]__[var-302]__[in-19]__[SIGNALING-IN-MACROPHAGE-ACTIVATION]/model.bnet",
+      "sha256": "ea60f90ecab55c939f44648dc24608d5779916f7d1df54200f1e85681a4951d4",
+      "n_rules": 302,
+      "n_inputs_missing_lhs": 19,
+      "n_vars_meta": 302,
+      "n_inputs_meta": 19,
+      "n_regs_meta": 533,
+      "phenotype_candidates": [
+        "v_Apoptosis",
+        "v_Apoptosome",
+        "v_CASP1",
+        "v_CASP10",
+        "v_CASP2",
+        "v_CASP3cytoplasm",
+        "v_CASP3gene",
+        "v_CASP3nucleus",
+        "v_CASP4",
+        "v_CASP6cytoplasm"
+      ],
+      "bib": "@article{bbm-001,\n  title={A logic-based diagram of signalling pathways central to macrophage activation},\n  author={Raz"
+    }
+  ]
+}

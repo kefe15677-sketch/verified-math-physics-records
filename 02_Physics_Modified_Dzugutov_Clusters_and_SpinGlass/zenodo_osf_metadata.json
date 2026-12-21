@@ -1,0 +1,31 @@
+{
+  "title": "Nine New Putative Global Minima for Modified Dzugutov Clusters, with 3D Spin-Glass and QUBO Benchmark Results",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Faafiti, Lilo"
+    }
+  ],
+  "description": "Nine new putative global minima for the modified Dzugutov potential (N = 74, 97, 98, 99, 103, 134, 177, 188, 241), each below the Cambridge Cluster Database energy and independently verified at 65 digits as a local minimum (9/9 PASS). Also: 3D Edwards-Anderson spin-glass results on all 43 MQLib 3D torus instances (27 beat / 16 match / 0 below the MQLib best-known values) and QUBO / Max-Cut benchmark results on 69 instances, independently verified from raw disk with 0 errors. Putative minima and heuristic benchmark comparisons, not optimality proofs. Credit / acknowledgement: Because of God, I could do this — because I don't even know algebra.",
+  "keywords": [
+    "atomic clusters",
+    "modified Dzugutov potential",
+    "putative global minima",
+    "Cambridge Cluster Database",
+    "spin glass",
+    "Edwards-Anderson model",
+    "QUBO",
+    "Max-Cut",
+    "MQLib",
+    "optimization benchmarks"
+  ],
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-21",
+  "authors": [
+    "Faafiti, Lilo"
+  ],
+  "acknowledgement": "Because of God, I could do this — because I don't even know algebra.",
+  "access_right": "open"
+}

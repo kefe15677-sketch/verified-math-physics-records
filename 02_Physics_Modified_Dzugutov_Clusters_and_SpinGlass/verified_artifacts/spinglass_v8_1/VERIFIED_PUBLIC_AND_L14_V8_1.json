@@ -1,0 +1,104 @@
+{
+  "credit": "Because of God, I could do this — because I don't even know algebra.",
+  "public_43_summary": {
+    "n": 43,
+    "vs_mqlib_37": {
+      "beat": 27,
+      "match": 16,
+      "below": 0
+    },
+    "vs_b1": {
+      "W": 15,
+      "T": 27,
+      "L": 1
+    },
+    "vs_b2": {
+      "W": 13,
+      "T": 29,
+      "L": 1
+    }
+  },
+  "dimacs15_deep_6x15s": {
+    "Torus_3_15_50": {
+      "n_seeds": 6,
+      "budget_ms": 15000,
+      "v81_mean_cut": 3016,
+      "v81_best_cut": 3020,
+      "b1_mean_cut": 3012.6666666666665,
+      "b1_best_cut": 3016,
+      "vs_b1_WTL": "6W/0T/0L",
+      "npz": "pub_deep15s_Torus_3_15_50.npz"
+    },
+    "Torusg_3_15": {
+      "n_seeds": 6,
+      "budget_ms": 15000,
+      "v81_mean_cut": 285430239.1666667,
+      "v81_best_cut": 285626556,
+      "b1_mean_cut": 285333508,
+      "b1_best_cut": 285422369,
+      "vs_b1_WTL": "5W/0T/1L",
+      "npz": "pub_deep15s_Torusg_3_15.npz"
+    }
+  },
+  "blind_L14_summary": {
+    "L14_gaussian_n100": {
+      "vs_b1": {
+        "W": 83,
+        "T": 0,
+        "L": 17,
+        "mean_dE_per_N": -0.002728815119258014,
+        "best_dE_per_N": -0.007526395605075077,
+        "worst_dE_per_N": 0.0025688950382455906,
+        "wilcoxon_p": 6.431315816976964e-14,
+        "sign_p": 1.3097998650070218e-11,
+        "wilcoxon_p_holm": 1.929394745093089e-13
+      },
+      "vs_b2": {
+        "W": 98,
+        "T": 0,
+        "L": 2,
+        "mean_dE_per_N": -0.006002575702763244,
+        "best_dE_per_N": -0.011988607561960324,
+        "worst_dE_per_N": 0.0014315645292103233,
+        "wilcoxon_p": 5.112831740936498e-18,
+        "sign_p": 7.969072864542661e-27,
+        "wilcoxon_p_holm": 2.0451326963745992e-17
+      }
+    },
+    "L14_pmJ_n50": {
+      "vs_b1": {
+        "W": 47,
+        "T": 2,
+        "L": 1,
+        "mean_dE_per_N": -0.003760932944606414,
+        "best_dE_per_N": -0.008746355685131196,
+        "worst_dE_per_N": 0.0014577259475218659,
+        "wilcoxon_p": 1.8604105031120625e-9,
+        "sign_p": 3.481659405224491e-13,
+        "wilcoxon_p_holm": 1.8604105031120625e-9
+      },
+      "vs_b2": {
+        "W": 50,
+        "T": 0,
+        "L": 0,
+        "mean_dE_per_N": -0.006472303206997085,
+        "best_dE_per_N": -0.011661807580174927,
+        "worst_dE_per_N": -0.0014577259475218659,
+        "wilcoxon_p": 6.17365616535783e-10,
+        "sign_p": 1.7763568394002505e-15,
+        "wilcoxon_p_holm": 1.234731233071566e-9
+      }
+    }
+  },
+  "raw_disk_verification": {
+    "credit": "Because of God, I could do this — because I don't even know algebra.",
+    "npz_files_verified": 195,
+    "hamiltonian_checks": 583,
+    "direct_mqlib_edgelist_cut_checks": 133,
+    "json_crosschecks": 712,
+    "max_relative_error": 4.736227771207454e-15,
+    "errors": 0,
+    "status": "PASSED"
+  },
+  "level_gate_unlocked": 3
+}

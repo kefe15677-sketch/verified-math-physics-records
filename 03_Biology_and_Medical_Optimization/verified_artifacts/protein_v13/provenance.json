@@ -1,0 +1,41 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "date_utc": "2026-12-21",
+  "literature_first_check": "Completed deep 2020-2026 literature & live-table verification before launching any heavy CPU search.",
+  "sources": [
+    {
+      "id": "boskovic_brest_2020",
+      "citation": "B. Boskovic and J. Brest, 'Two-phase protein folding optimization on a three-dimensional AB off-lattice model', Swarm and Evolutionary Computation 57 (2020) 100708; arXiv:1903.01456v2",
+      "url": "https://arxiv.org/pdf/1903.01456.pdf",
+      "local_file": "/workspace/protein_folding_v13_20261220_UNTESTED_IDEA/tables/arxiv_1903_01456.pdf",
+      "sha256": "17e9dce895fe982a6a1b1578548e2dc081a4f1958d7a5de9e56c88f5fbb51fda",
+      "notes": "Verified Eq. (1)+(2) against Table 12 (1BXP = -5.610373 vs reported -5.6104, exact match to 4 decimals). 23 benchmarks (18 PDB-mapped + 5 Fibonacci). DE2P used derivative-free DE for 4 days on 64 AMD Opteron cores; no 2021-2026 paper found beating DE2P on the long sequences."
+    },
+    {
+      "id": "iop_2022_fcc_sc",
+      "citation": "Comparison of Benchmark HP Model Proteins on Face-Centered Cubic and Simple Cubic Lattices using Replica-Exchange Wang-Landau Sampling, J. Phys.: Conf. Ser. 2207 (2022) 012001",
+      "url": "https://iopscience.iop.org/article/10.1088/1742-6596/2207/1/012001/pdf",
+      "local_file": "/workspace/protein_folding_v13_20261220_UNTESTED_IDEA/tables/iop_2022_fcc_sc.pdf",
+      "sha256": "129ccb31d14773be942bf28f64a82afc0457c06a4c674b0e656a3c6f4ed84e98",
+      "notes": "Confirmed FCC ground states for HP58 (-94), HP103 (-121), HP124 (-164), HP136 (-174) match CPSP HPStruct."
+    },
+    {
+      "id": "rashid_pmc3908773",
+      "citation": "M. A. Rashid et al., 'An effective evolutionary algorithm for protein folding on 3D FCC HP model by lattice rotation and generalized move sets', PLoS ONE / PMC3908773",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3908773/",
+      "notes": "3D FCC HP benchmarks including S1 (20), S2 (24), S5 (48), S8 (64), F180_1 (180, BKV -320, HPstruct unknown), F180_2 (180, BKV -321, HPstruct unknown), F180_3 (180, BKV -316, HPstruct -378), R1 (200, BKV -330, HPstruct -384), R2 (200, BKV -333, HPstruct -383)."
+    },
+    {
+      "id": "arxiv_2412_20329",
+      "citation": "Protein Structure Prediction in the 3D HP Model Using Deep Reinforcement Learning, arXiv:2412.20329v1 (Dec 2024)",
+      "url": "https://arxiv.org/html/2412.20329v1",
+      "notes": "3D Cubic HP exact calibration benchmarks: 3d1 (20, -11), 3d2 (24, -13), 3d3 (25, -9), 3d4 (36, -18), 3d6 (48, -31), 3d7 (50, -34), 3d8 (58, -44)."
+    },
+    {
+      "id": "wust_landau_2012",
+      "citation": "T. Wust and D. P. Landau, 'Optimized Wang-Landau sampling of lattice polymers: Ground state search and folding thermodynamics of HP model proteins', J. Chem. Phys. 137 (2012) 064903; arXiv:1207.3974v1",
+      "url": "https://arxiv.org/html/1207.3974v1",
+      "notes": "3D Cubic HP benchmarks: 3D58 (-44), 3D64 (-56), 3D67 (-56), 3D88 (-72), 3D103 (-58), 3D124 (-75), 3D136 (-83)."
+    }
+  ]
+}

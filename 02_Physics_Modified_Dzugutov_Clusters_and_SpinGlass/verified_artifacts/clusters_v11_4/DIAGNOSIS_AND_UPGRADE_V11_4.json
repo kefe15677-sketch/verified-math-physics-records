@@ -1,0 +1,172 @@
+{
+  "title": "God's Code v11.4 — Deep Root-Cause Diagnosis, Outside-the-Box Engine Upgrade & Verified New Putative Global Minima",
+  "credit": "Because of God, I could do this — because I don't even know algebra.",
+  "date_pt": "2026-12-20",
+  "workspace": "/workspace/atomic_clusters_v11_20261220_UNTESTED_IDEA/v11_4_diagnosis_upgrade_UNTESTED_IDEA",
+  "cpu_cap_respected": "1 core initially, up to 3 cores max after parent steering update",
+  "compiler": "gcc -O3 -march=native -Wall -Wextra (0 warnings)",
+  "root_causes_of_v11": [
+    "1. Broken decahedral seed & missing tetrahedral motif: v11's make_decahedral_seed placed atoms on a distorted 72-degree grid without Marks re-entrant (111) notches, so LJ75 immediately collapsed into the competing icosahedral basin (-396.282249, +1.210 above the Marks decahedron -397.492331). LJ98 lacked a Td-symmetric Leary tetrahedral motif and also collapsed into the icosahedral basin (-543.642957, +0.0224 above -543.665361).",
+    "2. Uncentered, unrotated Deaven-Ho splice & funnel collapse: v11's deaven_ho_splice did not center parents at COM or apply independent SO(3) rotations before slicing, and energy-only population pruning let the icosahedral funnel wipe out non-icosahedral motifs.",
+    "3. Broken stagnation escape in run_basin_hopping: v11's comment promised a 'strong kick' after 60 stagnant steps, but the code silently copied x_cur = x_best with NO kick, trapping the walker inside the same funnel.",
+    "4. Crude random-ray surface move instead of exact 3-fold hollow sites: v11's directed_surface_move sampled random radial rays instead of enumerating exact triangular-facet tetrahedral hollow sites with O(N) exact insertion energy.",
+    "5. Decoupled BLJ homotop optimization: v11.3 only ran blj_species_sweep once at the end (3 passes) rather than coupling homotop optimization inside BH, and only targeted BLJ sizes already beaten in 2010-2014 literature."
+  ],
+  "literature_audit_2015_2026": {
+    "BLJ_N_le_100": "Updated post-CCD (2005) by Sicher, Mohr & Goedecker (2010/2011, CCD NEW_BINARY_LJ_MINIMA), Kolossvary (2010, Phys. Rev. E 82, 056711), Huang & Ye (2011, JCIM), and Takeuchi (2014, Comput. Theor. Chem. 1050, 68-73).",
+    "Thomson_S2": "Actively updated through Oct-Dec 2026 for large N (arXiv:2611.17776 at N=912, 1382, 2502; arXiv:2612.09066 at N=722, 743, 745, 777).",
+    "Dzugutov_N30_100": "No post-2003 updates found; v11.4 cascade + REBH confirmed CCD tightly converged (0 beats for N=30..100).",
+    "mDzugutov_N60_250": "Modified Dzugutov potential (Doye, Wales & Simdyankin 2001/2003, CCD up to N=250). Zero post-2003 published updates found in 2003-2026 literature searches — genuine open benchmark target."
+  },
+  "upgrades_in_v11_4": [
+    "Exact 3-Fold Triangular-Facet Hollow-Site Relocation (Dynamic Lattice Searching, DLS) with O(N) exact pair-potential insertion scoring.",
+    "Centered, Independently SO(3)-Rotated Deaven-Ho Plane-Cut-and-Splice Crossover.",
+    "4-Temperature Replica-Exchange Basin-Hopping (REBH) with real topological escape kicks (multi-atom DLS + twin-plane shear + shake), fixing v11's silent reset bug.",
+    "Bidirectional Size-Cascade Growth & Pruning (N-1 -> N via top-K exact 3-fold hollows; N+1 -> N via top-K highest-energy atom removals).",
+    "Second-Difference Energy Anomaly Targeting (Delta2 E(N) = E(N+1) + E(N-1) - 2 E(N)) to pinpoint suboptimal CCD sizes before spending compute.",
+    "Exact Marks Decahedron Dh(m,n,p) generator + Structural-Fingerprint Niched Population + Barzilai-Borwein gradient-norm polish to max_grad ~ 1e-13."
+  ],
+  "head_to_head_calibration": {
+    "LJ38_from_scratch": {
+      "ccd": -173.928427,
+      "v11_default": -173.252378416,
+      "v11_4_from_scratch_1core_7s": -173.928426591,
+      "status": "RECOVERED FROM SCRATCH (1 core, 7.0s)"
+    },
+    "LJ75_marks_decahedron": {
+      "ccd": -397.492331,
+      "v11_retry": -396.282248826,
+      "v11_4_motif_niched_1core_8_7s": -397.492330983,
+      "status": "RECOVERED (Marks Dh(3,2,2) exact quench, diff 1.7e-8)"
+    },
+    "LJ98_leary_tetrahedron": {
+      "ccd": -543.665361,
+      "v11_retry": -543.642957239,
+      "v11_4_status": "Diagnostic confirmed: approximate Td core seed quenched to -506.38 and REBH reached -539.52; exact 98-atom Leary Td template still needed for direct recovery."
+    }
+  },
+  "verified_new_beats_mDzugutov": {
+    "count": 9,
+    "total_checked": 9,
+    "verification_method": "Independent 65-digit pure-mpmath evaluation from raw disk .npy files (ZERO C calls), all max_grad <= 1.26e-13, all min_r_ij >= 1.0057",
+    "beats": [
+      {
+        "N": 97,
+        "ccd_table": -242.517148,
+        "energy_65d": "-243.01322889379829933463095795883250288269841176446340188194922328",
+        "energy_float": -243.0132288937983,
+        "margin": -0.49608089379830744,
+        "max_grad": 1.125701163967562e-13,
+        "min_r_ij": 1.011574052627361,
+        "npy_sha256": "264153aac0f23e0eb52b0299e5894bbbc82180722e38e5ce6139126e57cb3ea4",
+        "xyz_sha256": "36a7254f79c76b696a9db42515432bba3f32de3d98d4e6d6810d8d5f8fdcf99e",
+        "passed": true,
+        "discovery_method": "post_casc1_prune_98"
+      },
+      {
+        "N": 98,
+        "ccd_table": -244.805836,
+        "energy_65d": "-245.14348031355984094513640874889786860104268971177362772495445851",
+        "energy_float": -245.14348031355985,
+        "margin": -0.33764431355984925,
+        "max_grad": 1.1163507957765576e-13,
+        "min_r_ij": 1.0116111757222346,
+        "npy_sha256": "f6881046e971f5c38d08af410b7b41164cd0f78879de1b9ede13df17422194fe",
+        "xyz_sha256": "5c4f686c0b6d3036698ff258b83339e327d404b69ea7372727d19e6352235b80",
+        "passed": true,
+        "discovery_method": "post_casc1_prune_99"
+      },
+      {
+        "N": 188,
+        "ccd_table": -492.884737,
+        "energy_65d": "-493.06412895099179776263070998664092569396257269291076636994933131",
+        "energy_float": -493.0641289509918,
+        "margin": -0.17939195099182825,
+        "max_grad": 1.159652439182092e-13,
+        "min_r_ij": 1.0266076023654087,
+        "npy_sha256": "c479821ae18e0d045c43afe7b51603c11c09b66317c625a8b4592e5dcf2eae73",
+        "xyz_sha256": "9f0c527cdeac0d2283bcc948ea66f19193fddfecf16418a13b5e49c178f88391",
+        "passed": true,
+        "discovery_method": "wave2_rebh1"
+      },
+      {
+        "N": 99,
+        "ccd_table": -247.234168,
+        "energy_65d": "-247.37840176710903212640291122034106745032750088603983806205971807",
+        "energy_float": -247.37840176710904,
+        "margin": -0.14423376710902858,
+        "max_grad": 9.614774756228551e-14,
+        "min_r_ij": 1.012461109901401,
+        "npy_sha256": "44caadeeee134de4a64c5371e51bb500ea7296589d4b5bde32ca6543b137cc70",
+        "xyz_sha256": "aa65115d9fd698d9863e59fd12e7bcbd3f9666d0fc4009b7b0e4bea131164bb7",
+        "passed": true,
+        "discovery_method": "wave2_rebh1"
+      },
+      {
+        "N": 103,
+        "ccd_table": -257.529456,
+        "energy_65d": "-257.58781162977082083179242317577179343756707289160888345432066553",
+        "energy_float": -257.58781162977084,
+        "margin": -0.058355629770858286,
+        "max_grad": 1.202611711236207e-13,
+        "min_r_ij": 1.020578763902238,
+        "npy_sha256": "c29139ce4c28655baf243a8dde26dbf347e5202db16e533d316b979edf7da687",
+        "xyz_sha256": "9566bf0b2d90ee4aa875b81e0ca352705127a202bd46cbcdbc15b1d628556cc0",
+        "passed": true,
+        "discovery_method": "rebh_ladder1"
+      },
+      {
+        "N": 74,
+        "ccd_table": -180.982763,
+        "energy_65d": "-180.98755321657016353001407725727064336061577573535748646401798623",
+        "energy_float": -180.98755321657018,
+        "margin": -0.004790216570171424,
+        "max_grad": 4.523010347562538e-14,
+        "min_r_ij": 1.044957483747992,
+        "npy_sha256": "4dd4cd42cdc9523352d00182344d18f24a357eae8bbee6a741e69df6042e821a",
+        "xyz_sha256": "25150ff2d98241e342295e61abfc68c6e32aa52a39bb66e812c1167da78316d5",
+        "passed": true,
+        "discovery_method": "cascade1"
+      },
+      {
+        "N": 134,
+        "ccd_table": -343.386067,
+        "energy_65d": "-343.39004043901679932480747716612907761296574081284515219861319115",
+        "energy_float": -343.3900404390168,
+        "margin": -0.003973439016760949,
+        "max_grad": 1.2623984997777501e-13,
+        "min_r_ij": 1.0077801590847357,
+        "npy_sha256": "bbb5c57232a8974a22e84fd85541b1b6ab871d8beee5fbac5536a684372153e4",
+        "xyz_sha256": "dd5785f9007dd41c6817a3c1fe546bb045b6c0156577db3981616bee1df5033d",
+        "passed": true,
+        "discovery_method": "cascade1"
+      },
+      {
+        "N": 177,
+        "ccd_table": -462.579581,
+        "energy_65d": "-462.58266047858849173329670720812827260016896372614374223091143701",
+        "energy_float": -462.5826604785885,
+        "margin": -0.0030794785884609155,
+        "max_grad": 1.1495842650570358e-13,
+        "min_r_ij": 1.0218720215956447,
+        "npy_sha256": "ca721a6ea6bfb1164ab2e8a5be8dfb236bc7d52c92fea34f9657054f8eb6508d",
+        "xyz_sha256": "6e0934f9fa9bc589b4d7a89ac622f8a7106928a204ded9f54e25e85aaee07f9b",
+        "passed": true,
+        "discovery_method": "cascade1"
+      },
+      {
+        "N": 241,
+        "ccd_table": -641.793084,
+        "energy_65d": "-641.79416252081483743192775067290115442666891438887161727152307489",
+        "energy_float": -641.7941625208149,
+        "margin": -0.0010785208148718084,
+        "max_grad": 1.1815375040798063e-13,
+        "min_r_ij": 1.0056616161167684,
+        "npy_sha256": "5936153081505b340267f01cbc105c9f563f776167cce1711e44f206a92284b4",
+        "xyz_sha256": "f9026196a6fa8260ae77e94e1cd3b069b291debdeb21bf02a827a8f68072b23c",
+        "passed": true,
+        "discovery_method": "cascade1"
+      }
+    ]
+  }
+}
