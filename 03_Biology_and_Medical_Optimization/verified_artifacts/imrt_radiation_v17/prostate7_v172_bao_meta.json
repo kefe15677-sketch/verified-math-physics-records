@@ -1,0 +1,22 @@
+{
+  "case": "PROSTATE",
+  "method": "bao_v172_nonconvex_kkt",
+  "K": 7,
+  "total_beamlets": 988,
+  "elapsed_s": 508.820,
+  "feasible": true,
+  "clinical_obj_Gy": 43.3407636417,
+  "ptv_D95_Gy": 68.0000680000,
+  "max_dvh_viol": 0.0000000000,
+  "beams": [
+    {"id": 0, "gantry": 0, "couch": 0, "n_beamlets": 157},
+    {"id": 26, "gantry": 52, "couch": 0, "n_beamlets": 138},
+    {"id": 51, "gantry": 102, "couch": 0, "n_beamlets": 123},
+    {"id": 75, "gantry": 150, "couch": 0, "n_beamlets": 156},
+    {"id": 105, "gantry": 210, "couch": 0, "n_beamlets": 152},
+    {"id": 39, "gantry": 78, "couch": 0, "n_beamlets": 119},
+    {"id": 154, "gantry": 308, "couch": 0, "n_beamlets": 143}
+  ],
+  "dvh_vals": [68.0000680000, 1.8316100443, 1.8140589569, 7.9365079365, 18.7074829932, 17.3853052777, 23.7926871335, 0.0000000000, 0.0000000000],
+  "x_bin_path": "runs/prostate7_v172_bao_x.bin"
+}

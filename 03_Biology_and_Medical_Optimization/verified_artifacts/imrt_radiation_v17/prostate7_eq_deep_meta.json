@@ -1,0 +1,22 @@
+{
+  "case": "PROSTATE",
+  "method": "fixed_nonconvex_deep",
+  "K": 7,
+  "total_beamlets": 989,
+  "elapsed_s": 13.064,
+  "feasible": true,
+  "clinical_obj_Gy": 48.4043524636,
+  "ptv_D95_Gy": 68.0000680000,
+  "max_dvh_viol": 0.0000000000,
+  "beams": [
+    {"id": 0, "gantry": 0, "couch": 0, "n_beamlets": 157},
+    {"id": 26, "gantry": 52, "couch": 0, "n_beamlets": 138},
+    {"id": 51, "gantry": 102, "couch": 0, "n_beamlets": 123},
+    {"id": 77, "gantry": 154, "couch": 0, "n_beamlets": 155},
+    {"id": 103, "gantry": 206, "couch": 0, "n_beamlets": 153},
+    {"id": 129, "gantry": 258, "couch": 0, "n_beamlets": 120},
+    {"id": 154, "gantry": 308, "couch": 0, "n_beamlets": 143}
+  ],
+  "dvh_vals": [68.0000680000, 1.8168389956, 1.7573696145, 8.2766439909, 19.2743764172, 17.0834770611, 23.4908589169, 0.0000000000, 0.0000000000],
+  "x_bin_path": "runs/prostate7_eq_deep_x.bin"
+}

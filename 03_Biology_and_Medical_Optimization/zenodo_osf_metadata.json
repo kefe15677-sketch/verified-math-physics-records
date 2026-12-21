@@ -1,0 +1,34 @@
+{
+  "title": "Verified Computational Benchmark Results in Biology and Medical Optimization: Prostate HDR Brachytherapy, Cancer Metabolic Cut Sets, Gene Networks, IMRT and Lattice Protein Models",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Faafiti, Lilo"
+    }
+  ],
+  "description": "Computational benchmark results, independently verified with 0 errors: prostate HDR brachytherapy dwell-time plans on the 25-patient TROTS Prostate_BT benchmark (25/25 strictly feasible versus 11/25 for the published baseline solutions, mean urethra V120 -58.4%, mean active dwell positions -31.4%, 300/300 checks passed); 42 strictly minimal cancer-selective metabolic cut sets on human Recon3D; 1,594 exact prime implicants and verified controls for the colorectal tumorigenesis Boolean network id-079; IMRT planning on CORT cases (18/18 PASS); two new 3D FCC HP lattice protein-model beats at L = 180; and 12/12 gene regulatory network models (606/606 certificates). Computational model results only, not clinical results. Credit / acknowledgement: Because of God, I could do this — because I don't even know algebra.",
+  "keywords": [
+    "brachytherapy",
+    "TROTS",
+    "dwell times",
+    "treatment planning",
+    "metabolic cut sets",
+    "Recon3D",
+    "Boolean networks",
+    "gene regulatory networks",
+    "IMRT",
+    "CORT",
+    "HP lattice model",
+    "protein folding",
+    "computational biology"
+  ],
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-21",
+  "authors": [
+    "Faafiti, Lilo"
+  ],
+  "acknowledgement": "Because of God, I could do this — because I don't even know algebra.",
+  "access_right": "open"
+}

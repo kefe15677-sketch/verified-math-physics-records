@@ -1,0 +1,20 @@
+{
+  "case": "PROSTATE",
+  "method": "fixed_convex",
+  "K": 5,
+  "total_beamlets": 721,
+  "elapsed_s": 5.976,
+  "feasible": false,
+  "clinical_obj_Gy": 78.3028784814,
+  "ptv_D95_Gy": 68.0000680000,
+  "max_dvh_viol": 32.0472673560,
+  "beams": [
+    {"id": 0, "gantry": 0, "couch": 0, "n_beamlets": 157},
+    {"id": 36, "gantry": 72, "couch": 0, "n_beamlets": 129},
+    {"id": 72, "gantry": 144, "couch": 0, "n_beamlets": 152},
+    {"id": 108, "gantry": 216, "couch": 0, "n_beamlets": 153},
+    {"id": 144, "gantry": 288, "couch": 0, "n_beamlets": 130}
+  ],
+  "dvh_vals": [68.0000680000, 34.0472673560, 2.7210884354, 12.8684807256, 36.9047619048, 16.8506381511, 39.5394963781, 1.2590229982, 0.8871777703],
+  "x_bin_path": "runs/prostate5_eq_convex_x.bin"
+}

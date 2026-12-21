@@ -1,0 +1,20 @@
+{
+  "case": "TG119",
+  "method": "fixed_convex",
+  "K": 5,
+  "total_beamlets": 418,
+  "elapsed_s": 1.305,
+  "feasible": false,
+  "clinical_obj_Gy": 15.4490532896,
+  "ptv_D95_Gy": 50.0000500000,
+  "max_dvh_viol": 12.0352671961,
+  "beams": [
+    {"id": 0, "gantry": 0, "couch": 0, "n_beamlets": 98},
+    {"id": 1, "gantry": 72, "couch": 0, "n_beamlets": 70},
+    {"id": 2, "gantry": 144, "couch": 0, "n_beamlets": 90},
+    {"id": 3, "gantry": 216, "couch": 0, "n_beamlets": 90},
+    {"id": 4, "gantry": 288, "couch": 0, "n_beamlets": 70}
+  ],
+  "dvh_vals": [50.0000500000, 22.0352671961, 7.8906250000],
+  "x_bin_path": "runs/tg119_v170_convex_x.bin"
+}

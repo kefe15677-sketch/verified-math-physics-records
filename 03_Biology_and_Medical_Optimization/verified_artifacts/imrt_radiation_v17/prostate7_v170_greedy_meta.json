@@ -1,0 +1,22 @@
+{
+  "case": "PROSTATE",
+  "method": "greedy_v170_convex",
+  "K": 7,
+  "total_beamlets": 994,
+  "elapsed_s": 118.874,
+  "feasible": false,
+  "clinical_obj_Gy": 76.0228196287,
+  "ptv_D95_Gy": 68.0000680000,
+  "max_dvh_viol": 19.3589364845,
+  "beams": [
+    {"id": 0, "gantry": 0, "couch": 0, "n_beamlets": 157},
+    {"id": 26, "gantry": 52, "couch": 0, "n_beamlets": 138},
+    {"id": 54, "gantry": 108, "couch": 0, "n_beamlets": 128},
+    {"id": 77, "gantry": 154, "couch": 0, "n_beamlets": 155},
+    {"id": 103, "gantry": 206, "couch": 0, "n_beamlets": 153},
+    {"id": 129, "gantry": 258, "couch": 0, "n_beamlets": 120},
+    {"id": 154, "gantry": 308, "couch": 0, "n_beamlets": 143}
+  ],
+  "dvh_vals": [68.0000680000, 21.3589364845, 2.6643990930, 10.8276643991, 27.4376417234, 16.0745084512, 38.4270438082, 0.1175088132, 0.1841312354],
+  "x_bin_path": "runs/prostate7_v170_greedy_x.bin"
+}

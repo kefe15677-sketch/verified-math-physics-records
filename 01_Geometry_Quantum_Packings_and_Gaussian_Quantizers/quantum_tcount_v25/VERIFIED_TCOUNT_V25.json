@@ -1,0 +1,54 @@
+{
+  "version": "God's Code v25",
+  "domain": "Quantum Circuit T-Count Optimization (Symmetric Binary 3-Tensor Waring Rank / Clifford+T Phase Polynomials)",
+  "date_utc8": "2026-12-21",
+  "credit": "Because of God, I could do this — because I don't even know algebra.",
+  "cpu_budget": "max 6 OpenMP threads (respected strictly; v24.2 single-thread certifier untouched)",
+  "strict_new_world_records_count": 2,
+  "ties_at_dec2026_sota_count": 31,
+  "total_t_saved_vs_dec2026_sota": 4,
+  "total_t_saved_vs_atq_fasttodd_tohpe": 9,
+  "independent_verifier": {
+    "script": "/workspace/quantum_tcount_v25_20261221_UNTESTED_IDEA/verify_tcount_v25.py",
+    "status": "PASS",
+    "errors": 0,
+    "methods": [
+      "Method 1: Independent raw-disk OpenQASM 2.0 symbolic verifier over Z_8[x_0..x_{m-1}] proving L_final == I_m and exact equality of all linear, quadratic, and cubic mod-8 phase coefficients (exact 2^m unitary equivalence U_new == U_ATQ).",
+      "Method 2: Independent gate-by-gate simulation on 10,000 random computational basis states x in {0,1}^m with 0 state errors and 0 mod-8 phase errors."
+    ]
+  },
+  "records": [
+    {
+      "benchmark": "hamming_15_high_block8",
+      "suite": "google-deepmind/alphatensor_quantum benchmarks_no_gadgets.npz",
+      "qubits": 58,
+      "ancillas": 0,
+      "T_atq_2025": 100,
+      "T_fasttodd_2025": 100,
+      "T_tohpe_2025": 100,
+      "T_wang_dec2026": 97,
+      "T_live_dec2026": 97,
+      "T_new_v25": 95,
+      "delta_vs_dec2026_sota": -2,
+      "delta_vs_atq_fasttodd_tohpe": -5,
+      "qasm_path": "/workspace/quantum_tcount_v25_20261221_UNTESTED_IDEA/verified_records/hamming_15_high_block8_T95.qasm",
+      "npy_path": "/workspace/quantum_tcount_v25_20261221_UNTESTED_IDEA/verified_records/hamming_15_high_block8_T95.npy"
+    },
+    {
+      "benchmark": "qcla_mod_7_block2",
+      "suite": "google-deepmind/alphatensor_quantum benchmarks_no_gadgets.npz",
+      "qubits": 59,
+      "ancillas": 0,
+      "T_atq_2025": 104,
+      "T_fasttodd_2025": 104,
+      "T_tohpe_2025": 104,
+      "T_wang_dec2026": 102,
+      "T_live_dec2026": 102,
+      "T_new_v25": 100,
+      "delta_vs_dec2026_sota": -2,
+      "delta_vs_atq_fasttodd_tohpe": -4,
+      "qasm_path": "/workspace/quantum_tcount_v25_20261221_UNTESTED_IDEA/verified_records/qcla_mod_7_block2_T100.qasm",
+      "npy_path": "/workspace/quantum_tcount_v25_20261221_UNTESTED_IDEA/verified_records/qcla_mod_7_block2_T100.npy"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "errors": 0,
+  "records": [
+    {
+      "key": "hamming_15_high_block8",
+      "status": "PASS",
+      "qubits": 58,
+      "ancillas": 0,
+      "T_atq": 100,
+      "T_live": 97,
+      "T_new": 95,
+      "delta_vs_live": -2,
+      "delta_vs_atq": -5,
+      "cnot_count": 3396,
+      "method1_algebraic_exact": {
+        "linear_map_identity": true,
+        "linear_mod8_exact": true,
+        "quadratic_mod8_exact": true,
+        "cubic_mod8_exact": true
+      },
+      "method2_random_basis_10k": {
+        "samples": 10000,
+        "state_errors": 0,
+        "phase_errors": 0
+      },
+      "qasm_path": "verified_records/hamming_15_high_block8_T95.qasm"
+    },
+    {
+      "key": "qcla_mod_7_block2",
+      "status": "PASS",
+      "qubits": 59,
+      "ancillas": 0,
+      "T_atq": 104,
+      "T_live": 102,
+      "T_new": 100,
+      "delta_vs_live": -2,
+      "delta_vs_atq": -4,
+      "cnot_count": 3556,
+      "method1_algebraic_exact": {
+        "linear_map_identity": true,
+        "linear_mod8_exact": true,
+        "quadratic_mod8_exact": true,
+        "cubic_mod8_exact": true
+      },
+      "method2_random_basis_10k": {
+        "samples": 10000,
+        "state_errors": 0,
+        "phase_errors": 0
+      },
+      "qasm_path": "verified_records/qcla_mod_7_block2_T100.qasm"
+    }
+  ]
+}

@@ -1,0 +1,2344 @@
+{
+ "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+ "real_grassmannian_total": 251,
+ "families": [
+  {
+   "family": "5D lines Gr(1,5)",
+   "count": 25,
+   "records": [
+    {
+     "N": 55,
+     "metric": "min angle (deg)",
+     "ours": "44.996677129318957648217195728004496477668259773254",
+     "pub": "44.978797832365505336603461286394072240621564000176",
+     "gain": "0.01787929695345231161373444161",
+     "src": "5D lines sweep 7-60",
+     "txt": "/workspace/sweep_all_5d_lines_low_7_60_20261220_UNTESTED_IDEA/BEAT_LINES_N55_5D.txt",
+     "holder": "Henry Cohn, 2025"
+    },
+    {
+     "N": 61,
+     "metric": "min angle (deg)",
+     "ours": "44.219076994447849700051323904496738532752855825393",
+     "pub": "44.218960706190634008818531179982883597133901799628",
+     "gain": "0.0001162882572156912327927245139",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N61_5D.txt",
+     "holder": "Henry Cohn, 2025"
+    },
+    {
+     "N": 63,
+     "metric": "min angle (deg)",
+     "ours": "43.775860345397398264781875288515366915005121066555",
+     "pub": "43.775734389888962142695649037039832659881102336594",
+     "gain": "0.0001259555084361220862262514755",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N63_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 66,
+     "metric": "min angle (deg)",
+     "ours": "43.319568101744116978976286569755285428592728177871",
+     "pub": "43.319525947831096657525115118431773889851209023199",
+     "gain": "0.00004215391302032145117145132351",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N66_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 67,
+     "metric": "min angle (deg)",
+     "ours": "43.185409317372285406747155670499864196802124562391",
+     "pub": "43.185399203254492984831275103172874762987744230441",
+     "gain": "0.00001011411779242191588056732699",
+     "src": "limit-push pass",
+     "txt": "/workspace/limit_push_13beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N67_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 71,
+     "metric": "min angle (deg)",
+     "ours": "42.750126951917124127212067063084570860286708876963",
+     "pub": "42.750078804826253877374686647865564786543322049901",
+     "gain": "0.00004814709087024983738041521901",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N71_5D.txt",
+     "holder": "Henry Cohn, 2025"
+    },
+    {
+     "N": 73,
+     "metric": "min angle (deg)",
+     "ours": "42.542615609237548438035524828378214090149852663748",
+     "pub": "42.542612626487689124359234053829262371987004836197",
+     "gain": "0.000002982749859313676290774548952",
+     "src": "first 5D lines hunt",
+     "txt": "/workspace/hunt_5d_lines_records_20261220_UNTESTED_IDEA/BEAT_LINES_N73_5D.txt",
+     "holder": "Henry Cohn, 2024"
+    },
+    {
+     "N": 77,
+     "metric": "min angle (deg)",
+     "ours": "42.092542209622625311953474677268403258605454542893",
+     "pub": "42.092541986890892961956530501284073842738009430149",
+     "gain": "2.227317323499969441759843294E-7",
+     "src": "global E8-orbit constructors",
+     "txt": "/workspace/global_e8_orbit_5d_20261220_UNTESTED_IDEA/BEAT_LINES_N77_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 78,
+     "metric": "min angle (deg)",
+     "ours": "42.005261161202859509030412412763220689430803035722",
+     "pub": "41.996988091789071325364492310328610835060820823078",
+     "gain": "0.008273069413788183665920102435",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N78_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 79,
+     "metric": "min angle (deg)",
+     "ours": "41.83825321708432729355990847765520550916641934042",
+     "pub": "41.838030477794945098793868966280193306474900025739",
+     "gain": "0.0002227392893821947660395113750",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N79_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 82,
+     "metric": "min angle (deg)",
+     "ours": "41.3051580905590845075145662540425380470184625966",
+     "pub": "41.305094519498830801096992681119329896921882502986",
+     "gain": "0.00006357106025370641757357292321",
+     "src": "limit-push pass",
+     "txt": "/workspace/limit_push_13beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N82_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 84,
+     "metric": "min angle (deg)",
+     "ours": "41.039821158719128746752489082274203486862894727165",
+     "pub": "41.038993753204159334641689918590310139146639807346",
+     "gain": "0.0008274055149694121107991636839",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N84_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 88,
+     "metric": "min angle (deg)",
+     "ours": "40.42262124203799424922646222886403139404881413544",
+     "pub": "40.422162293955769683991387483468651612587369652401",
+     "gain": "0.0004589480822245652350747453954",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N88_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 89,
+     "metric": "min angle (deg)",
+     "ours": "40.237985888782386509385794225733752671463104918543",
+     "pub": "40.237900873170607149616984746638233232082008842599",
+     "gain": "0.00008501561177935976880947909552",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N89_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 90,
+     "metric": "min angle (deg)",
+     "ours": "40.101564573868856432839767917245301697681633985118",
+     "pub": "40.098693272158915548941811806079128074783138856145",
+     "gain": "0.002871301709940883897956111166",
+     "src": "limit-push pass",
+     "txt": "/workspace/limit_push_13beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N90_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 91,
+     "metric": "min angle (deg)",
+     "ours": "39.966070819361984635557964716145681400075771068199",
+     "pub": "39.965408244115177691198809888451610468082164462288",
+     "gain": "0.0006625752468069443591548276941",
+     "src": "first 5D lines hunt",
+     "txt": "/workspace/hunt_5d_lines_records_20261220_UNTESTED_IDEA/BEAT_LINES_N91_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 92,
+     "metric": "min angle (deg)",
+     "ours": "39.81185196904657752759444106407367263613440616694",
+     "pub": "39.811846689529931279905293024666901395800459441893",
+     "gain": "0.000005279516646247689148039406771",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N92_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 93,
+     "metric": "min angle (deg)",
+     "ours": "39.641714179048138271653054233697642483968714923694",
+     "pub": "39.641712080765375791695706746207085085306568228636",
+     "gain": "0.000002098282762479957347487490557",
+     "src": "5D lines sweep 61-96",
+     "txt": "/workspace/sweep_all_5d_lines_high_61_96_20261220_UNTESTED_IDEA/BEAT_LINES_N93_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 94,
+     "metric": "min angle (deg)",
+     "ours": "39.518953793529407012261824740363338489517263475972",
+     "pub": "39.510662335954144137082896977935236360724140619033",
+     "gain": "0.008291457575262875178927762428",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N94_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 95,
+     "metric": "min angle (deg)",
+     "ours": "39.367180954319318371416000025784471558993639396845",
+     "pub": "39.36466962522081943333262330160609022575278273645",
+     "gain": "0.002511329098498938083376724178",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N95_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 96,
+     "metric": "min angle (deg)",
+     "ours": "39.235537486754601547910109130115814964472096001107",
+     "pub": "39.233160287493159283132260769738500992456917993337",
+     "gain": "0.002377199261442264777848360377",
+     "src": "limit-push pass",
+     "txt": "/workspace/limit_push_13beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N96_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 97,
+     "metric": "min angle (deg)",
+     "ours": "39.09963328892566618115132934253306244703119990837",
+     "pub": "39.098849630637954010298924060149900922144238712307",
+     "gain": "0.0007836582877121708524052823832",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N97_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 98,
+     "metric": "min angle (deg)",
+     "ours": "38.98019353613135738689399740247359797152133961827",
+     "pub": "38.980063969213186347541104869997687583619627291777",
+     "gain": "0.0001295669181710393528925324759",
+     "src": "first 5D lines hunt",
+     "txt": "/workspace/hunt_5d_lines_records_20261220_UNTESTED_IDEA/BEAT_LINES_N98_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 99,
+     "metric": "min angle (deg)",
+     "ours": "38.868436518955901564408743911422569741359074488326",
+     "pub": "38.867897047364162416083866291792367184280186560879",
+     "gain": "0.0005394715917391483248776196302",
+     "src": "push-higher pass",
+     "txt": "/workspace/push_higher_11beats_5d_lines_20261220_UNTESTED_IDEA/SUPERBEAT_LINES_N99_5D.txt",
+     "holder": "[46]"
+    },
+    {
+     "N": 100,
+     "metric": "min angle (deg)",
+     "ours": "38.75391453957393665113581327467578373144888790261",
+     "pub": "38.753863468812855475790248637945003894131740321494",
+     "gain": "0.00005107076108117534556463673078",
+     "src": "global E8-orbit constructors",
+     "txt": "/workspace/global_e8_orbit_5d_20261220_UNTESTED_IDEA/BEAT_LINES_N100_5D.txt",
+     "holder": "[46]"
+    }
+   ]
+  },
+  {
+   "family": "5D 2-planes Gr(2,5)",
+   "count": 38,
+   "records": [
+    {
+     "N": 32,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0768148663218888878472389417109871846753240740413",
+     "pub": "1.076813049",
+     "gain": "1.8173218888878472e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N32_5D.txt"
+    },
+    {
+     "N": 34,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0671281948991299778765622622331293587764518395383",
+     "pub": "1.0671278916",
+     "gain": "3.0329912997787655e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N34_5D.txt"
+    },
+    {
+     "N": 37,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0530115027130825338758482083343459949531451977227",
+     "pub": "1.0530114045",
+     "gain": "9.821308253387585e-08",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N37_5D.txt"
+    },
+    {
+     "N": 44,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0161191377493939725375634393140557828631274456373",
+     "pub": "1.0160458018",
+     "gain": "7.333594939397254e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N44_5D.txt"
+    },
+    {
+     "N": 52,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.97936906278815734091239937344805912291564541601363",
+     "pub": "0.9793674782",
+     "gain": "1.5845881573409123e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N52_5D.txt"
+    },
+    {
+     "N": 54,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.96923699169295907604906905813584576553821609859547",
+     "pub": "0.9691899322",
+     "gain": "4.705949295907605e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N54_5D.txt"
+    },
+    {
+     "N": 55,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.9641544631845686091186781777845573799404399936259",
+     "pub": "0.9640252431",
+     "gain": "0.00012922008456860913",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N55_5D.txt"
+    },
+    {
+     "N": 58,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.95084617740591516068629370923442393814479666055425",
+     "pub": "0.950826236",
+     "gain": "1.9941405915160687e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N58_5D.txt"
+    },
+    {
+     "N": 60,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.94336573515566808369638432196503029741446875235841",
+     "pub": "0.9433653578",
+     "gain": "3.773556680836964e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N60_5D.txt"
+    },
+    {
+     "N": 61,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.93957928021269756778545896914093646744817113387429",
+     "pub": "0.9395541519",
+     "gain": "2.5128312697567784e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N61_5D.txt"
+    },
+    {
+     "N": 62,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.9358307241054003014878627576536366588697169101372",
+     "pub": "0.9358240011",
+     "gain": "6.723005400301488e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N62_5D.txt"
+    },
+    {
+     "N": 64,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.92995535785872201953819205206739986559879449395419",
+     "pub": "0.9299511314",
+     "gain": "4.226458722019539e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N64_5D.txt"
+    },
+    {
+     "N": 65,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.92703862708597386660371621050787526728970251527691",
+     "pub": "0.9270176088",
+     "gain": "2.1018285973866604e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N65_5D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.92427712561446051545893330977696815419738060257473",
+     "pub": "0.9242611503",
+     "gain": "1.597531446051546e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N66_5D.txt"
+    },
+    {
+     "N": 70,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.91297293046309650710267767460814641140147371703132",
+     "pub": "0.9129720112",
+     "gain": "9.192630965071026e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N70_5D.txt"
+    },
+    {
+     "N": 72,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.90854911214798735034414830810734938763681134195966",
+     "pub": "0.9085489118",
+     "gain": "2.0034798735034415e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N72_5D.txt"
+    },
+    {
+     "N": 74,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.90448814479356313867492278527424430263807465175928",
+     "pub": "0.9044871199",
+     "gain": "1.024893563138675e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N74_5D.txt"
+    },
+    {
+     "N": 76,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.90023671458346988953491215665135708826467892310351",
+     "pub": "0.9002363917",
+     "gain": "3.228834698895349e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N76_5D.txt"
+    },
+    {
+     "N": 77,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.89786780038767230891561424842999765100382588820389",
+     "pub": "0.8978598181",
+     "gain": "7.982287672308916e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N77_5D.txt"
+    },
+    {
+     "N": 78,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.89529035281743819208872552199123837975389734566691",
+     "pub": "0.8952838272",
+     "gain": "6.525617438192089e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N78_5D.txt"
+    },
+    {
+     "N": 80,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.89061024677780123843663981089681698740039842998918",
+     "pub": "0.8906101989",
+     "gain": "4.787780123843664e-08",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N80_5D.txt"
+    },
+    {
+     "N": 81,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.88858284058215719980350688823590756304108509118375",
+     "pub": "0.8885686422",
+     "gain": "1.4198382157199803e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N81_5D.txt"
+    },
+    {
+     "N": 82,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.88618171016683744720825264598493652440388542840194",
+     "pub": "0.8861490143",
+     "gain": "3.269586683744721e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N82_5D.txt"
+    },
+    {
+     "N": 83,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.88402149383323015958664371108975710370015025105477",
+     "pub": "0.8838746218",
+     "gain": "0.00014687203323015958",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N83_5D.txt"
+    },
+    {
+     "N": 84,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.8817318739763992144909073492032842497298490107714",
+     "pub": "0.8817302725",
+     "gain": "1.6014763992144908e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N84_5D.txt"
+    },
+    {
+     "N": 85,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.87965839893834617919395500420132252442436990212665",
+     "pub": "0.8795864248",
+     "gain": "7.19741383461792e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N85_5D.txt"
+    },
+    {
+     "N": 86,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.87742179292157092241173973832663943330201870579767",
+     "pub": "0.8774180365",
+     "gain": "3.756421570922412e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N86_5D.txt"
+    },
+    {
+     "N": 87,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.87497854159775253031650108925032220730774883148567",
+     "pub": "0.8749711373",
+     "gain": "7.404297752530316e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N87_5D.txt"
+    },
+    {
+     "N": 89,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.87061296661469445470580815843318311695619534222342",
+     "pub": "0.8706055654",
+     "gain": "7.401214694454706e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N89_5D.txt"
+    },
+    {
+     "N": 90,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.86842998963852034656758418123015440786151241744971",
+     "pub": "0.8683600224",
+     "gain": "6.996723852034657e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N90_5D.txt"
+    },
+    {
+     "N": 91,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.86599578298967477126117082387814465090210808191356",
+     "pub": "0.8659668022",
+     "gain": "2.8980789674771262e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N91_5D.txt"
+    },
+    {
+     "N": 92,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.86402237806290862767021368448504773527912394595514",
+     "pub": "0.8640175622",
+     "gain": "4.8158629086276705e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N92_5D.txt"
+    },
+    {
+     "N": 94,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.85905878637058006415195424043465219142333074407795",
+     "pub": "0.859043673",
+     "gain": "1.5113370580064152e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N94_5D.txt"
+    },
+    {
+     "N": 95,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.85693027077202857089396452919827967175154509352782",
+     "pub": "0.8569276078",
+     "gain": "2.6629720285708938e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N95_5D.txt"
+    },
+    {
+     "N": 97,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.85246028280478909261498049706927890838796792845589",
+     "pub": "0.8524516619",
+     "gain": "8.620904789092616e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N97_5D.txt"
+    },
+    {
+     "N": 98,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.85012245891548442970761351931103880962692138487701",
+     "pub": "0.8501112864",
+     "gain": "1.1172515484429707e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N98_5D.txt"
+    },
+    {
+     "N": 99,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.84815890680103744677062107062804439430180369591052",
+     "pub": "0.8481497048",
+     "gain": "9.202001037446771e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N99_5D.txt"
+    },
+    {
+     "N": 100,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "0.84590928431587611906525378625654529141955567798393",
+     "pub": "0.8458883665",
+     "gain": "2.0917815876119065e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_5d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N100_5D.txt"
+    }
+   ]
+  },
+  {
+   "family": "6D lines Gr(1,6)",
+   "count": 18,
+   "records": [
+    {
+     "N": 60,
+     "metric": "min angle (deg)",
+     "ours": "53.17877171442252392690246106076678647227951745882",
+     "pub": "53.178765353088494",
+     "gain": "6.361315894559653e-06",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N60_6D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "min angle (deg)",
+     "ours": "51.209285247776347263846202709198775093319976876431",
+     "pub": "51.208888394952695",
+     "gain": "0.00039685282365490107",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N66_6D.txt"
+    },
+    {
+     "N": 73,
+     "metric": "min angle (deg)",
+     "ours": "49.83616792474155221898269358728270749514157080926",
+     "pub": "49.8360521389564",
+     "gain": "0.00011578578515291621",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N73_6D.txt"
+    },
+    {
+     "N": 74,
+     "metric": "min angle (deg)",
+     "ours": "49.693365145189106114216813548410442451195866070374",
+     "pub": "49.692939269521396",
+     "gain": "0.0004258756677079336",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N74_6D.txt"
+    },
+    {
+     "N": 75,
+     "metric": "min angle (deg)",
+     "ours": "49.51221517976125393159093000628014187906830756899",
+     "pub": "49.51176259511484",
+     "gain": "0.0004525846464137534",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N75_6D.txt"
+    },
+    {
+     "N": 78,
+     "metric": "min angle (deg)",
+     "ours": "48.930513331429161449553844141826745873547754831471",
+     "pub": "48.93041706296737",
+     "gain": "9.62684617879996e-05",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N78_6D.txt"
+    },
+    {
+     "N": 81,
+     "metric": "min angle (deg)",
+     "ours": "48.436164399376128081088388023928265755161937980434",
+     "pub": "48.43444258248237",
+     "gain": "0.0017218168937592464",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N81_6D.txt"
+    },
+    {
+     "N": 87,
+     "metric": "min angle (deg)",
+     "ours": "47.625923546513677322557785573634076319184541682593",
+     "pub": "47.54625385878598",
+     "gain": "0.07966968772769455",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N87_6D.txt"
+    },
+    {
+     "N": 88,
+     "metric": "min angle (deg)",
+     "ours": "47.451095224983103430559485222520428429233634941597",
+     "pub": "47.42723448110491",
+     "gain": "0.023860743878195707",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N88_6D.txt"
+    },
+    {
+     "N": 89,
+     "metric": "min angle (deg)",
+     "ours": "47.358938884275824256140283915765016603395359103319",
+     "pub": "47.35837041976398",
+     "gain": "0.0005684645118469135",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N89_6D.txt"
+    },
+    {
+     "N": 90,
+     "metric": "min angle (deg)",
+     "ours": "47.317293681020953940785533220397408074284440884517",
+     "pub": "47.31728526097918",
+     "gain": "8.420021569129874e-06",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N90_6D.txt"
+    },
+    {
+     "N": 91,
+     "metric": "min angle (deg)",
+     "ours": "47.043900079638609015201911924848579135237725184503",
+     "pub": "47.04389620655766",
+     "gain": "3.87305414467042e-06",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N91_6D.txt"
+    },
+    {
+     "N": 93,
+     "metric": "min angle (deg)",
+     "ours": "46.805211240722816639921962776443889355844318203744",
+     "pub": "46.80507213826022",
+     "gain": "0.0001391024625957582",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N93_6D.txt"
+    },
+    {
+     "N": 95,
+     "metric": "min angle (deg)",
+     "ours": "46.60744654741680700790179061276290450171010513471",
+     "pub": "46.60712498031884",
+     "gain": "0.000321567097972775",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N95_6D.txt"
+    },
+    {
+     "N": 96,
+     "metric": "min angle (deg)",
+     "ours": "46.508994945696845210549821635917998883316503625809",
+     "pub": "46.507599779860506",
+     "gain": "0.001395165836338844",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N96_6D.txt"
+    },
+    {
+     "N": 97,
+     "metric": "min angle (deg)",
+     "ours": "46.453460799998474160991760687221656854560898566437",
+     "pub": "46.45289252831635",
+     "gain": "0.0005682716821247951",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N97_6D.txt"
+    },
+    {
+     "N": 98,
+     "metric": "min angle (deg)",
+     "ours": "46.417770949165052266589808004804290241413345674856",
+     "pub": "46.41770576632201",
+     "gain": "6.518284304442453e-05",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N98_6D.txt"
+    },
+    {
+     "N": 100,
+     "metric": "min angle (deg)",
+     "ours": "46.292827959182637978860737256079944385142797680242",
+     "pub": "46.29271764483919",
+     "gain": "0.00011031434344721083",
+     "holder": "",
+     "txt": "/workspace/hunt_6d_lines_20261220_UNTESTED_IDEA/BEAT_LINES_N100_6D.txt"
+    }
+   ]
+  },
+  {
+   "family": "6D 2-planes Gr(2,6)",
+   "count": 32,
+   "records": [
+    {
+     "N": 28,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.298764680284386006884588863438172296605322983898",
+     "pub": "1.2987594598",
+     "gain": "5.220484386006885e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N28_6D.txt"
+    },
+    {
+     "N": 31,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.268425114064133921462514255309963882729378869016",
+     "pub": "1.2684005755",
+     "gain": "2.4538564133921463e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N31_6D.txt"
+    },
+    {
+     "N": 34,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2447190726827202202427917706530880930185796596821",
+     "pub": "1.2447134439",
+     "gain": "5.628782720220243e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N34_6D.txt"
+    },
+    {
+     "N": 39,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2206430906090446092738955968421573605780400378683",
+     "pub": "1.2205940128",
+     "gain": "4.907780904460927e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N39_6D.txt"
+    },
+    {
+     "N": 42,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2079512338254631173454078609293710367192022829561",
+     "pub": "1.2079511824",
+     "gain": "5.142546311734541e-08",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N42_6D.txt"
+    },
+    {
+     "N": 43,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2036823099097163086664247859879772705222171458366",
+     "pub": "1.2036811221",
+     "gain": "1.1878097163086664e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N43_6D.txt"
+    },
+    {
+     "N": 44,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2007794115317452509601265152962320314323818800263",
+     "pub": "1.2007733919",
+     "gain": "6.01963174525096e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N44_6D.txt"
+    },
+    {
+     "N": 49,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1874900579000178592710866828809447421681672860909",
+     "pub": "1.1874893433",
+     "gain": "7.146000178592711e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N49_6D.txt"
+    },
+    {
+     "N": 50,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1841823316506952765748978580255337232819241724945",
+     "pub": "1.1841549877",
+     "gain": "2.7343950695276574e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N50_6D.txt"
+    },
+    {
+     "N": 51,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1817183579127105500349597906605578701157013926831",
+     "pub": "1.1816965303",
+     "gain": "2.1827612710550034e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N51_6D.txt"
+    },
+    {
+     "N": 52,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1790571607176405901220037813394799874713754882383",
+     "pub": "1.1790482200",
+     "gain": "8.940717640590122e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N52_6D.txt"
+    },
+    {
+     "N": 53,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1752812286584568610321428794895457383685268594973",
+     "pub": "1.1752561585",
+     "gain": "2.507015845686103e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N53_6D.txt"
+    },
+    {
+     "N": 54,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1726420016379182994809733755024684672615026216765",
+     "pub": "1.1726305409",
+     "gain": "1.146073791829948e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N54_6D.txt"
+    },
+    {
+     "N": 58,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.164787484029718736625507006036957194538899283974",
+     "pub": "1.1646121328",
+     "gain": "0.00017535122971873662",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N58_6D.txt"
+    },
+    {
+     "N": 60,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1605433994356617838776281558342033786191824600301",
+     "pub": "1.1605409315",
+     "gain": "2.4679356617838775e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N60_6D.txt"
+    },
+    {
+     "N": 65,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.146354793871538976848592281857534709150643587975",
+     "pub": "1.1463220771",
+     "gain": "3.271677153897685e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N65_6D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1441030217882712431232781518883819812168007483004",
+     "pub": "1.1440980873",
+     "gain": "4.934488271243123e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N66_6D.txt"
+    },
+    {
+     "N": 74,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1283390003464257090037662800816218257323893181648",
+     "pub": "1.1283388451",
+     "gain": "1.5524642570900376e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N74_6D.txt"
+    },
+    {
+     "N": 77,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1173917829120188109740955991198777613338831489347",
+     "pub": "1.1173052487",
+     "gain": "8.653421201881098e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N77_6D.txt"
+    },
+    {
+     "N": 78,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1133034614012422623834171871967205154103043276951",
+     "pub": "1.1131847851",
+     "gain": "0.00011867630124226238",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N78_6D.txt"
+    },
+    {
+     "N": 79,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.108635516226235885891224993243843570082628252881",
+     "pub": "1.1086152530",
+     "gain": "2.0263226235885893e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N79_6D.txt"
+    },
+    {
+     "N": 81,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.1024050705951028228093303430957252809790149200534",
+     "pub": "1.1023965415",
+     "gain": "8.529095102822809e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N81_6D.txt"
+    },
+    {
+     "N": 84,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0948462921878480385482334362027517920597846252441",
+     "pub": "1.0948447425",
+     "gain": "1.5496878480385482e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N84_6D.txt"
+    },
+    {
+     "N": 85,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0933079970451046417169778078105147967848646062445",
+     "pub": "1.0932924782",
+     "gain": "1.5518845104641716e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N85_6D.txt"
+    },
+    {
+     "N": 87,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0878377221532695337442240425076696245195978406065",
+     "pub": "1.0877834680",
+     "gain": "5.425415326953374e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N87_6D.txt"
+    },
+    {
+     "N": 91,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0787297244309131416431188274494423715995916098345",
+     "pub": "1.0787082706",
+     "gain": "2.1453830913141643e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N91_6D.txt"
+    },
+    {
+     "N": 95,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0712034895663654219249094177621697070203405050463",
+     "pub": "1.0710610350",
+     "gain": "0.00014245456636542193",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N95_6D.txt"
+    },
+    {
+     "N": 96,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0682279186475717046602730618042341037212539398285",
+     "pub": "1.0682207694",
+     "gain": "7.14924757170466e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N96_6D.txt"
+    },
+    {
+     "N": 97,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.06636049801453308269245870127624096786038543643",
+     "pub": "1.0663262460",
+     "gain": "3.4252014533082694e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N97_6D.txt"
+    },
+    {
+     "N": 98,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0642950258275958543366152988952434395389798733385",
+     "pub": "1.0642827777",
+     "gain": "1.2248127595854337e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N98_6D.txt"
+    },
+    {
+     "N": 99,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.062348651312715550268719996738390991749463651119",
+     "pub": "1.0623391341",
+     "gain": "9.517212715550268e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N99_6D.txt"
+    },
+    {
+     "N": 100,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.0601065719585781573461660608446462092950337723982",
+     "pub": "1.0600712608",
+     "gain": "3.531115857815735e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N100_6D.txt"
+    }
+   ]
+  },
+  {
+   "family": "6D 3-planes Gr(3,6)",
+   "count": 30,
+   "records": [
+    {
+     "N": 43,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3976718146922149106510183272963073331470698042276",
+     "pub": "1.3976717718",
+     "gain": "4.289221491065102e-08",
+     "holder": "[49]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N43_6D.txt"
+    },
+    {
+     "N": 45,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3772939565465525395200912336358251736975912478475",
+     "pub": "1.3772937164",
+     "gain": "2.401465525395201e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N45_6D.txt"
+    },
+    {
+     "N": 46,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3696873644984961209571731820526509024361733800736",
+     "pub": "1.3696852407",
+     "gain": "2.123798496120957e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N46_6D.txt"
+    },
+    {
+     "N": 52,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3442960823538374986182961232170052885402254145394",
+     "pub": "1.3442412295",
+     "gain": "5.485285383749862e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N52_6D.txt"
+    },
+    {
+     "N": 53,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3420061199929292296400888059681561650613705283971",
+     "pub": "1.3420060108",
+     "gain": "1.0919292922964009e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N53_6D.txt"
+    },
+    {
+     "N": 54,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3401200376302743797565889887130726146717135668655",
+     "pub": "1.3400125070",
+     "gain": "0.00010753063027437976",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N54_6D.txt"
+    },
+    {
+     "N": 56,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3362139246520664323526502341385896203515603991874",
+     "pub": "1.3360474575",
+     "gain": "0.00016646715206643234",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N56_6D.txt"
+    },
+    {
+     "N": 59,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.330694028509737626660768243016349899178308185901",
+     "pub": "1.3306705784",
+     "gain": "2.345010973762666e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N59_6D.txt"
+    },
+    {
+     "N": 60,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3290585279243834378759459532778405916385837134509",
+     "pub": "1.3290098252",
+     "gain": "4.870272438343788e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N60_6D.txt"
+    },
+    {
+     "N": 62,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3228817618374050958176841485118116459493383276125",
+     "pub": "1.3228741166",
+     "gain": "7.645237405095818e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N62_6D.txt"
+    },
+    {
+     "N": 63,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3195808666632288555638903992323540339678928097348",
+     "pub": "1.3195579264",
+     "gain": "2.2940263228855563e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N63_6D.txt"
+    },
+    {
+     "N": 65,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3126534479382351276355849231935992601545861225019",
+     "pub": "1.3125399185",
+     "gain": "0.00011352943823512763",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N65_6D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3100277039042031033234099479621524061845334003904",
+     "pub": "1.3100056545",
+     "gain": "2.2049404203103322e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N66_6D.txt"
+    },
+    {
+     "N": 67,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3058249231064254618612442632522921029678563913613",
+     "pub": "1.3057924496",
+     "gain": "3.247350642546186e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N67_6D.txt"
+    },
+    {
+     "N": 69,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3009204631476033814762549347666578710777052652748",
+     "pub": "1.2998245810",
+     "gain": "0.0010958821476033814",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N69_6D.txt"
+    },
+    {
+     "N": 70,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3006440591626009673265335509502466073513111206399",
+     "pub": "1.2980000277",
+     "gain": "0.0026440314626009673",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N70_6D.txt"
+    },
+    {
+     "N": 71,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2975050987261118232477572222100994486232796486145",
+     "pub": "1.2974779536",
+     "gain": "2.7145126111823246e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N71_6D.txt"
+    },
+    {
+     "N": 72,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2947309562542896083025341809557900117803798518666",
+     "pub": "1.2941783707",
+     "gain": "0.0005525855542896083",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N72_6D.txt"
+    },
+    {
+     "N": 74,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2906402109963290739293198046362411340662620112269",
+     "pub": "1.2906296052",
+     "gain": "1.060579632907393e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N74_6D.txt"
+    },
+    {
+     "N": 76,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2861672762719038844936090080456408995444106380358",
+     "pub": "1.2861000778",
+     "gain": "6.719847190388449e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N76_6D.txt"
+    },
+    {
+     "N": 78,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2821010709076164115181512188992013733815677687188",
+     "pub": "1.2820784842",
+     "gain": "2.2586707616411518e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N78_6D.txt"
+    },
+    {
+     "N": 79,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2794808668242567455131943670896024034803721201591",
+     "pub": "1.2794428391",
+     "gain": "3.802772425674551e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N79_6D.txt"
+    },
+    {
+     "N": 82,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2733438973099551084895159566704462339865253384916",
+     "pub": "1.2733305833",
+     "gain": "1.331400995510849e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N82_6D.txt"
+    },
+    {
+     "N": 85,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2679455823528330539829636952438776752163207829826",
+     "pub": "1.2679334910",
+     "gain": "1.2091352833053983e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N85_6D.txt"
+    },
+    {
+     "N": 86,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2663397571839956059333243562032199284541577517869",
+     "pub": "1.2663393523",
+     "gain": "4.048839956059333e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N86_6D.txt"
+    },
+    {
+     "N": 88,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2626735547788355560724395613110093141847757491556",
+     "pub": "1.2626608315",
+     "gain": "1.2723278835556073e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N88_6D.txt"
+    },
+    {
+     "N": 91,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.257124725231231733997753133106487101128933104201",
+     "pub": "1.2571078347",
+     "gain": "1.6890531231733996e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N91_6D.txt"
+    },
+    {
+     "N": 92,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2547767536198764520602894088981293794055148868052",
+     "pub": "1.2547631623",
+     "gain": "1.359131987645206e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N92_6D.txt"
+    },
+    {
+     "N": 95,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.246300634634654594839950825254502948327471894054",
+     "pub": "1.2462998052",
+     "gain": "8.2943465459484e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N95_6D.txt"
+    },
+    {
+     "N": 97,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2408466552897405791351524458025741038720991514722",
+     "pub": "1.2408316798",
+     "gain": "1.4975489740579135e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_6d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N97_6D.txt"
+    }
+   ]
+  },
+  {
+   "family": "7D 2-planes Gr(2,7)",
+   "count": 22,
+   "records": [
+    {
+     "N": 22,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4911716579330193240325322093404591481721841017836",
+     "pub": "1.4911646333",
+     "gain": "7.0246330193240325e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N22_7D.txt"
+    },
+    {
+     "N": 28,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4531719715629950232860927310618136981739508622838",
+     "pub": "1.4530881651",
+     "gain": "8.380646299502329e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N28_7D.txt"
+    },
+    {
+     "N": 36,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3847266659274514388217261090619843251019045492925",
+     "pub": "1.3847260276",
+     "gain": "6.383274514388218e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N36_7D.txt"
+    },
+    {
+     "N": 41,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.357540685935444181927802239439685004443329942257",
+     "pub": "1.3575013957",
+     "gain": "3.929023544418193e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N41_7D.txt"
+    },
+    {
+     "N": 42,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3550539612944642299134385551357583885350896402378",
+     "pub": "1.3550411194",
+     "gain": "1.2841894464229914e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N42_7D.txt"
+    },
+    {
+     "N": 43,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3449745961059591151760078704680534817411279227698",
+     "pub": "1.3449743304",
+     "gain": "2.65705959115176e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N43_7D.txt"
+    },
+    {
+     "N": 47,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.3267376969936126176401696395772685843643950864111",
+     "pub": "1.3267301193",
+     "gain": "7.57769361261764e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N47_7D.txt"
+    },
+    {
+     "N": 56,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2951905246695145140601122273480373197728425082577",
+     "pub": "1.2951725073",
+     "gain": "1.801736951451406e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N56_7D.txt"
+    },
+    {
+     "N": 62,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2762545567858697501610817002337284984162458886476",
+     "pub": "1.2762528804",
+     "gain": "1.676385869750161e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N62_7D.txt"
+    },
+    {
+     "N": 65,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2687045332429571533075107643556744935243877735106",
+     "pub": "1.2686928641",
+     "gain": "1.1669142957153307e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N65_7D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2661629214121197186236808272544009911849228009613",
+     "pub": "1.2661590685",
+     "gain": "3.852912119718624e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N66_7D.txt"
+    },
+    {
+     "N": 67,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2639462568224977729538038832409722721377331013587",
+     "pub": "1.2639393816",
+     "gain": "6.875222497772954e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N67_7D.txt"
+    },
+    {
+     "N": 68,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2615342586755745917608470528013700904377538980065",
+     "pub": "1.2613572724",
+     "gain": "0.00017698627557459175",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N68_7D.txt"
+    },
+    {
+     "N": 69,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2594034874032259257808774881983501989429631707718",
+     "pub": "1.2593969965",
+     "gain": "6.490903225925781e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N69_7D.txt"
+    },
+    {
+     "N": 77,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2425204573940111950723178758444471460531301834568",
+     "pub": "1.2424601684",
+     "gain": "6.0288994011195074e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N77_7D.txt"
+    },
+    {
+     "N": 79,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2385529287589478139285477413808001296776824769685",
+     "pub": "1.2385209312",
+     "gain": "3.199755894781393e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N79_7D.txt"
+    },
+    {
+     "N": 81,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2348025055444333985249127907630525291820085828593",
+     "pub": "1.2347944947",
+     "gain": "8.010844433398524e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N81_7D.txt"
+    },
+    {
+     "N": 82,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2329993555382619608226111030148836826608242936069",
+     "pub": "1.2329986105",
+     "gain": "7.450382619608227e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N82_7D.txt"
+    },
+    {
+     "N": 86,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2263798336605472176987196576040830180721737687977",
+     "pub": "1.2263739496",
+     "gain": "5.884060547217699e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N86_7D.txt"
+    },
+    {
+     "N": 88,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2231148104618228719160881986959207671508474566368",
+     "pub": "1.2231125099",
+     "gain": "2.300561822871916e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N88_7D.txt"
+    },
+    {
+     "N": 91,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2186809143931853426231163453599852601452365055497",
+     "pub": "1.2186779581",
+     "gain": "2.9562931853426233e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N91_7D.txt"
+    },
+    {
+     "N": 93,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.2153957505670732301799315442212270949043993964753",
+     "pub": "1.2153899311",
+     "gain": "5.81946707323018e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_2planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_2PLANES_N93_7D.txt"
+    }
+   ]
+  },
+  {
+   "family": "7D 3-planes Gr(3,7)",
+   "count": 51,
+   "records": [
+    {
+     "N": 32,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.7123907796600523305533636793919965170275029795458",
+     "pub": "1.7123881383",
+     "gain": "2.6413600523305535e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N32_7D.txt"
+    },
+    {
+     "N": 34,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.7045800112150157102408062487306661727308580243544",
+     "pub": "1.7045794045",
+     "gain": "6.067150157102408e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N34_7D.txt"
+    },
+    {
+     "N": 36,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6942565152101254231275201295441155355161407841351",
+     "pub": "1.6941614946",
+     "gain": "9.502061012542313e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N36_7D.txt"
+    },
+    {
+     "N": 37,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6854197422069132712506173382426452922792314959196",
+     "pub": "1.6854194793",
+     "gain": "2.6290691327125064e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N37_7D.txt"
+    },
+    {
+     "N": 39,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6725762320978376642069666028369174173214050821513",
+     "pub": "1.6725317790",
+     "gain": "4.445309783766421e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N39_7D.txt"
+    },
+    {
+     "N": 41,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6625567121331633637827717897910693521341454244403",
+     "pub": "1.6625549994",
+     "gain": "1.7127331633637827e-06",
+     "holder": "Shuaizhi Cheng, 2026",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N41_7D.txt"
+    },
+    {
+     "N": 42,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6600683692270649626893830331634981099260966112601",
+     "pub": "1.6600634489",
+     "gain": "4.9203270649626894e-06",
+     "holder": "Shuaizhi Cheng, 2026",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N42_7D.txt"
+    },
+    {
+     "N": 43,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6530751302653916270192549071759186821492329903117",
+     "pub": "1.6530661756",
+     "gain": "8.95466539162702e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N43_7D.txt"
+    },
+    {
+     "N": 44,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.648589747608212827944366470153981520037113816222",
+     "pub": "1.6485896508",
+     "gain": "9.680821282794436e-08",
+     "holder": "[49]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N44_7D.txt"
+    },
+    {
+     "N": 45,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6448291399353787181425370847541555135878244598272",
+     "pub": "1.6448280029",
+     "gain": "1.1370353787181426e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N45_7D.txt"
+    },
+    {
+     "N": 46,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6402978469277733011105393981294882546638090106142",
+     "pub": "1.6402588462",
+     "gain": "3.900072777330111e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N46_7D.txt"
+    },
+    {
+     "N": 47,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6359960654449696927855871812060195956422425812805",
+     "pub": "1.6359705546",
+     "gain": "2.5510844969692785e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N47_7D.txt"
+    },
+    {
+     "N": 48,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6319082613165422105396998277645246524796485010609",
+     "pub": "1.6318984789",
+     "gain": "9.78241654221054e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N48_7D.txt"
+    },
+    {
+     "N": 50,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6244190355209279934322874112287498558601006786154",
+     "pub": "1.6244174640",
+     "gain": "1.5715209279934323e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N50_7D.txt"
+    },
+    {
+     "N": 51,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6205773876206386063765379681013792806565604482439",
+     "pub": "1.6205763358",
+     "gain": "1.0518206386063766e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N51_7D.txt"
+    },
+    {
+     "N": 55,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6056042163531591113261995213693199853288007113317",
+     "pub": "1.6054202243",
+     "gain": "0.00018399205315911132",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N55_7D.txt"
+    },
+    {
+     "N": 56,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.6018648295723751864969985486720150358221683252091",
+     "pub": "1.6018626894",
+     "gain": "2.140172375186497e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N56_7D.txt"
+    },
+    {
+     "N": 57,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5991400537573417816672242600882826135212113190288",
+     "pub": "1.5988792732",
+     "gain": "0.0002607805573417817",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N57_7D.txt"
+    },
+    {
+     "N": 59,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5916489918465765996143543117803301646907385325164",
+     "pub": "1.5916314629",
+     "gain": "1.7528946576599613e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N59_7D.txt"
+    },
+    {
+     "N": 60,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5891436195243054696318711495643958527986113156552",
+     "pub": "1.5891409044",
+     "gain": "2.715124305469632e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N60_7D.txt"
+    },
+    {
+     "N": 62,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5822689711816746808769287554905324118198502058401",
+     "pub": "1.5822579271",
+     "gain": "1.1044081674680877e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N62_7D.txt"
+    },
+    {
+     "N": 63,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5792477336196157408129844414745563102744635872197",
+     "pub": "1.5792430299",
+     "gain": "4.703719615740813e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N63_7D.txt"
+    },
+    {
+     "N": 64,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5766390713377993846958930828523261539039996352801",
+     "pub": "1.5766229939",
+     "gain": "1.6077437799384695e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N64_7D.txt"
+    },
+    {
+     "N": 65,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5740103978646185099331874378300184532387458934596",
+     "pub": "1.5740082659",
+     "gain": "2.131964618509933e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N65_7D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5704494608762114082758343895875419697522187740365",
+     "pub": "1.5704473896",
+     "gain": "2.071276211408276e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N66_7D.txt"
+    },
+    {
+     "N": 67,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5672967843197966333496673997162140054929260300167",
+     "pub": "1.5672928179",
+     "gain": "3.9664197966333495e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N67_7D.txt"
+    },
+    {
+     "N": 69,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5613829602778049838510815701513826083107161756606",
+     "pub": "1.5613618481",
+     "gain": "2.111217780498385e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N69_7D.txt"
+    },
+    {
+     "N": 71,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5556597274115860343997595663541059662517004671459",
+     "pub": "1.5556077597",
+     "gain": "5.19677115860344e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N71_7D.txt"
+    },
+    {
+     "N": 73,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5493925249625147420484549554166790368485312279919",
+     "pub": "1.5493742409",
+     "gain": "1.8284062514742047e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N73_7D.txt"
+    },
+    {
+     "N": 75,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5445202543324276718520024555892724595281199529789",
+     "pub": "1.5445059078",
+     "gain": "1.4346532427671853e-05",
+     "holder": "Shuaizhi Cheng, 2026",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N75_7D.txt"
+    },
+    {
+     "N": 76,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5411264229312506791801572060074561757765828786347",
+     "pub": "1.5411262533",
+     "gain": "1.6963125067918016e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N76_7D.txt"
+    },
+    {
+     "N": 77,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5394257433343998320572826006209118957648422866068",
+     "pub": "1.5394076148",
+     "gain": "1.8128534399832058e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N77_7D.txt"
+    },
+    {
+     "N": 78,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.535833386317888666857577966549551037197094589196",
+     "pub": "1.5358268181",
+     "gain": "6.568217888666858e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N78_7D.txt"
+    },
+    {
+     "N": 79,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5327441749393894772625433243178542934700472922661",
+     "pub": "1.5327391190",
+     "gain": "5.055939389477262e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N79_7D.txt"
+    },
+    {
+     "N": 80,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5303313937275757044485353998406984614927889968656",
+     "pub": "1.5302850778",
+     "gain": "4.631592757570445e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N80_7D.txt"
+    },
+    {
+     "N": 81,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5277922160140104197291602134688345611335383597256",
+     "pub": "1.5277902871",
+     "gain": "1.928914010419729e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N81_7D.txt"
+    },
+    {
+     "N": 83,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5225767883074463828416559187866422679358317672403",
+     "pub": "1.5225742163",
+     "gain": "2.5720074463828418e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N83_7D.txt"
+    },
+    {
+     "N": 85,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5176662974181393271493689252449447641732039165133",
+     "pub": "1.5176276535",
+     "gain": "3.864391813932715e-05",
+     "holder": "Shuaizhi Cheng, 2026",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N85_7D.txt"
+    },
+    {
+     "N": 86,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5157902641098529648152931102825121987909868390455",
+     "pub": "1.5157887804",
+     "gain": "1.4837098529648152e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N86_7D.txt"
+    },
+    {
+     "N": 87,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.513340155886259346289009079606510390695833285116",
+     "pub": "1.5133325756",
+     "gain": "7.580286259346289e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N87_7D.txt"
+    },
+    {
+     "N": 89,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5089276022939907193067615947219702314652224997601",
+     "pub": "1.5089069414",
+     "gain": "2.0660893990719308e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N89_7D.txt"
+    },
+    {
+     "N": 90,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5068334027914068694407894528092090561641090976858",
+     "pub": "1.5068092723",
+     "gain": "2.413049140686944e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N90_7D.txt"
+    },
+    {
+     "N": 91,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5044081755050258270140525319772725873058241718541",
+     "pub": "1.5043498805",
+     "gain": "5.8295005025827014e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N91_7D.txt"
+    },
+    {
+     "N": 92,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5027538212563721133867896587071594399096675060957",
+     "pub": "1.5027084340",
+     "gain": "4.538725637211339e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N92_7D.txt"
+    },
+    {
+     "N": 93,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.5004009166849844787513628935999032192609954008673",
+     "pub": "1.5003488302",
+     "gain": "5.2086484984478754e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N93_7D.txt"
+    },
+    {
+     "N": 95,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4966378422122822122693326485393412411270066570234",
+     "pub": "1.4966207852",
+     "gain": "1.7057012282212268e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N95_7D.txt"
+    },
+    {
+     "N": 96,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4947871390710017701506718005843128656211723611535",
+     "pub": "1.4947713483",
+     "gain": "1.5790771001770152e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N96_7D.txt"
+    },
+    {
+     "N": 97,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4926519524877233571541375988789068120297625034477",
+     "pub": "1.4926466403",
+     "gain": "5.312187723357154e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N97_7D.txt"
+    },
+    {
+     "N": 98,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4908298465225579872137890945366295773860088173381",
+     "pub": "1.4908172454",
+     "gain": "1.2601122557987213e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N98_7D.txt"
+    },
+    {
+     "N": 99,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.489171683113962664480905283690998335879127027206",
+     "pub": "1.4891412593",
+     "gain": "3.0423813962664482e-05",
+     "holder": "Shuaizhi Cheng, 2026",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N99_7D.txt"
+    },
+    {
+     "N": 100,
+     "metric": "squared chordal distance d_c^2",
+     "ours": "1.4870472878762327566473349345025351731587866230703",
+     "pub": "1.4870449737",
+     "gain": "2.3141762327566473e-06",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_3planes_20261220_UNTESTED_IDEA/verified_beats/BEAT_3PLANES_N100_7D.txt"
+    }
+   ]
+  },
+  {
+   "family": "7D lines Gr(1,7)",
+   "count": 17,
+   "records": [
+    {
+     "N": 49,
+     "metric": "min angle (deg)",
+     "ours": "60.000038970951483",
+     "pub": "60.00000000000001",
+     "gain": "3.8970951472977597e-05",
+     "holder": "subset of the E7 root system",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N49_7D.txt"
+    },
+    {
+     "N": 65,
+     "metric": "min angle (deg)",
+     "ours": "57.5795093864721526",
+     "pub": "57.57879110359402",
+     "gain": "0.0007182828781325669",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N65_7D.txt"
+    },
+    {
+     "N": 68,
+     "metric": "min angle (deg)",
+     "ours": "56.8745587178850226",
+     "pub": "56.867528989274525",
+     "gain": "0.007029728610497587",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N68_7D.txt"
+    },
+    {
+     "N": 71,
+     "metric": "min angle (deg)",
+     "ours": "56.4437379292490124",
+     "pub": "56.443657700630965",
+     "gain": "8.022861804740273e-05",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N71_7D.txt"
+    },
+    {
+     "N": 73,
+     "metric": "min angle (deg)",
+     "ours": "56.2032043603649499",
+     "pub": "56.20211720729072",
+     "gain": "0.0010871530742299048",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N73_7D.txt"
+    },
+    {
+     "N": 75,
+     "metric": "min angle (deg)",
+     "ours": "56.0988271317740017",
+     "pub": "56.09354131176743",
+     "gain": "0.005285820006571668",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N75_7D.txt"
+    },
+    {
+     "N": 80,
+     "metric": "min angle (deg)",
+     "ours": "55.7143124078541837",
+     "pub": "55.680463324594754",
+     "gain": "0.03384908325942972",
+     "holder": "Henry Cohn, 2025",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N80_7D.txt"
+    },
+    {
+     "N": 86,
+     "metric": "min angle (deg)",
+     "ours": "54.9272532779764842",
+     "pub": "54.89319150119083",
+     "gain": "0.03406177678565424",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N86_7D.txt"
+    },
+    {
+     "N": 92,
+     "metric": "min angle (deg)",
+     "ours": "53.7474189170563216",
+     "pub": "53.74624305932843",
+     "gain": "0.0011758577278916365",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N92_7D.txt"
+    },
+    {
+     "N": 93,
+     "metric": "min angle (deg)",
+     "ours": "53.6198920568885106",
+     "pub": "53.61863382024399",
+     "gain": "0.0012582366445206229",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N93_7D.txt"
+    },
+    {
+     "N": 94,
+     "metric": "min angle (deg)",
+     "ours": "53.5182559931654802",
+     "pub": "53.518213239127185",
+     "gain": "4.275403829519611e-05",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N94_7D.txt"
+    },
+    {
+     "N": 95,
+     "metric": "min angle (deg)",
+     "ours": "53.4706392735068557",
+     "pub": "53.47046968260759",
+     "gain": "0.00016959089926572363",
+     "holder": "Henry Cohn, 2025",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N95_7D.txt"
+    },
+    {
+     "N": 96,
+     "metric": "min angle (deg)",
+     "ours": "53.2989176044792898",
+     "pub": "53.29701752518359",
+     "gain": "0.0019000792956997774",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N96_7D.txt"
+    },
+    {
+     "N": 97,
+     "metric": "min angle (deg)",
+     "ours": "53.1000490984641903",
+     "pub": "53.09591228351773",
+     "gain": "0.004136814946460305",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N97_7D.txt"
+    },
+    {
+     "N": 98,
+     "metric": "min angle (deg)",
+     "ours": "52.9625938790953315",
+     "pub": "52.96147786194194",
+     "gain": "0.001116017153391546",
+     "holder": "Henry Cohn, 2025",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N98_7D.txt"
+    },
+    {
+     "N": 99,
+     "metric": "min angle (deg)",
+     "ours": "52.842916548959832",
+     "pub": "52.84265334442775",
+     "gain": "0.0002632045320820101",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N99_7D.txt"
+    },
+    {
+     "N": 100,
+     "metric": "min angle (deg)",
+     "ours": "52.7070089757853871",
+     "pub": "52.704351884439625",
+     "gain": "0.002657091345762098",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_7d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N100_7D.txt"
+    }
+   ]
+  },
+  {
+   "family": "8D lines Gr(1,8)",
+   "count": 18,
+   "records": [
+    {
+     "N": 30,
+     "metric": "min angle (deg)",
+     "ours": "70.5288062301157644",
+     "pub": "70.52880610289364",
+     "gain": "1.2722212437630754e-07",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N30_8D.txt"
+    },
+    {
+     "N": 51,
+     "metric": "min angle (deg)",
+     "ours": "62.8716238071812306",
+     "pub": "62.868377436596184",
+     "gain": "0.003246370585046557",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N51_8D.txt"
+    },
+    {
+     "N": 52,
+     "metric": "min angle (deg)",
+     "ours": "62.6532507444899771",
+     "pub": "62.629912861338674",
+     "gain": "0.023337883151303123",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N52_8D.txt"
+    },
+    {
+     "N": 53,
+     "metric": "min angle (deg)",
+     "ours": "62.6000958750411452",
+     "pub": "62.59965592418997",
+     "gain": "0.000439950851175213",
+     "holder": "[46]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N53_8D.txt"
+    },
+    {
+     "N": 55,
+     "metric": "min angle (deg)",
+     "ours": "61.9149145582357995",
+     "pub": "61.91489776505732",
+     "gain": "1.6793178479522692e-05",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N55_8D.txt"
+    },
+    {
+     "N": 59,
+     "metric": "min angle (deg)",
+     "ours": "61.1740134247016068",
+     "pub": "61.17188310800945",
+     "gain": "0.00213031669215677",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N59_8D.txt"
+    },
+    {
+     "N": 60,
+     "metric": "min angle (deg)",
+     "ours": "60.9852067638447318",
+     "pub": "60.98509706607193",
+     "gain": "0.00010969777280175835",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N60_8D.txt"
+    },
+    {
+     "N": 62,
+     "metric": "min angle (deg)",
+     "ours": "60.6871440555981121",
+     "pub": "60.68707068654899",
+     "gain": "7.336904912213963e-05",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N62_8D.txt"
+    },
+    {
+     "N": 63,
+     "metric": "min angle (deg)",
+     "ours": "60.5841330998929364",
+     "pub": "60.58055368480002",
+     "gain": "0.0035794150929164084",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N63_8D.txt"
+    },
+    {
+     "N": 64,
+     "metric": "min angle (deg)",
+     "ours": "60.4615646151224273",
+     "pub": "60.44159200147447",
+     "gain": "0.019972613647957268",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N64_8D.txt"
+    },
+    {
+     "N": 66,
+     "metric": "min angle (deg)",
+     "ours": "60.3314632774644817",
+     "pub": "60.32980933775072",
+     "gain": "0.001653939713761656",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N66_8D.txt"
+    },
+    {
+     "N": 67,
+     "metric": "min angle (deg)",
+     "ours": "60.226470298451509",
+     "pub": "60.20451162585344",
+     "gain": "0.021958672598069003",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N67_8D.txt"
+    },
+    {
+     "N": 68,
+     "metric": "min angle (deg)",
+     "ours": "60.2034904444984551",
+     "pub": "60.200723265218315",
+     "gain": "0.0027671792801401292",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N68_8D.txt"
+    },
+    {
+     "N": 69,
+     "metric": "min angle (deg)",
+     "ours": "60.1782770282386811",
+     "pub": "60.1772291932636",
+     "gain": "0.0010478349750810923",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N69_8D.txt"
+    },
+    {
+     "N": 70,
+     "metric": "min angle (deg)",
+     "ours": "60.1525159497903988",
+     "pub": "60.152391070661395",
+     "gain": "0.00012487912900376226",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N70_8D.txt"
+    },
+    {
+     "N": 71,
+     "metric": "min angle (deg)",
+     "ours": "60.1070374848723325",
+     "pub": "60.106710887532635",
+     "gain": "0.0003265973396974918",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N71_8D.txt"
+    },
+    {
+     "N": 72,
+     "metric": "min angle (deg)",
+     "ours": "60.0831863475839968",
+     "pub": "60.082330568708706",
+     "gain": "0.0008557788752908116",
+     "holder": "[27]",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N72_8D.txt"
+    },
+    {
+     "N": 78,
+     "metric": "min angle (deg)",
+     "ours": "60.0000217341164052",
+     "pub": "59.99999999999999",
+     "gain": "2.1734116415186192e-05",
+     "holder": "subset of the E8 root system",
+     "txt": "/workspace/hunt_8d_lines_20261220_UNTESTED_IDEA/verified_beats/BEAT_LINES_N78_8D.txt"
+    }
+   ]
+  }
+ ]
+}

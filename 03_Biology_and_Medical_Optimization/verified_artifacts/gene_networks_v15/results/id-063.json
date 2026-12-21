@@ -1,0 +1,216 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "model_id": "063",
+  "tier": "calibration",
+  "name": "LAC-OPERON",
+  "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-063]__[var-10]__[in-3]__[LAC-OPERON]/model.bnet",
+  "sha256": "54c3b2147236412878a7db952eae6b231edfc4c69d538b46bcb87cb53f30d6dd",
+  "n_nodes": 13,
+  "n_internal": 10,
+  "n_inputs": 3,
+  "gates_original": 48,
+  "gates_cse_v15_2": 33,
+  "cse_compression_ratio": 1.45,
+  "sat_fixed_points_count": 9,
+  "sat_fixed_points_exact_exhausted": true,
+  "sat_fp_time_s": 0.001,
+  "trap_spaces_count": 1,
+  "trap_space_time_s": 0.001,
+  "mean_fp_single_gene_robustness": 0.86,
+  "fvs": {
+    "size": 1,
+    "nodes": [
+      "v_M"
+    ],
+    "kernel_after_levy_low": 0,
+    "exact_proven": true
+  },
+  "fixed_points": [
+    [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ]
+  ],
+  "cyclic_attractors": [],
+  "trap_spaces": [
+    {
+      "fixed": {
+        "v_A": 1,
+        "v_Am": 1,
+        "v_B": 1,
+        "v_C": 1,
+        "v_L": 1,
+        "v_Lm": 1,
+        "v_M": 1,
+        "v_P": 1,
+        "v_R": 0,
+        "v_Rm": 0,
+        "v_Ge": 0,
+        "v_Le": 1
+      },
+      "n_fixed": 12,
+      "n_free": 1
+    }
+  ],
+  "control_sets": [
+    {
+      "label": "lac_off",
+      "mode": "universal_internal_dist>=1",
+      "target": {
+        "v_M": 0
+      },
+      "env_inputs": null,
+      "control": {
+        "v_C": 0
+      },
+      "size": 1,
+      "exact_optimal": true
+    },
+    {
+      "label": "lac_off_deep_upstream",
+      "mode": "universal_internal_dist>=2",
+      "target": {
+        "v_M": 0
+      },
+      "env_inputs": null,
+      "control": {
+        "v_P": 0,
+        "v_Am": 0
+      },
+      "size": 2,
+      "exact_optimal": false
+    }
+  ],
+  "elapsed_s": 0.006
+}

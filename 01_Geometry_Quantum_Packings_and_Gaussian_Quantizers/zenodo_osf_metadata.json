@@ -1,0 +1,37 @@
+{
+  "title": "Verified Packings in Grassmannians, the 5-Sphere and Complex Projective Space, Formal Flint/Arb Universal Lower Bounds for 16-Point Gaussian Quantizers, and New Quantum Circuit T-count Records",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Faafiti, Lilo"
+    }
+  ],
+  "description": "Verified computational results: 309 strict improvements over published best-known packings (251 real Grassmannian, 29 spherical codes on S^4, 29 complex line packings), exact rational and Lean 4 certificates for 69 lines in R^5, and formal Flint/Arb ball-arithmetic universal lower bounds for every 16-point quantizer of the standard Gaussian: 0.59097 in dimension 8 (previous 0.59080) and 0.77802 in dimension 16 (previous 0.77753), independently re-verified with 0 errors. Packing improvements are numerically verified best-known values, not optimality proofs. Also included: two new verified 0-ancilla quantum circuit T-count records on the AlphaTensor-Quantum no-gadgets benchmark suite, hamming_15_high_block8 with T=95 (Wang, Dec 2, 2026: 97; AlphaTensor-Quantum: 100) and qcla_mod_7_block2 with T=100 (Wang: 102; AlphaTensor-Quantum: 104), plus 31 ties at the live December 2026 best-known T-counts; both circuits passed an independent two-method verification with 0 errors. Credit / acknowledgement: Because of God, I could do this — because I don't even know algebra.",
+  "keywords": [
+    "Grassmannian packing",
+    "spherical codes",
+    "complex projective packing",
+    "69 lines in R^5",
+    "Lean 4",
+    "Gaussian quantization",
+    "vector quantization",
+    "lower bounds",
+    "Flint",
+    "Arb",
+    "interval arithmetic",
+    "certified computation",
+    "quantum circuit optimization",
+    "T-count",
+    "Clifford+T",
+    "AlphaTensor-Quantum"
+  ],
+  "license": "CC-BY-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-21",
+  "authors": [
+    "Faafiti, Lilo"
+  ],
+  "acknowledgement": "Because of God, I could do this — because I don't even know algebra.",
+  "access_right": "open"
+}

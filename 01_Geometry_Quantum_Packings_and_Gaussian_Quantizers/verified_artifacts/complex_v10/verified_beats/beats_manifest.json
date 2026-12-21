@@ -1,0 +1,263 @@
+[
+  {
+    "d": 3,
+    "n": 22,
+    "creator": "bmem",
+    "pub_table_str": "0.70342497",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N22_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N22.npy",
+    "origin": "from_scratch_v10.1"
+  },
+  {
+    "d": 3,
+    "n": 25,
+    "creator": "bmem",
+    "pub_table_str": "0.72545783",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N25_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N25.npy",
+    "origin": "basin_hop_polish_v10.1"
+  },
+  {
+    "d": 3,
+    "n": 26,
+    "creator": "bmem",
+    "pub_table_str": "0.72912181",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N26_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N26.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 3,
+    "n": 27,
+    "creator": "bmem",
+    "pub_table_str": "0.73395441",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N27_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N27.npy",
+    "origin": "basin_hop_polish_v10.1"
+  },
+  {
+    "d": 3,
+    "n": 29,
+    "creator": "bmem",
+    "pub_table_str": "0.74075020",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N29_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N29.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 3,
+    "n": 30,
+    "creator": "bmem",
+    "pub_table_str": "0.74394268",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N30_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N30.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 3,
+    "n": 32,
+    "creator": "bmem",
+    "pub_table_str": "0.74797328",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N32_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N32.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 3,
+    "n": 35,
+    "creator": "bmem",
+    "pub_table_str": "0.75932202",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N35_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N35.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 3,
+    "n": 38,
+    "creator": "bmem",
+    "pub_table_str": "0.77189089",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N38_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N38.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 3,
+    "n": 40,
+    "creator": "bmem",
+    "pub_table_str": "0.77729266",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N40_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_3_N40.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 4,
+    "n": 11,
+    "creator": "bmem",
+    "pub_table_str": "0.42514727",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_4_N11_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_4_N11.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 4,
+    "n": 28,
+    "creator": "jrr",
+    "pub_table_str": "0.57711826",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_4_N28_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_4_N28.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 4,
+    "n": 45,
+    "creator": "bmem",
+    "pub_table_str": "0.63206547",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_4_N45_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_4_N45.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 35,
+    "creator": "AUTO",
+    "pub_table_str": "0.49998890",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N35_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N35.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 36,
+    "creator": "AUTO",
+    "pub_table_str": "0.49998890",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N36_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N36.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 37,
+    "creator": "AUTO",
+    "pub_table_str": "0.49998890",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N37_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N37.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 38,
+    "creator": "jrr",
+    "pub_table_str": "0.49998890",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N38_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N38.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 47,
+    "creator": "oai",
+    "pub_table_str": "0.53660699",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N47_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N47.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 49,
+    "creator": "oai",
+    "pub_table_str": "0.54164128",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N49_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N49.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 5,
+    "n": 50,
+    "creator": "hlc",
+    "pub_table_str": "0.55173030",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N50_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_5_N50.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 6,
+    "n": 19,
+    "creator": "bmem",
+    "pub_table_str": "0.34924778",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N19_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N19.npy",
+    "origin": "basin_hop_polish_v10.1"
+  },
+  {
+    "d": 6,
+    "n": 20,
+    "creator": "bmem",
+    "pub_table_str": "0.35203544",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N20_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N20.npy",
+    "origin": "basin_hop_polish_v10.1"
+  },
+  {
+    "d": 6,
+    "n": 40,
+    "creator": "oai",
+    "pub_table_str": "0.42511243",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N40_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N40.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 6,
+    "n": 41,
+    "creator": "oai",
+    "pub_table_str": "0.43054987",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N41_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N41.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 6,
+    "n": 42,
+    "creator": "oai",
+    "pub_table_str": "0.43368892",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N42_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N42.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 6,
+    "n": 44,
+    "creator": "oai",
+    "pub_table_str": "0.44643020",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N44_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N44.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 6,
+    "n": 48,
+    "creator": "jrr",
+    "pub_table_str": "0.46253866",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N48_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_6_N48.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 7,
+    "n": 16,
+    "creator": "jrr",
+    "pub_table_str": "0.29278206",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_7_N16_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_7_N16.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  },
+  {
+    "d": 7,
+    "n": 29,
+    "creator": "oai",
+    "pub_table_str": "0.34064551",
+    "txt_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_7_N29_65digit.txt",
+    "npy_path": "/workspace/complex_quantum_packings_v10_20261220_UNTESTED_IDEA/verified_beats/GrC_1_7_N29.npy",
+    "origin": "v10.2_su_basin_hop_hinge_slp"
+  }
+]

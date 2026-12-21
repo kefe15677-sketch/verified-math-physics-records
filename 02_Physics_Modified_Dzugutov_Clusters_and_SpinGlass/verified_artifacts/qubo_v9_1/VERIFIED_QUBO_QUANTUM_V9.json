@@ -1,0 +1,402 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "generated_utc": "2026-12-21T03:34:40Z",
+  "portfolio": {
+    "official_mqlib_public_count": 57,
+    "quantum_hardware_topology_count": 12,
+    "total_benchmarks": 69
+  },
+  "overall_matched_1core": {
+    "all_69_v9_1_vs_B1_PT": {
+      "beat_or_win": 68,
+      "match_or_tie": 1,
+      "below_or_loss": 0
+    },
+    "all_69_v9_1_vs_B2_Tabu": {
+      "beat_or_win": 56,
+      "match_or_tie": 12,
+      "below_or_loss": 1
+    },
+    "all_69_v9_1_vs_v9": {
+      "beat_or_win": 48,
+      "match_or_tie": 17,
+      "below_or_loss": 4
+    },
+    "official_57_v9_1_vs_MQLib37": {
+      "beat_or_win": 14,
+      "match_or_tie": 20,
+      "below_or_loss": 23
+    },
+    "quantum_12_v9_1_vs_B1_PT": {
+      "beat_or_win": 12,
+      "match_or_tie": 0,
+      "below_or_loss": 0
+    },
+    "quantum_12_v9_1_vs_B2_Tabu": {
+      "beat_or_win": 12,
+      "match_or_tie": 0,
+      "below_or_loss": 0
+    }
+  },
+  "overall_deep_6seed_superfusion": {
+    "official_57_v9_1_vs_MQLib37": {
+      "beat_or_win": 19,
+      "match_or_tie": 26,
+      "below_or_loss": 12
+    }
+  },
+  "holm_bonferroni_stats": [
+    {
+      "test": "All-69 v9.1 vs B1(PT)",
+      "W": 68,
+      "T": 1,
+      "L": 0,
+      "p_sign": 3.3881317890172014e-21,
+      "p_wilcoxon": 3.8200607125469427e-13,
+      "p_wilcoxon_holm": 1.9100303562734713e-12,
+      "p_sign_holm": 1.6940658945086007e-20
+    },
+    {
+      "test": "All-69 v9.1 vs B2(Tabu)",
+      "W": 56,
+      "T": 12,
+      "L": 1,
+      "p_sign": 4.0245584642661925e-16,
+      "p_wilcoxon": 4.606931120091927e-11,
+      "p_wilcoxon_holm": 1.8427724480367707e-10,
+      "p_sign_holm": 1.609823385706477e-15
+    },
+    {
+      "test": "All-69 v9.1 vs v9",
+      "W": 48,
+      "T": 17,
+      "L": 4,
+      "p_sign": 6.532641094736391e-11,
+      "p_wilcoxon": 1.8699797493311675e-07,
+      "p_wilcoxon_holm": 5.609939247993503e-07,
+      "p_sign_holm": 1.9597923284209173e-10
+    },
+    {
+      "test": "QuantumHW-12 v9.1 vs B1(PT)",
+      "W": 12,
+      "T": 0,
+      "L": 0,
+      "p_sign": 0.000244140625,
+      "p_wilcoxon": 0.000244140625,
+      "p_wilcoxon_holm": 0.00048828125,
+      "p_sign_holm": 0.00048828125
+    },
+    {
+      "test": "QuantumHW-12 v9.1 vs B2(Tabu)",
+      "W": 12,
+      "T": 0,
+      "L": 0,
+      "p_sign": 0.000244140625,
+      "p_wilcoxon": 0.000244140625,
+      "p_wilcoxon_holm": 0.00048828125,
+      "p_sign_holm": 0.00048828125
+    }
+  ],
+  "by_family": [
+    {
+      "family": "Gset_Large",
+      "count": 17,
+      "is_quantum_hardware": false,
+      "N_range": [
+        5000,
+        20000
+      ],
+      "M_range": [
+        9999,
+        41459
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 17,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 17,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 17,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_MQLib37": {
+        "beat_or_win": 12,
+        "match_or_tie": 0,
+        "below_or_loss": 5
+      },
+      "deep_6seed_v9_1_vs_MQLib37": {
+        "beat_or_win": 13,
+        "match_or_tie": 0,
+        "below_or_loss": 4
+      }
+    },
+    {
+      "family": "Beasley_QUBO_1000",
+      "count": 10,
+      "is_quantum_hardware": false,
+      "N_range": [
+        1001,
+        1001
+      ],
+      "M_range": [
+        50028,
+        50865
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 10,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 3,
+        "match_or_tie": 7,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 0,
+        "match_or_tie": 10,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 10,
+        "below_or_loss": 0
+      },
+      "deep_6seed_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 10,
+        "below_or_loss": 0
+      }
+    },
+    {
+      "family": "Beasley_QUBO_2500",
+      "count": 10,
+      "is_quantum_hardware": false,
+      "N_range": [
+        2501,
+        2501
+      ],
+      "M_range": [
+        311205,
+        312971
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 10,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 10,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 6,
+        "match_or_tie": 2,
+        "below_or_loss": 2
+      },
+      "matched_1core_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 5,
+        "below_or_loss": 5
+      },
+      "deep_6seed_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 10,
+        "below_or_loss": 0
+      }
+    },
+    {
+      "family": "GKA_Dense_QUBO",
+      "count": 5,
+      "is_quantum_hardware": false,
+      "N_range": [
+        501,
+        501
+      ],
+      "M_range": [
+        12921,
+        124021
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 4,
+        "match_or_tie": 1,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 0,
+        "match_or_tie": 5,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 0,
+        "match_or_tie": 5,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 5,
+        "below_or_loss": 0
+      },
+      "deep_6seed_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 5,
+        "below_or_loss": 0
+      }
+    },
+    {
+      "family": "Palubeckis_Dense_QUBO",
+      "count": 5,
+      "is_quantum_hardware": false,
+      "N_range": [
+        3001,
+        3001
+      ],
+      "M_range": [
+        2241426,
+        4479174
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 5,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 4,
+        "match_or_tie": 0,
+        "below_or_loss": 1
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 3,
+        "match_or_tie": 0,
+        "below_or_loss": 2
+      },
+      "matched_1core_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 0,
+        "below_or_loss": 5
+      },
+      "deep_6seed_v9_1_vs_MQLib37": {
+        "beat_or_win": 0,
+        "match_or_tie": 1,
+        "below_or_loss": 4
+      }
+    },
+    {
+      "family": "Culberson_Structured",
+      "count": 10,
+      "is_quantum_hardware": false,
+      "N_range": [
+        2638,
+        4977
+      ],
+      "M_range": [
+        6339,
+        21941
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 10,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 10,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 10,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_MQLib37": {
+        "beat_or_win": 2,
+        "match_or_tie": 0,
+        "below_or_loss": 8
+      },
+      "deep_6seed_v9_1_vs_MQLib37": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 4
+      }
+    },
+    {
+      "family": "Quantum_Chimera_C16",
+      "count": 6,
+      "is_quantum_hardware": true,
+      "N_range": [
+        2048,
+        2049
+      ],
+      "M_range": [
+        6016,
+        8029
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      }
+    },
+    {
+      "family": "Quantum_Pegasus_P12",
+      "count": 6,
+      "is_quantum_hardware": true,
+      "N_range": [
+        3168,
+        3169
+      ],
+      "M_range": [
+        21888,
+        25013
+      ],
+      "matched_1core_v9_1_vs_B1_PT": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_B2_Tabu": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      },
+      "matched_1core_v9_1_vs_v9": {
+        "beat_or_win": 6,
+        "match_or_tie": 0,
+        "below_or_loss": 0
+      }
+    }
+  ],
+  "raw_disk_verification": {
+    "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+    "verified_utc": "2026-12-21T03:34:40Z",
+    "total_npz_checked": 163,
+    "verified_ok": 163,
+    "errors_count": 0,
+    "errors": [],
+    "max_abs_maxcut_err": 5.238689482212067e-10,
+    "max_abs_energy_err": 9.89530235528946e-10,
+    "unique_graphs_sha256_checked": 69
+  },
+  "level_gate_status": {
+    "current_unlocked_level": 3,
+    "level1_complete": true,
+    "level2_complete": true
+  }
+}

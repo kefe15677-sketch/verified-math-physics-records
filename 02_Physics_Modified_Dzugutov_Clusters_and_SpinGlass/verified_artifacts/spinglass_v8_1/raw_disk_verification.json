@@ -1,0 +1,10 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "npz_files_verified": 195,
+  "hamiltonian_checks": 583,
+  "direct_mqlib_edgelist_cut_checks": 133,
+  "json_crosschecks": 712,
+  "max_relative_error": 4.736227771207454e-15,
+  "errors": 0,
+  "status": "PASSED"
+}

@@ -1,0 +1,158 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "model_id": "023",
+  "tier": "calibration",
+  "name": "MAMMALIAN-CELL-CYCLE-2006",
+  "bnet_path": "/workspace/gene_networks_v15_20261220_UNTESTED_IDEA/bbm_repo/models/[id-023]__[var-9]__[in-1]__[MAMMALIAN-CELL-CYCLE-2006]/model.bnet",
+  "sha256": "8b7964a6f16367183e5d2d2506c472a2b3609668e3cbc8693145d7f44191d7c0",
+  "n_nodes": 10,
+  "n_internal": 9,
+  "n_inputs": 1,
+  "gates_original": 137,
+  "gates_cse_v15_2": 72,
+  "cse_compression_ratio": 1.9,
+  "sat_fixed_points_count": 1,
+  "sat_fixed_points_exact_exhausted": true,
+  "sat_fp_time_s": 0.001,
+  "trap_spaces_count": 0,
+  "trap_space_time_s": 0.001,
+  "mean_fp_single_gene_robustness": 1.0,
+  "fvs": {
+    "size": 5,
+    "nodes": [
+      "v_CycA",
+      "v_CycB",
+      "v_Rb",
+      "v_UbcH10",
+      "v_p27"
+    ],
+    "kernel_after_levy_low": 0,
+    "exact_proven": true
+  },
+  "fixed_points": [
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  ],
+  "cyclic_attractors": [
+    {
+      "period": 7,
+      "basin_hits": 2036,
+      "states": [
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "trap_spaces": [],
+  "control_sets": [
+    {
+      "label": "quiescent_G0_with_microenv",
+      "mode": "universal_internal_or_input",
+      "target": {
+        "v_Rb": 1,
+        "v_CycB": 0
+      },
+      "env_inputs": null,
+      "control": {
+        "v_Cdc20": 1,
+        "v_p27": 1,
+        "v_CycD": 0
+      },
+      "size": 3,
+      "exact_optimal": false
+    }
+  ],
+  "elapsed_s": 0.006
+}

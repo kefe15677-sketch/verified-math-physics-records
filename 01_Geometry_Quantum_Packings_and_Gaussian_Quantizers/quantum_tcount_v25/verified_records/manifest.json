@@ -1,0 +1,31 @@
+{
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "records": [
+    {
+      "key": "hamming_15_high_block8",
+      "out_file": "hamming_15_high_block8.out",
+      "T_atq": 100,
+      "T_fasttodd": 100,
+      "T_tohpe": 100,
+      "T_wang_dec2026": 97,
+      "T_live": 97,
+      "m": 58,
+      "T_new": 95,
+      "qasm_path": "verified_records/hamming_15_high_block8_T95.qasm",
+      "npy_path": "verified_records/hamming_15_high_block8_T95.npy"
+    },
+    {
+      "key": "qcla_mod_7_block2",
+      "out_file": "qcla_mod_7_block2.out",
+      "T_atq": 104,
+      "T_fasttodd": 104,
+      "T_tohpe": 104,
+      "T_wang_dec2026": 102,
+      "T_live": 102,
+      "m": 59,
+      "T_new": 100,
+      "qasm_path": "verified_records/qcla_mod_7_block2_T100.qasm",
+      "npy_path": "verified_records/qcla_mod_7_block2_T100.npy"
+    }
+  ]
+}

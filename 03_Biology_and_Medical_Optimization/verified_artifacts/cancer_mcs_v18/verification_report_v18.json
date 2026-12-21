@@ -1,0 +1,785 @@
+{
+  "label": "Computational benchmark \u2014 metabolic-network benchmark, not wet-lab or clinical therapy",
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "verified_model": "Recon3D.json (uncompressed, untouched BiGG model)",
+  "total_checked": 42,
+  "total_passed": 42,
+  "total_failed": 0,
+  "duplicates": 0,
+  "pass_by_size": {
+    "1": 2,
+    "2": 3,
+    "3": 10,
+    "4": 8,
+    "5": 15,
+    "6": 4
+  },
+  "checksums_sha256": {
+    "models/e_coli_core.json": "7bedec10576cfe935b19218dc881f3fb14f890a1871448fc19a9b4ee15b448d8",
+    "models/Recon3D.json": "aba925f17547a42f9fdb4c1f685d89364cbf4979bbe7862e9f793af7169b26d5",
+    "stage2_calibration.py": "353f3b7ce3fbb205f4da2c1c2af8668cc56609adf5838b7e26527c7a4a97a52f",
+    "solver_v18_0_baseline.py": "7729ce3ccb311f47bbb755fe939e75cc17e4dbb6ade86d0d2f08de440502744c",
+    "solver_v18_2_engine.py": "b80eee99ff5a3c14d65ad3e81643400282d21b5032f5e61a61d4c271309b0b9f",
+    "verify_mcs_v18.py": "0cef1042193ca8aade3f8e78078487768160aec79633192ee0139067a67c1349",
+    "VERIFIED_CANCER_MCS_V18.json": "7c705f9c6112b85017d2beedae68aa86d480dda11ff0618e5f151e8b67e303a4"
+  },
+  "details": [
+    {
+      "reactions": [
+        "DATPtn"
+      ],
+      "size": 1,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.3364,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DGTPtn"
+      ],
+      "size": 1,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.3364,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DADNK",
+        "RNDR1"
+      ],
+      "size": 2,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 752.8592,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "HMR_8476"
+      ],
+      "size": 2,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 745.1673,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 746.7371,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DTDPtn",
+        "DTTPtn"
+      ],
+      "size": 2,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 750.7218,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 752.3259,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "ADKd",
+        "DADK",
+        "RNDR1"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 752.8592,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCK1n",
+        "DCK2n",
+        "DCTPtn"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 745.1673,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 746.7371,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DTMPK",
+        "DTMPKm",
+        "RE0452M"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2574,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DTMPK",
+        "THYMDtm",
+        "r1117"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2574,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DTMPK",
+        "TMDK1m",
+        "r1117"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2574,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DTTPtn",
+        "NDPK4n",
+        "RE0453N"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 750.7218,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 752.3259,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "EX_dad_2_e",
+        "PUNP2",
+        "RNDR1"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 752.8592,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "EX_thymd_e",
+        "TMDPP",
+        "TMDS"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.3364,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "THYMDtm",
+        "TMDK1",
+        "TMDS"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2574,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "TMDK1",
+        "TMDK1m",
+        "TMDS"
+      ],
+      "size": 3,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2574,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DGK1",
+        "DGK2m",
+        "RNDR2",
+        "RNTR2"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2169,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DGK1",
+        "DGNSKm",
+        "RNDR2",
+        "RNTR2"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.1572,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DGK1",
+        "DGSNtm",
+        "RNDR2",
+        "RNTR2"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.1572,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DGNSK",
+        "DGNSKm",
+        "RNDR2",
+        "RNTR2"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.1572,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DGNSK",
+        "DGSNtm",
+        "RNDR2",
+        "RNTR2"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.1572,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DURAD2",
+        "EX_thym_e",
+        "EX_thymd_e",
+        "TMDS"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.3364,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "EX_56dthm_e",
+        "EX_thym_e",
+        "EX_thymd_e",
+        "TMDS"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.3364,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "EX_dgsn_e",
+        "PUNP4",
+        "RNDR2",
+        "RNTR2"
+      ],
+      "size": 4,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 753.2767,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DADNt4",
+        "HMR_6363",
+        "PUNP2",
+        "RNDR1",
+        "r1043"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 752.8592,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCMPDA",
+        "EX_dcmp_e",
+        "EX_dcyt_e",
+        "RNDR3",
+        "RNTR3"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 720.3398,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 722.6488,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "DUDPtn",
+        "IDPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "DUDPtn",
+        "ITPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "HMR_6617",
+        "IDPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "HMR_6617",
+        "ITPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "HMR_6619",
+        "IDPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "HMR_6619",
+        "ITPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "IDPtn",
+        "NDPK6n"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "IDPtn",
+        "RE0456N"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "IDPtn",
+        "UTPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 745.1673,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 746.7371,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "ITPtn",
+        "NDPK6n"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "ITPtn",
+        "RE0456N"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.8347,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCTPtn",
+        "DITPtn",
+        "DTTPtn",
+        "ITPtn",
+        "UTPtn"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 745.1673,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 746.7371,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DNDPt14m",
+        "DNDPt37m",
+        "DNDPt5m",
+        "DNDPt61m",
+        "DTMPK"
+      ],
+      "size": 5,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 752.8625,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 755.0032,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "CYTK12",
+        "CYTK9",
+        "HMR_8476",
+        "NDPK7",
+        "RNTR3",
+        "UMPK6"
+      ],
+      "size": 6,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 728.8758,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 730.6783,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCK1n",
+        "DCK2n",
+        "DITPtn",
+        "DTTPtn",
+        "DUDPtn",
+        "IDPtn"
+      ],
+      "size": 6,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.9453,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DCYTDn",
+        "DITPtn",
+        "DTTPtn",
+        "DUDPtn",
+        "HMR_8476",
+        "IDPtn"
+      ],
+      "size": 6,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.9453,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    },
+    {
+      "reactions": [
+        "DITPtn",
+        "DTTPtn",
+        "DUDPtn",
+        "DURItn",
+        "HMR_8476",
+        "IDPtn"
+      ],
+      "size": 6,
+      "passed": true,
+      "valid_cut": true,
+      "v_cancer_biomass": -0.0,
+      "strictly_minimal": true,
+      "non_minimal_drop": [],
+      "min_proper_subset_biomass": 729.9453,
+      "healthy_ok": true,
+      "v_healthy_maintenance": 731.4507,
+      "v_healthy_atpm": 1000.0
+    }
+  ]
+}

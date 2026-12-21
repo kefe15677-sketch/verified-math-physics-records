@@ -1,0 +1,22 @@
+{
+  "case": "LIVER",
+  "method": "greedy_v170_convex",
+  "K": 7,
+  "total_beamlets": 455,
+  "elapsed_s": 182.901,
+  "feasible": false,
+  "clinical_obj_Gy": 20.5187532374,
+  "ptv_D95_Gy": 60.0000600000,
+  "max_dvh_viol": 9.3316077078,
+  "beams": [
+    {"id": 10, "gantry": 58, "couch": 0, "n_beamlets": 66},
+    {"id": 18, "gantry": 106, "couch": 0, "n_beamlets": 62},
+    {"id": 35, "gantry": 212, "couch": 0, "n_beamlets": 67},
+    {"id": 24, "gantry": 144, "couch": 32, "n_beamlets": 64},
+    {"id": 37, "gantry": 216, "couch": 32, "n_beamlets": 65},
+    {"id": 38, "gantry": 226, "couch": -13, "n_beamlets": 69},
+    {"id": 47, "gantry": 296, "couch": 17, "n_beamlets": 62}
+  ],
+  "dvh_vals": [60.0000600000, 11.3316077078, 5.2220449408, 13.7902761158, 1.7170891251, 5.1845795100, 0.0000000000, 0.3838771593],
+  "x_bin_path": "runs/liver7_v170_greedy_x.bin"
+}
