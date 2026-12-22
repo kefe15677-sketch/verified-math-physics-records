@@ -1,0 +1,151 @@
+{
+  "uniqueness_certificates": {
+    "cube-on-incline": {
+      "rank_W": 6,
+      "dim_W": 12,
+      "null_dim_alive": 6,
+      "force_diam_phys": 57.25956874201738,
+      "force_rel_diam": 0.6236050498606541,
+      "vel_diam_at_eps1e10": 7.309468324594864e-06,
+      "eps_sub": 6.999204376130384e-10,
+      "force_non_unique": true,
+      "velocity_certified_unique": true
+    },
+    "backspin-ball": {
+      "rank_W": 3,
+      "dim_W": 3,
+      "null_dim_alive": 0,
+      "force_diam_phys": 0.0,
+      "force_rel_diam": 0.0,
+      "vel_diam_at_eps1e10": 0.0,
+      "eps_sub": 1.0000806247185914e-10,
+      "force_non_unique": false,
+      "velocity_certified_unique": true
+    },
+    "painleve": {
+      "rank_W": 5,
+      "dim_W": 6,
+      "null_dim_alive": 1,
+      "force_diam_phys": 5.336559122679831e-05,
+      "force_rel_diam": 7.779223397098108e-06,
+      "vel_diam_at_eps1e10": 0.00030756307348689393,
+      "eps_sub": 1.0620023249201017e-10,
+      "force_non_unique": false,
+      "velocity_certified_unique": true
+    },
+    "turntable": {
+      "rank_W": 6,
+      "dim_W": 12,
+      "null_dim_alive": 6,
+      "force_diam_phys": 0.033585013355318244,
+      "force_rel_diam": 0.02231289097814563,
+      "vel_diam_at_eps1e10": 0.00015941339903997875,
+      "eps_sub": 1.0082066885092374e-10,
+      "force_non_unique": true,
+      "velocity_certified_unique": true
+    },
+    "masonry-arch": {
+      "rank_W": 84,
+      "dim_W": 192,
+      "null_dim_alive": 84,
+      "force_diam_phys": 0.0,
+      "force_rel_diam": 0.0,
+      "vel_diam_at_eps1e10": 0.0017870661778742053,
+      "eps_sub": 2.490326994917061e-08,
+      "force_non_unique": false,
+      "velocity_certified_unique": false
+    },
+    "card-house": {
+      "rank_W": 156,
+      "dim_W": 414,
+      "null_dim_alive": 258,
+      "force_diam_phys": 19.724721735810903,
+      "force_rel_diam": 1.3871323898574324,
+      "vel_diam_at_eps1e10": 0.0004263092708404574,
+      "eps_sub": 1.3898030340682466e-07,
+      "force_non_unique": true,
+      "velocity_certified_unique": true
+    }
+  },
+  "within_mode_gradients": {
+    "backspin-ball": {
+      "mu_test": 0.5,
+      "fd_norm": 1.637894636422117,
+      "exact64_rel_err": 5.047784593326409e-11,
+      "diffcontact_rel_err": {
+        "1e-01": 0.23988590811351249,
+        "1e-02": 0.00990121613982344,
+        "1e-03": 0.0009990024948926932
+      }
+    },
+    "painleve": {
+      "mu_test": 0.550000011920929,
+      "fd_norm": 2.098516485255152,
+      "exact64_rel_err": 3.588032395662841e-11,
+      "diffcontact_rel_err": {
+        "1e-01": 0.1291068283924312,
+        "1e-02": 0.01497000963595386,
+        "1e-03": 0.0015219864559752841
+      }
+    },
+    "turntable": {
+      "mu_test": 0.5,
+      "fd_norm": 0.1652069786235723,
+      "exact64_rel_err": 1.8233446879042614e-09,
+      "diffcontact_rel_err": {
+        "1e-01": 1.069176694575119,
+        "1e-02": 0.15022494277057813,
+        "1e-03": 0.015773936858928528
+      }
+    },
+    "cube-on-incline": {
+      "mu_test": 0.45,
+      "fd_norm": 0.1462377523254079,
+      "exact64_rel_err": 1.3654367161405417e-10,
+      "diffcontact_rel_err": {
+        "1e-01": 0.34607900006266434,
+        "1e-02": 0.022153941635328588,
+        "1e-03": 0.0022327907487696445
+      }
+    }
+  },
+  "bouligand_kink_test": {
+    "mu_star": 0.5,
+    "sticking_side_fd": 0.0,
+    "sticking_side_bouligand": 0.0,
+    "sticking_side_bouligand_abs_err": 0.0,
+    "sticking_side_diffcontact_1e2": -0.07172774570718422,
+    "sticking_side_diffcontact_abs_err": 0.07172774570718422,
+    "sliding_side_fd": 0.14623884561637546,
+    "sliding_side_bouligand": 0.14623884572848625,
+    "sliding_side_bouligand_rel_err": 7.666279940798431e-10,
+    "sliding_side_diffcontact_1e2": 0.07172774570718422,
+    "sliding_side_diffcontact_rel_err": 0.5095164666757166
+  },
+  "trajectory_opt_benchmark": {
+    "v32 Exact64 (Exact Fwd + Exact Implicit)": {
+      "mu_recovered": 0.49999999999999406,
+      "mu_err": 5.9396931817445875e-15,
+      "vel_err_true_physics": 8.881784197001252e-16,
+      "iters": 3
+    },
+    "DiffContact-style Backward Smooth (k=1e-1)": {
+      "mu_recovered": 0.500000000000002,
+      "mu_err": 1.9984014443252818e-15,
+      "vel_err_true_physics": 4.440892098500626e-16,
+      "iters": 14
+    },
+    "DiffContact-style Backward Smooth (k=1e-2)": {
+      "mu_recovered": 0.49999999999998346,
+      "mu_err": 1.6542323066914832e-14,
+      "vel_err_true_physics": 2.8546336281444334e-14,
+      "iters": 25
+    },
+    "MuJoCo / Anitescu CCP Relaxation": {
+      "mu_recovered": 0.05,
+      "mu_err": 0.45,
+      "vel_err_true_physics": 0.7370525863527476,
+      "iters": 25
+    }
+  }
+}

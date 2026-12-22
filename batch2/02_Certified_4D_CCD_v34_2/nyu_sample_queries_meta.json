@@ -1,0 +1,355 @@
+{
+  "total": 207279,
+  "max_coord_bits": 115,
+  "gt128_queries": 0,
+  "files": [
+    {
+      "id": 0,
+      "rel": "chain/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 1,
+      "rel": "chain/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 2,
+      "rel": "chain/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 3,
+      "rel": "chain/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 4,
+      "rel": "cow-heads/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 5,
+      "rel": "cow-heads/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 6,
+      "rel": "cow-heads/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 7,
+      "rel": "cow-heads/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 8,
+      "rel": "erleben-cube-cliff-edges/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 9,
+      "rel": "erleben-cube-cliff-edges/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 10,
+      "rel": "erleben-cube-cliff-edges/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 11,
+      "rel": "erleben-cube-cliff-edges/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 12,
+      "rel": "erleben-cube-internal-edges/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 13,
+      "rel": "erleben-cube-internal-edges/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 14,
+      "rel": "erleben-cube-internal-edges/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 15,
+      "rel": "erleben-cube-internal-edges/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 16,
+      "rel": "erleben-sliding-spike/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 17,
+      "rel": "erleben-sliding-spike/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 18,
+      "rel": "erleben-sliding-spike/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 19,
+      "rel": "erleben-sliding-spike/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 20,
+      "rel": "erleben-sliding-wedge/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 21,
+      "rel": "erleben-sliding-wedge/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 22,
+      "rel": "erleben-sliding-wedge/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 23,
+      "rel": "erleben-sliding-wedge/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 24,
+      "rel": "erleben-spike-crack/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 25,
+      "rel": "erleben-spike-crack/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 26,
+      "rel": "erleben-spike-crack/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 27,
+      "rel": "erleben-spike-crack/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 28,
+      "rel": "erleben-spike-hole/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 29,
+      "rel": "erleben-spike-hole/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 30,
+      "rel": "erleben-spike-wedge/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 31,
+      "rel": "erleben-spike-wedge/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 32,
+      "rel": "erleben-spike-wedge/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 33,
+      "rel": "erleben-spike-wedge/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 34,
+      "rel": "erleben-spikes/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 35,
+      "rel": "erleben-spikes/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 36,
+      "rel": "erleben-spikes/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 37,
+      "rel": "erleben-spikes/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 38,
+      "rel": "erleben-wedge-crack/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 39,
+      "rel": "erleben-wedge-crack/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 40,
+      "rel": "erleben-wedge-crack/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 41,
+      "rel": "erleben-wedge-crack/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 42,
+      "rel": "erleben-wedges/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 43,
+      "rel": "erleben-wedges/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 44,
+      "rel": "erleben-wedges/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 45,
+      "rel": "erleben-wedges/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 46,
+      "rel": "golf-ball/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 47,
+      "rel": "golf-ball/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 48,
+      "rel": "golf-ball/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 49,
+      "rel": "golf-ball/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 50,
+      "rel": "mat-twist/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 51,
+      "rel": "mat-twist/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 1
+    },
+    {
+      "id": 52,
+      "rel": "mat-twist/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 53,
+      "rel": "mat-twist/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 1
+    },
+    {
+      "id": 54,
+      "rel": "unit-tests/edge-edge/data_0_0.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 55,
+      "rel": "unit-tests/edge-edge/data_0_1.csv",
+      "is_vf": 0,
+      "is_sim": 0
+    },
+    {
+      "id": 56,
+      "rel": "unit-tests/vertex-face/data_0_0.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    },
+    {
+      "id": 57,
+      "rel": "unit-tests/vertex-face/data_0_1.csv",
+      "is_vf": 1,
+      "is_sim": 0
+    }
+  ]
+}

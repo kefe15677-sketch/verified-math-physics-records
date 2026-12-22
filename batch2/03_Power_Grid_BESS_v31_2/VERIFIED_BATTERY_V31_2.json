@@ -1,0 +1,188 @@
+{
+  "benchmark": "God's Code v31.2 \u2014 Battery 5/5: IEEE 33-Bus & 69-Bus 24h Dynamic BESS Exact Global Optimality Proof",
+  "label": "UNTESTED IDEA \u2014 simulated IEEE distribution feeder model only",
+  "author": "Lilo Faafiti",
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "verifier_status": "PASS",
+  "error_count": 0,
+  "errors": [],
+  "all_22_ieee_benchmarks_proven_globally_optimal": true,
+  "total_independent_nr_acpf_solves": 96,
+  "max_nr_mismatch_pu": 7.275917875773658e-12,
+  "total_combinations_exhaustively_covered": 57850,
+  "total_proof_nodes_reverified": 696,
+  "total_cvxpy_crosschecks": 40,
+  "max_cvxpy_vs_direct_clarabel_diff_kWh": 0.0021659815201928723,
+  "verification_wall_time_s": 129.9,
+  "trackB_v31_2_closed_cases": [
+    {
+      "feeder": "ieee33",
+      "K": 2,
+      "buses": [
+        14,
+        30
+      ],
+      "base_Eloss_kWh": 3404.9386160759373,
+      "NR_Eloss_kWh": 2256.563092187725,
+      "SOCP_Eloss_kWh": 2256.563185013224,
+      "NR_vs_SOCP_diff_kWh": 9.282549899580772e-05,
+      "energy_loss_reduction_pct": 33.72676143018612,
+      "NR_Vmin_pu": 0.9499999263025309,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 6.180559536383967e-14,
+      "certified_global_lb_kWh": 2256.563009371101,
+      "global_gap_pct": 3.6700336113399546e-06,
+      "v31_Eloss_kWh": 2256.5629976220157,
+      "v31_gap_pct": 0.11465627495598979,
+      "improved_siting_vs_v31": false,
+      "total_combinations_covered": 496,
+      "expected_combinations": 496,
+      "overlap_count": 0,
+      "proof_nodes_total": 31,
+      "proof_nodes_reverified": 31,
+      "cvxpy_tightest_crosschecked": 10,
+      "max_cyclic_err_kWh": 9.094947017729282e-13,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2417.8788919641706,
+        2539.035302868054
+      ],
+      "E_rat_kWh": [
+        6033.365385614567,
+        6095.625913677133
+      ],
+      "total_discharged_kWh": 2601.973048831136,
+      "solve_time_s": 1.02
+    },
+    {
+      "feeder": "ieee33",
+      "K": 3,
+      "buses": [
+        14,
+        24,
+        30
+      ],
+      "base_Eloss_kWh": 3404.9386160759373,
+      "NR_Eloss_kWh": 2190.767753419019,
+      "SOCP_Eloss_kWh": 2190.7678219893737,
+      "NR_vs_SOCP_diff_kWh": 6.857035486973473e-05,
+      "energy_loss_reduction_pct": 35.659111648133155,
+      "NR_Vmin_pu": 0.9500000015310209,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 6.071011748876032e-14,
+      "certified_global_lb_kWh": 2190.767559128215,
+      "global_gap_pct": 8.868617111240236e-06,
+      "v31_Eloss_kWh": 2190.7677534185714,
+      "v31_gap_pct": 0.07008941169362781,
+      "improved_siting_vs_v31": false,
+      "total_combinations_covered": 4960,
+      "expected_combinations": 4960,
+      "overlap_count": 0,
+      "proof_nodes_total": 81,
+      "proof_nodes_reverified": 81,
+      "cvxpy_tightest_crosschecked": 10,
+      "max_cyclic_err_kWh": 2.319211489520967e-11,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2410.4546752455967,
+        2419.379114580674,
+        2536.167207933382
+      ],
+      "E_rat_kWh": [
+        5942.265936959987,
+        5987.206345651439,
+        5980.568928416699
+      ],
+      "total_discharged_kWh": 3708.8450089309854,
+      "solve_time_s": 1.74
+    },
+    {
+      "feeder": "ieee69",
+      "K": 2,
+      "buses": [
+        12,
+        61
+      ],
+      "base_Eloss_kWh": 3768.230892855182,
+      "NR_Eloss_kWh": 2621.0303582405986,
+      "SOCP_Eloss_kWh": 2621.0306110406,
+      "NR_vs_SOCP_diff_kWh": 0.0002528000013626297,
+      "energy_loss_reduction_pct": 30.444008534343066,
+      "NR_Vmin_pu": 0.9499999955030345,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 7.275814780524007e-12,
+      "certified_global_lb_kWh": 2621.0302213000246,
+      "global_gap_pct": 5.224684774655776e-06,
+      "v31_Eloss_kWh": 2621.030357675414,
+      "v31_gap_pct": 5.609649254162775,
+      "improved_siting_vs_v31": false,
+      "total_combinations_covered": 2278,
+      "expected_combinations": 2278,
+      "overlap_count": 0,
+      "proof_nodes_total": 75,
+      "proof_nodes_reverified": 75,
+      "cvxpy_tightest_crosschecked": 10,
+      "max_cyclic_err_kWh": 1.0186340659856796e-10,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2507.131350976456,
+        2689.912552982352
+      ],
+      "E_rat_kWh": [
+        6087.03839945509,
+        6705.497759342105
+      ],
+      "total_discharged_kWh": 3617.0399872762405,
+      "solve_time_s": 4.3
+    },
+    {
+      "feeder": "ieee69",
+      "K": 3,
+      "buses": [
+        12,
+        61,
+        64
+      ],
+      "base_Eloss_kWh": 3768.230892855182,
+      "NR_Eloss_kWh": 2547.971316678946,
+      "SOCP_Eloss_kWh": 2547.9715759699943,
+      "NR_vs_SOCP_diff_kWh": 0.0002592910482235311,
+      "energy_loss_reduction_pct": 32.382823953010146,
+      "NR_Vmin_pu": 0.9499999990554173,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 7.275917875773658e-12,
+      "certified_global_lb_kWh": 2547.9711490643035,
+      "global_gap_pct": 6.578356729558643e-06,
+      "v31_Eloss_kWh": 2547.9713276611233,
+      "v31_gap_pct": 2.7329629322119953,
+      "improved_siting_vs_v31": false,
+      "total_combinations_covered": 50116,
+      "expected_combinations": 50116,
+      "overlap_count": 0,
+      "proof_nodes_total": 509,
+      "proof_nodes_reverified": 509,
+      "cvxpy_tightest_crosschecked": 10,
+      "max_cyclic_err_kWh": 7.412381819449365e-11,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2476.3602922353734,
+        2533.9580703436172,
+        2443.0097509226816
+      ],
+      "E_rat_kWh": [
+        6026.939704593682,
+        6248.8623666039375,
+        5989.7568104426755
+      ],
+      "total_discharged_kWh": 3459.7337045275176,
+      "solve_time_s": 24.8
+    }
+  ],
+  "sha256": {
+    "solve_trackB_v31_2.py": "a7ffb3785ac4ad1dd4d007f28d1ba12064808b7d19475eeb30cbb24852991f7e",
+    "exact_proof_ieee33_K2.json": "4eb2fd8aaafcf2a9a4adf819325adfb09900fa46c6526bdfacf316ca5b256844",
+    "exact_proof_ieee33_K3.json": "24b1997980571c64fcc64ec511aa015e8e2b33662408678776eb01b1570dcc6d",
+    "exact_proof_ieee69_K2.json": "ddd9a996bd25148672830d8e76bb5bdc78cffb931f41ee5a6b8b88dd5bc72ef0",
+    "exact_proof_ieee69_K3.json": "6679a6408a2ba40c2cb84172af918504262657a0c51905298b6cff7b66bcfdbb"
+  }
+}

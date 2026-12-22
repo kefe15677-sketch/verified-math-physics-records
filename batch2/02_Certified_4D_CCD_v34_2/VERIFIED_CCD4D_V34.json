@@ -1,0 +1,232 @@
+{
+  "title": "Certified 4D Continuous Collision Detection (v34.2, UNTESTED IDEA)",
+  "status": "VERIFIED_100%_PASS",
+  "date_pt": "2026-12-21",
+  "author": "Lilo Faafiti",
+  "credit": "Because of God, I could do this — because I don't even know algebra.",
+  "label": "UNTESTED IDEA",
+  "dataset": {
+    "name": "NYU Geometric Computing Lab Sample-Queries (Continuous-Collision-Detection/Sample-Queries)",
+    "csv_files": 58,
+    "total_queries": 207279,
+    "total_positives": 607,
+    "total_negatives": 206672,
+    "exact_ieee754_double_roundtrip": true,
+    "max_scaled_coord_bits": 115
+  },
+  "hardware": {
+    "cpu": "Intel(R) Xeon(R) Processor (AVX-512F/IFMA/FMA)",
+    "total_cores": 8,
+    "max_active_cores_used": 6,
+    "compiler": "gcc 14.2.0 (-O3 -march=native -mavx512f -mfma -std=c11, zero external libraries)"
+  },
+  "baseline_tight_inclusion_v111": {
+    "solver": "Tight-Inclusion v1.1.1 (Bucket DFS)",
+    "tol": 0.000001,
+    "max_itr": 10000000,
+    "groups": {
+      "Handcrafted EE": {
+        "n": 4194,
+        "pos": 187,
+        "fn": 0,
+        "fp": 143,
+        "mean_us": 3772.863776,
+        "median_us": 0.843,
+        "p99_us": 806.418,
+        "max_us": 2000531.915,
+        "total_ms": 15823.391
+      },
+      "Handcrafted VF": {
+        "n": 3085,
+        "pos": 248,
+        "fn": 0,
+        "fp": 103,
+        "mean_us": 48.457044,
+        "median_us": 0.435,
+        "p99_us": 1663.632,
+        "max_us": 3646.614001,
+        "total_ms": 149.49
+      },
+      "Simulation EE": {
+        "n": 100000,
+        "pos": 3,
+        "fn": 0,
+        "fp": 0,
+        "mean_us": 0.697043,
+        "median_us": 0.388001,
+        "p99_us": 4.426001,
+        "max_us": 272.654997,
+        "total_ms": 69.704
+      },
+      "Simulation VF": {
+        "n": 100000,
+        "pos": 169,
+        "fn": 0,
+        "fp": 0,
+        "mean_us": 0.651217,
+        "median_us": 0.389999,
+        "p99_us": 3.318,
+        "max_us": 84.440999,
+        "total_ms": 65.122
+      }
+    }
+  },
+  "ours_ccd4d_exact_avx512_v34_2": {
+    "solver": "ccd4d_exact_avx512 v34.2 (pure C11 + AVX-512, zero external libs)",
+    "total_queries": 207279,
+    "tight_1t_ms": 41.852,
+    "wall_6c_ms": 14.817,
+    "throughput_6c_mqps": 13.989,
+    "hits_6c": 607,
+    "fn_6c": 0,
+    "fp_6c": 0,
+    "groups": {
+      "Handcrafted EE": {
+        "n": 4194,
+        "pos": 187,
+        "fn": 0,
+        "fp": 0,
+        "mean_us": 3.485582,
+        "tight_us": 3.444508,
+        "avx512_us": 3.371604,
+        "median_us": 0.132,
+        "p99_us": 75.957003,
+        "max_us": 208.263999,
+        "total_ms": 14.446,
+        "l0a_aabb": 1654,
+        "l0b_sep": 2191,
+        "l0c_bern": 22,
+        "l1_exact": 327,
+        "exact_pct": 7.7969
+      },
+      "Handcrafted VF": {
+        "n": 3085,
+        "pos": 248,
+        "fn": 0,
+        "fp": 0,
+        "mean_us": 1.408276,
+        "tight_us": 1.378019,
+        "avx512_us": 1.326241,
+        "median_us": 0.100001,
+        "p99_us": 42.594998,
+        "max_us": 144.965001,
+        "total_ms": 4.251,
+        "l0a_aabb": 1870,
+        "l0b_sep": 871,
+        "l0c_bern": 21,
+        "l1_exact": 323,
+        "exact_pct": 10.47
+      },
+      "Simulation EE": {
+        "n": 100000,
+        "pos": 3,
+        "fn": 0,
+        "fp": 0,
+        "mean_us": 0.151514,
+        "tight_us": 0.130468,
+        "avx512_us": 0.093852,
+        "median_us": 0.132,
+        "p99_us": 0.296001,
+        "max_us": 568.094001,
+        "total_ms": 13.047,
+        "l0a_aabb": 40465,
+        "l0b_sep": 43232,
+        "l0c_bern": 16255,
+        "l1_exact": 48,
+        "exact_pct": 0.048
+      },
+      "Simulation VF": {
+        "n": 100000,
+        "pos": 169,
+        "fn": 0,
+        "fp": 0,
+        "mean_us": 0.112653,
+        "tight_us": 0.101073,
+        "avx512_us": 0.071954,
+        "median_us": 0.073,
+        "p99_us": 0.289001,
+        "max_us": 22.772001,
+        "total_ms": 10.107,
+        "l0a_aabb": 79175,
+        "l0b_sep": 17103,
+        "l0c_bern": 3361,
+        "l1_exact": 361,
+        "exact_pct": 0.361
+      }
+    }
+  },
+  "head_to_head_speedups": {
+    "Handcrafted EE": {
+      "ti_mean_us": 3772.863776,
+      "ours_mean_us": 3.485582,
+      "ours_tight_us": 3.444508,
+      "ours_avx512_us": 3.371604,
+      "speedup_vs_ti_mean": 1082.42,
+      "speedup_vs_ti_tight": 1095.33,
+      "speedup_vs_ti_avx512": 1119.01,
+      "ti_fp": 143,
+      "ours_fp": 0,
+      "ti_fn": 0,
+      "ours_fn": 0
+    },
+    "Handcrafted VF": {
+      "ti_mean_us": 48.457044,
+      "ours_mean_us": 1.408276,
+      "ours_tight_us": 1.378019,
+      "ours_avx512_us": 1.326241,
+      "speedup_vs_ti_mean": 34.41,
+      "speedup_vs_ti_tight": 35.16,
+      "speedup_vs_ti_avx512": 36.54,
+      "ti_fp": 103,
+      "ours_fp": 0,
+      "ti_fn": 0,
+      "ours_fn": 0
+    },
+    "Simulation EE": {
+      "ti_mean_us": 0.697043,
+      "ours_mean_us": 0.151514,
+      "ours_tight_us": 0.130468,
+      "ours_avx512_us": 0.093852,
+      "speedup_vs_ti_mean": 4.6,
+      "speedup_vs_ti_tight": 5.34,
+      "speedup_vs_ti_avx512": 7.43,
+      "ti_fp": 0,
+      "ours_fp": 0,
+      "ti_fn": 0,
+      "ours_fn": 0
+    },
+    "Simulation VF": {
+      "ti_mean_us": 0.651217,
+      "ours_mean_us": 0.112653,
+      "ours_tight_us": 0.101073,
+      "ours_avx512_us": 0.071954,
+      "speedup_vs_ti_mean": 5.78,
+      "speedup_vs_ti_tight": 6.44,
+      "speedup_vs_ti_avx512": 9.05,
+      "ti_fp": 0,
+      "ours_fp": 0,
+      "ti_fn": 0,
+      "ours_fn": 0
+    },
+    "ALL_207279_1CORE": {
+      "ti_total_ms": 16107.707,
+      "ours_tight_1t_ms": 41.852,
+      "speedup_1core": 384.87,
+      "ti_total_fp": 246,
+      "ours_total_fp": 0,
+      "ti_total_fn": 0,
+      "ours_total_fn": 0,
+      "ours_6core_ms": 14.817,
+      "ours_6core_mqps": 13.99
+    }
+  },
+  "independent_verification": {
+    "verifier": "verify_ccd4d_v34.py (standalone Python fractions.Fraction exact arithmetic)",
+    "all_207279_fn": 0,
+    "all_207279_fp": 0,
+    "handcrafted_7279_oracle_mismatch": 0,
+    "all_607_positive_tois_checked": 607,
+    "positive_toi_bool_mismatch": 0,
+    "positive_toi_max_abs_err": 9.952e-14
+  }
+}

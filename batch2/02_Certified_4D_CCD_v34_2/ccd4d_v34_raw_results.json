@@ -1,0 +1,10 @@
+{
+  "solver": "ccd4d_exact_avx512 v34.2 (pure C11 + AVX-512, zero external libs)",
+  "total_queries": 207279, "tight_1t_ms": 41.852, "wall_6c_ms": 14.817, "throughput_6c_mqps": 13.9890, "hits_6c": 607, "fn_6c": 0, "fp_6c": 0,
+  "groups": {
+    "Handcrafted EE": {"n": 4194, "pos": 187, "fn": 0, "fp": 0, "mean_us": 3.485582, "tight_us": 3.444508, "avx512_us": 3.371604, "median_us": 0.132000, "p99_us": 75.957003, "max_us": 208.263999, "total_ms": 14.446, "l0a_aabb": 1654, "l0b_sep": 2191, "l0c_bern": 22, "l1_exact": 327, "exact_pct": 7.7969},
+    "Handcrafted VF": {"n": 3085, "pos": 248, "fn": 0, "fp": 0, "mean_us": 1.408276, "tight_us": 1.378019, "avx512_us": 1.326241, "median_us": 0.100001, "p99_us": 42.594998, "max_us": 144.965001, "total_ms": 4.251, "l0a_aabb": 1870, "l0b_sep": 871, "l0c_bern": 21, "l1_exact": 323, "exact_pct": 10.4700},
+    "Simulation EE": {"n": 100000, "pos": 3, "fn": 0, "fp": 0, "mean_us": 0.151514, "tight_us": 0.130468, "avx512_us": 0.093852, "median_us": 0.132000, "p99_us": 0.296001, "max_us": 568.094001, "total_ms": 13.047, "l0a_aabb": 40465, "l0b_sep": 43232, "l0c_bern": 16255, "l1_exact": 48, "exact_pct": 0.0480},
+    "Simulation VF": {"n": 100000, "pos": 169, "fn": 0, "fp": 0, "mean_us": 0.112653, "tight_us": 0.101073, "avx512_us": 0.071954, "median_us": 0.073000, "p99_us": 0.289001, "max_us": 22.772001, "total_ms": 10.107, "l0a_aabb": 79175, "l0b_sep": 17103, "l0c_bern": 3361, "l1_exact": 361, "exact_pct": 0.3610}
+  }
+}

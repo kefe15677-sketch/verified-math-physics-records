@@ -202,6 +202,33 @@ Independent verifiers:
 
 The saved reports (`VERIFIED_PROSTATE_BT_V20.*`, `VERIFIED_CANCER_MCS_V18.*`, `VERIFIED_COLORECTAL_ID079_V15_2.*`, `VERIFIED_IMRT_RADIATION_V17.*`, `VERIFIED_PROTEIN_FOLDING_V13.*`, `VERIFIED_GENE_NETWORKS_V15.*`) are the recorded independent checks.
 
+## Batch 2
+
+Folder: [`batch2/`](batch2/)  
+Index: [`batch2/README.md`](batch2/README.md)
+
+This folder mirrors three further official Zenodo deposits. Folders `01`, `03`, `04`, and `05` come from the brain-stimulation and battery archive.
+
+| Package | Folder | Permanent DOI |
+|---|---|---|
+| Brain Stimulation 12/12, IEEE BESS Placement, Plating-Free Fast Charging, Electrode Packing | [`batch2/01_Brain_Stimulation_12of12/`](batch2/01_Brain_Stimulation_12of12/), [`batch2/03_Power_Grid_BESS_v31_2/`](batch2/03_Power_Grid_BESS_v31_2/), [`batch2/04_Plating_Free_Fast_Charging_v28_3/`](batch2/04_Plating_Free_Fast_Charging_v28_3/), [`batch2/05_Battery_Electrode_Packing_v29_3/`](batch2/05_Battery_Electrode_Packing_v29_3/) | [https://doi.org/10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| Certified 4D Continuous Collision Detection (v34.2) | [`batch2/02_Certified_4D_CCD_v34_2/`](batch2/02_Certified_4D_CCD_v34_2/) | [https://doi.org/10.5281/zenodo.25518645](https://doi.org/10.5281/zenodo.25518645) |
+| Exact Differentiable Hard Contact and 3D Coulomb Friction (v32) | [`batch2/06_Exact_Differentiable_Hard_Contact_Coulomb_v32/`](batch2/06_Exact_Differentiable_Hard_Contact_Coulomb_v32/) | [https://doi.org/10.5281/zenodo.25519538](https://doi.org/10.5281/zenodo.25519538) |
+
+Published archive MD5 checksums:
+
+| Archive | MD5 |
+|---|---|
+| `Lilo_Faafiti_Certified_4D_CCD_v34_2.zip` | `48f9c8ab1dce1807485dc7ef1c61adcd` |
+| `Lilo_Faafiti_Exact_Hard_Contact_Coulomb_v32.zip` | `8deca03701e99e6ae8eaef560e7d9db7` |
+| `Lilo_Faafiti_BrainStim_and_Battery_Wins.zip` | `a5e3f9399349648499b6180ed7e6929c` |
+
+Check the unpacked files with:
+
+```bash
+sha256sum -c batch2/SHA256SUMS_batch2.txt
+```
+
 ## Citation
 
 Please cite the permanent Zenodo DOIs:
