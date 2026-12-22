@@ -1,0 +1,11 @@
+{
+  "solver": "Tight-Inclusion v1.1.1 (Bucket DFS)",
+  "tol": 1e-06,
+  "max_itr": 10000000,
+  "groups": {
+    "Handcrafted EE": {"n": 4194, "pos": 187, "fn": 0, "fp": 143, "mean_us": 3772.863776, "median_us": 0.843000, "p99_us": 806.418000, "max_us": 2000531.915000, "total_ms": 15823.391},
+    "Handcrafted VF": {"n": 3085, "pos": 248, "fn": 0, "fp": 103, "mean_us": 48.457044, "median_us": 0.435000, "p99_us": 1663.632000, "max_us": 3646.614001, "total_ms": 149.490},
+    "Simulation EE": {"n": 100000, "pos": 3, "fn": 0, "fp": 0, "mean_us": 0.697043, "median_us": 0.388001, "p99_us": 4.426001, "max_us": 272.654997, "total_ms": 69.704},
+    "Simulation VF": {"n": 100000, "pos": 169, "fn": 0, "fp": 0, "mean_us": 0.651217, "median_us": 0.389999, "p99_us": 3.318000, "max_us": 84.440999, "total_ms": 65.122}
+  }
+}

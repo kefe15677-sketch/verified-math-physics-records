@@ -1,0 +1,450 @@
+{
+ "title": "God's Code v21.2 - Brain Stimulation Exact Global Certifier & Zero-Error Upgrade",
+ "author": "Lilo Faafiti",
+ "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+ "label": "UNTESTED IDEA - simulated on the New York Head (ICBM-NY) FEM model only; not a clinical result.",
+ "generated_local": "2026-12-21 05:08",
+ "raw_sha256": "904fc0baef1783b7bfba9fc73a7f0837265fa303d59c338d14518ed87176b30e",
+ "k4_note": "True number of quadruples is C(231,4) = 115,584,315 (the brief stated 115,579,410, which is an arithmetic slip). All were checked for each target.",
+ "k4_exhaustive_certification": {
+  "M1_Left_HandKnob": {
+   "quadruples_checked": 115584315,
+   "pruned_feasibility": 110288504,
+   "pruned_schur_bound": 5290593,
+   "near_singular_sent_to_qp": 0,
+   "survivors_exact_solved": 5218,
+   "survivors_infeasible": 0,
+   "enumeration_time_s": 0.105,
+   "strict_improvements_below_v21": 0,
+   "best_survivor_value_exact": 0.0028242821965937556,
+   "best_survivor_S": [
+    17,
+    19,
+    27,
+    28
+   ],
+   "UB_v21": 0.0028242821965937565,
+   "schur_lb_violations": 0,
+   "schur_lb_validity_checked": 5218,
+   "slsqp_crosscheck_count": 125,
+   "slsqp_found_better_count": 0,
+   "slsqp_max_abs_diff": 2.7755575615628914e-17,
+   "best_electrodes": [
+    "C1",
+    "C3",
+    "CCP3",
+    "CCP3h"
+   ]
+  },
+  "DLPFC_Left_Clinical": {
+   "quadruples_checked": 115584315,
+   "pruned_feasibility": 113240861,
+   "pruned_schur_bound": 2339824,
+   "near_singular_sent_to_qp": 0,
+   "survivors_exact_solved": 3630,
+   "survivors_infeasible": 0,
+   "enumeration_time_s": 0.1,
+   "strict_improvements_below_v21": 0,
+   "best_survivor_value_exact": 0.0031282227017546778,
+   "best_survivor_S": [
+    10,
+    113,
+    138,
+    143
+   ],
+   "UB_v21": 0.003128222701754676,
+   "schur_lb_violations": 0,
+   "schur_lb_validity_checked": 3630,
+   "slsqp_crosscheck_count": 125,
+   "slsqp_found_better_count": 0,
+   "slsqp_max_abs_diff": 2.3479482247346084e-15,
+   "best_electrodes": [
+    "AFF5h",
+    "F1",
+    "FFC3",
+    "FFC5h"
+   ]
+  },
+  "V1_Left_Calcarine": {
+   "quadruples_checked": 115584315,
+   "pruned_feasibility": 110435983,
+   "pruned_schur_bound": 5148030,
+   "near_singular_sent_to_qp": 0,
+   "survivors_exact_solved": 302,
+   "survivors_infeasible": 0,
+   "enumeration_time_s": 0.106,
+   "strict_improvements_below_v21": 0,
+   "best_survivor_value_exact": 0.0036779733166374716,
+   "best_survivor_S": [
+    73,
+    168,
+    171,
+    205
+   ],
+   "UB_v21": 0.0036779733166375514,
+   "schur_lb_violations": 0,
+   "schur_lb_validity_checked": 302,
+   "slsqp_crosscheck_count": 125,
+   "slsqp_found_better_count": 0,
+   "slsqp_max_abs_diff": 3.469446951953614e-17,
+   "best_electrodes": [
+    "Ex4",
+    "O1",
+    "OI1h",
+    "POz"
+   ]
+  },
+  "dACC_Left_Deep": {
+   "quadruples_checked": 115584315,
+   "pruned_feasibility": 88783780,
+   "pruned_schur_bound": 26753159,
+   "near_singular_sent_to_qp": 0,
+   "survivors_exact_solved": 47376,
+   "survivors_infeasible": 0,
+   "enumeration_time_s": 0.133,
+   "strict_improvements_below_v21": 0,
+   "best_survivor_value_exact": 0.0053102260643300495,
+   "best_survivor_S": [
+    8,
+    115,
+    159,
+    167
+   ],
+   "UB_v21": 0.005310226064330049,
+   "schur_lb_violations": 0,
+   "schur_lb_validity_checked": 47376,
+   "slsqp_crosscheck_count": 125,
+   "slsqp_found_better_count": 0,
+   "slsqp_max_abs_diff": 6.938893903907228e-17,
+   "best_electrodes": [
+    "AFF1h",
+    "F3",
+    "Fz",
+    "Nz"
+   ]
+  }
+ },
+ "k4_survivor_solve_time_total_s": 133.98263096809387,
+ "table": [
+  {
+   "target": "M1_Left_HandKnob",
+   "K": 4,
+   "v21_2_obj": 0.002824282196593764,
+   "lasso_refit": 0.003266310493208963,
+   "greedy_omp": 0.00543004576045301,
+   "ring_qp_4x1_exact": 0.00401498042526616,
+   "ceiling_231_exact": 0.0024222573330528302,
+   "huang_parra_topK_refit": 0.00543004576045301,
+   "dmochowski_lcmv_topK_refit": 0.003266310493208963,
+   "gap_to_ceiling_pct": 16.597116171561005,
+   "k4_global_optimum_exact": 0.0028242821965937556,
+   "k4_certified_global_optimum": true,
+   "k4_electrodes": [
+    "C1",
+    "C3",
+    "CCP3",
+    "CCP3h"
+   ]
+  },
+  {
+   "target": "M1_Left_HandKnob",
+   "K": 6,
+   "v21_2_obj": 0.002479717518336517,
+   "lasso_refit": 0.002590098654500746,
+   "greedy_omp": 0.003151105536720001,
+   "ring_qp_4x1_exact": 0.00401498042526616,
+   "ceiling_231_exact": 0.0024222573330528302,
+   "huang_parra_topK_refit": 0.005359007518166306,
+   "dmochowski_lcmv_topK_refit": 0.0026093609081762224,
+   "gap_to_ceiling_pct": 2.3721750988062205,
+   "dc_best_obj": 0.002479717518402586,
+   "dc_improved": false,
+   "k6_cluster_relaxation_lb_as_specified": 6.071532165918825e-18,
+   "k6_cluster_R_lambda_min": -0.0015454771210936565,
+   "k6_valid_certified_lb": 0.0024222573330528302,
+   "k6_certified_gap_pct": 2.3721750988062205
+  },
+  {
+   "target": "M1_Left_HandKnob",
+   "K": 8,
+   "v21_2_obj": 0.002431686764283053,
+   "lasso_refit": 0.0024495286120031078,
+   "greedy_omp": 0.002567444197919345,
+   "ring_qp_4x1_exact": 0.00401498042526616,
+   "ceiling_231_exact": 0.0024222573330528302,
+   "huang_parra_topK_refit": 0.005323668531307339,
+   "dmochowski_lcmv_topK_refit": 0.0024495286120031078,
+   "gap_to_ceiling_pct": 0.3892828025145631,
+   "dc_best_obj": 0.002431686764283053,
+   "dc_improved": false
+  },
+  {
+   "target": "DLPFC_Left_Clinical",
+   "K": 4,
+   "v21_2_obj": 0.0031282227017546717,
+   "lasso_refit": 0.0032153138855377738,
+   "greedy_omp": 0.004580973701579125,
+   "ring_qp_4x1_exact": 0.00358890535688951,
+   "ceiling_231_exact": 0.0025715989045550173,
+   "huang_parra_topK_refit": 0.004580973701579125,
+   "dmochowski_lcmv_topK_refit": 0.0031282227017546717,
+   "gap_to_ceiling_pct": 21.645047219989042,
+   "k4_global_optimum_exact": 0.0031282227017546778,
+   "k4_certified_global_optimum": true,
+   "k4_electrodes": [
+    "AFF5h",
+    "F1",
+    "FFC3",
+    "FFC5h"
+   ]
+  },
+  {
+   "target": "DLPFC_Left_Clinical",
+   "K": 6,
+   "v21_2_obj": 0.00264576686427159,
+   "lasso_refit": 0.003080439022874671,
+   "greedy_omp": 0.0029750166431009896,
+   "ring_qp_4x1_exact": 0.00358890535688951,
+   "ceiling_231_exact": 0.0025715989045550173,
+   "huang_parra_topK_refit": 0.0039801177258326995,
+   "dmochowski_lcmv_topK_refit": 0.003080439022874671,
+   "gap_to_ceiling_pct": 2.884118498619695,
+   "dc_best_obj": 0.0026457668642715978,
+   "dc_improved": false,
+   "k6_cluster_relaxation_lb_as_specified": 0.0,
+   "k6_cluster_R_lambda_min": -0.0015452452735766956,
+   "k6_valid_certified_lb": 0.0025715989045550173,
+   "k6_certified_gap_pct": 2.884118498619695
+  },
+  {
+   "target": "DLPFC_Left_Clinical",
+   "K": 8,
+   "v21_2_obj": 0.002579827423471668,
+   "lasso_refit": 0.0026586919984138697,
+   "greedy_omp": 0.002663031380222956,
+   "ring_qp_4x1_exact": 0.00358890535688951,
+   "ceiling_231_exact": 0.0025715989045550173,
+   "huang_parra_topK_refit": 0.003961689500683703,
+   "dmochowski_lcmv_topK_refit": 0.0026586919984138697,
+   "gap_to_ceiling_pct": 0.3199767623977383,
+   "dc_best_obj": 0.0025798274234759395,
+   "dc_improved": false
+  },
+  {
+   "target": "V1_Left_Calcarine",
+   "K": 4,
+   "v21_2_obj": 0.00367797331663747,
+   "lasso_refit": 0.00369750064376852,
+   "greedy_omp": 0.010240634656173671,
+   "ring_qp_4x1_exact": 0.0054310257313556045,
+   "ceiling_231_exact": 0.0033624445493949063,
+   "huang_parra_topK_refit": 0.010240634656173671,
+   "dmochowski_lcmv_topK_refit": 0.003684037484388219,
+   "gap_to_ceiling_pct": 9.383909908621245,
+   "k4_global_optimum_exact": 0.0036779733166374716,
+   "k4_certified_global_optimum": true,
+   "k4_electrodes": [
+    "Ex4",
+    "O1",
+    "OI1h",
+    "POz"
+   ]
+  },
+  {
+   "target": "V1_Left_Calcarine",
+   "K": 6,
+   "v21_2_obj": 0.0034011694358038478,
+   "lasso_refit": 0.0035056309730827654,
+   "greedy_omp": 0.004057267869768833,
+   "ring_qp_4x1_exact": 0.0054310257313556045,
+   "ceiling_231_exact": 0.0033624445493949063,
+   "huang_parra_topK_refit": 0.008719291874192795,
+   "dmochowski_lcmv_topK_refit": 0.0036689946705736097,
+   "gap_to_ceiling_pct": 1.1516884766444768,
+   "dc_best_obj": 0.003401169435832097,
+   "dc_improved": false,
+   "k6_cluster_relaxation_lb_as_specified": 0.0,
+   "k6_cluster_R_lambda_min": -0.0015455343351187566,
+   "k6_valid_certified_lb": 0.0033624445493949063,
+   "k6_certified_gap_pct": 1.1516884766444768
+  },
+  {
+   "target": "V1_Left_Calcarine",
+   "K": 8,
+   "v21_2_obj": 0.003376903622417142,
+   "lasso_refit": 0.0034368515850544132,
+   "greedy_omp": 0.0035932857890345836,
+   "ring_qp_4x1_exact": 0.0054310257313556045,
+   "ceiling_231_exact": 0.0033624445493949063,
+   "huang_parra_topK_refit": 0.008608877238902123,
+   "dmochowski_lcmv_topK_refit": 0.0034337271629523913,
+   "gap_to_ceiling_pct": 0.43001669796569536,
+   "dc_best_obj": 0.003376903622509803,
+   "dc_improved": false
+  },
+  {
+   "target": "dACC_Left_Deep",
+   "K": 4,
+   "v21_2_obj": 0.005310226064330055,
+   "lasso_refit": 0.005583323740314775,
+   "greedy_omp": 0.007532569524865867,
+   "ring_qp_4x1_exact": 0.00948403033932601,
+   "ceiling_231_exact": 0.004266306489910369,
+   "huang_parra_topK_refit": 0.007532569524865867,
+   "dmochowski_lcmv_topK_refit": 0.00654313275411133,
+   "gap_to_ceiling_pct": 24.46893060516187,
+   "k4_global_optimum_exact": 0.0053102260643300495,
+   "k4_certified_global_optimum": true,
+   "k4_electrodes": [
+    "AFF1h",
+    "F3",
+    "Fz",
+    "Nz"
+   ]
+  },
+  {
+   "target": "dACC_Left_Deep",
+   "K": 6,
+   "v21_2_obj": 0.0043871544163866846,
+   "lasso_refit": 0.004843658040477837,
+   "greedy_omp": 0.005000327776382965,
+   "ring_qp_4x1_exact": 0.00948403033932601,
+   "ceiling_231_exact": 0.004266306489910369,
+   "huang_parra_topK_refit": 0.006425493150035966,
+   "dmochowski_lcmv_topK_refit": 0.004843658040477837,
+   "gap_to_ceiling_pct": 2.832612395806897,
+   "dc_best_obj": 0.00438715441638676,
+   "dc_improved": false,
+   "k6_cluster_relaxation_lb_as_specified": 0.0,
+   "k6_cluster_R_lambda_min": -0.0015465671408175527,
+   "k6_valid_certified_lb": 0.004266306489910369,
+   "k6_certified_gap_pct": 2.832612395806897
+  },
+  {
+   "target": "dACC_Left_Deep",
+   "K": 8,
+   "v21_2_obj": 0.004294986389567917,
+   "lasso_refit": 0.00451293605335534,
+   "greedy_omp": 0.004350976518540397,
+   "ring_qp_4x1_exact": 0.00948403033932601,
+   "ceiling_231_exact": 0.004266306489910369,
+   "huang_parra_topK_refit": 0.00626314139685286,
+   "dmochowski_lcmv_topK_refit": 0.004843658040477837,
+   "gap_to_ceiling_pct": 0.672241896482922,
+   "dc_best_obj": 0.004294986389568004,
+   "dc_improved": false
+  }
+ ],
+ "dc_homotopy": {
+  "M1_Left_HandKnob|K6": {
+   "v21_obj": 0.002479717518402586,
+   "best_obj": 0.002479717518402586,
+   "improved": false,
+   "starts_run": 2,
+   "starts_skipped_time_budget": 13
+  },
+  "M1_Left_HandKnob|K8": {
+   "v21_obj": 0.002431686764283053,
+   "best_obj": 0.002431686764283053,
+   "improved": false,
+   "starts_run": 3,
+   "starts_skipped_time_budget": 12
+  },
+  "DLPFC_Left_Clinical|K6": {
+   "v21_obj": 0.0026457668642715978,
+   "best_obj": 0.0026457668642715978,
+   "improved": false,
+   "starts_run": 2,
+   "starts_skipped_time_budget": 13
+  },
+  "DLPFC_Left_Clinical|K8": {
+   "v21_obj": 0.0025798274234759395,
+   "best_obj": 0.0025798274234759395,
+   "improved": false,
+   "starts_run": 2,
+   "starts_skipped_time_budget": 13
+  },
+  "V1_Left_Calcarine|K6": {
+   "v21_obj": 0.003401169435832097,
+   "best_obj": 0.003401169435832097,
+   "improved": false,
+   "starts_run": 1,
+   "starts_skipped_time_budget": 14
+  },
+  "V1_Left_Calcarine|K8": {
+   "v21_obj": 0.003376903622509803,
+   "best_obj": 0.003376903622509803,
+   "improved": false,
+   "starts_run": 1,
+   "starts_skipped_time_budget": 14
+  },
+  "dACC_Left_Deep|K6": {
+   "v21_obj": 0.00438715441638676,
+   "best_obj": 0.00438715441638676,
+   "improved": false,
+   "starts_run": 2,
+   "starts_skipped_time_budget": 13
+  },
+  "dACC_Left_Deep|K8": {
+   "v21_obj": 0.004294986389568004,
+   "best_obj": 0.004294986389568004,
+   "improved": false,
+   "starts_run": 2,
+   "starts_skipped_time_budget": 13
+  }
+ },
+ "k6_cluster_bound": {
+  "M1_Left_HandKnob": {
+   "B": 25,
+   "alpha_used_as_specified": 0.04989415766008342,
+   "lambda_min_R": -0.0015454771210936565,
+   "relaxation_lb": 6.071532165918825e-18,
+   "decomposition_valid_R_psd": false,
+   "alpha_max_valid_B25_raw": -1.1582235843442362e-17,
+   "valid_certified_lb_used": 0.0024222573330528302
+  },
+  "DLPFC_Left_Clinical": {
+   "B": 25,
+   "alpha_used_as_specified": 0.04990124011778517,
+   "lambda_min_R": -0.0015452452735766956,
+   "relaxation_lb": 0.0,
+   "decomposition_valid_R_psd": false,
+   "alpha_max_valid_B25_raw": -9.67710421645551e-17,
+   "valid_certified_lb_used": 0.0025715989045550173
+  },
+  "V1_Left_Calcarine": {
+   "B": 25,
+   "alpha_used_as_specified": 0.049913867989656975,
+   "lambda_min_R": -0.0015455343351187566,
+   "relaxation_lb": 0.0,
+   "decomposition_valid_R_psd": false,
+   "alpha_max_valid_B25_raw": 5.111200002984519e-17,
+   "valid_certified_lb_used": 0.0033624445493949063
+  },
+  "dACC_Left_Deep": {
+   "B": 25,
+   "alpha_used_as_specified": 0.049920099113209944,
+   "lambda_min_R": -0.0015465671408175527,
+   "relaxation_lb": 0.0,
+   "decomposition_valid_R_psd": false,
+   "alpha_max_valid_B25_raw": -1.1761077190936977e-16,
+   "valid_certified_lb_used": 0.004266306489910369
+  }
+ },
+ "verification": {
+  "n_montages": 80,
+  "n_pass": 80,
+  "n_fail": 0,
+  "max_kirchhoff_abs_sum": 4.932720898409571e-13,
+  "max_abs_diff_original_v21_reported_vs_raw": 6.938893903907228e-18,
+  "excluded_infeasible": [
+   "DLPFC_Left_Clinical|dmochowski_lcmv_top4_literal"
+  ]
+ },
+ "literature_notes": {
+  "huang_parra_max_intensity": "LP max target field under |I|<=1 mA, sum|I|/2<=2 mA; uses 4 electrodes; also reported scaled down to exactly E_target.",
+  "dmochowski_cls": "Constrained least-squares toward Et at target and 0 elsewhere collapses to near-zero target field (target E 3.7e-6 to 5.0e-5 V/m), so it is not a valid montage under the target constraint; replaced by Dmochowski LCMV-style max-focality (min total cortical energy s.t. target E = E_target).",
+  "top4_dlpfc_lcmv": "Literal top-4 projection infeasible; replaced by best feasible 4-subset from 12 largest LCMV electrodes."
+ },
+ "publishing_verdict": "NOT 100% solid for an X post claiming full global optimality: K=4 is now exactly certified globally optimal on all 4 targets and all 80 reported montages pass with 0 errors, but K=6 and K=8 global optimality is not proven (DC restarts mostly skipped by time budget; cluster lower bound invalid/collapses to 0), and results are simulation on one head model."
+}

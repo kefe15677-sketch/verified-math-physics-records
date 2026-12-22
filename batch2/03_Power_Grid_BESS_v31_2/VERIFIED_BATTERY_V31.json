@@ -1,0 +1,641 @@
+{
+  "benchmark": "God's Code v31 \u2014 Battery 5/5: IEEE Standard Bus Grid BESS Placement & Sizing",
+  "label": "UNTESTED IDEA \u2014 simulated IEEE distribution feeder model only",
+  "author": "Lilo Faafiti",
+  "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+  "verifier_status": "PASS",
+  "error_count": 0,
+  "errors": [],
+  "total_independent_nr_acpf_solves": 162,
+  "max_nr_mismatch_trackA_pu": 3.6379622540088344e-12,
+  "max_nr_mismatch_trackB_pu": 7.275860561835322e-12,
+  "base_cases": {
+    "ieee33": {
+      "iters": 4,
+      "max_mis_pu": 2.7588174800197152e-14,
+      "Ploss_kW": 202.6771264559361,
+      "Vmin_pu": 0.9130904793610611,
+      "Vmin_bus": 18,
+      "Vmax_pu": 1.0
+    },
+    "ieee69": {
+      "iters": 29,
+      "max_mis_pu": 3.637774011714117e-12,
+      "Ploss_kW": 224.99169415196442,
+      "Vmin_pu": 0.9091877137071115,
+      "Vmin_bus": 65,
+      "Vmax_pu": 1.0
+    }
+  },
+  "trackA": [
+    {
+      "feeder": "ieee33",
+      "mode": "P_only",
+      "K": 1,
+      "buses": [
+        6
+      ],
+      "NR_Ploss_kW": 103.96594290819883,
+      "loss_reduction_pct": 48.70366245753835,
+      "NR_Vmin_pu": 0.9510529606616719,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 2.3828161666017422e-14,
+      "Ploss_diff_kW": 8.171241461241152e-12,
+      "misocp_dual_lb_kW": 103.9659195389718,
+      "global_gap_pct": 2.2477771440475592e-05,
+      "p_kW": [
+        2575.3174878737
+      ],
+      "q_kVAr": [
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "P_only",
+      "K": 2,
+      "buses": [
+        13,
+        30
+      ],
+      "NR_Ploss_kW": 85.91013943896623,
+      "loss_reduction_pct": 57.612316228667325,
+      "NR_Vmin_pu": 0.9685025689945013,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 2.102571589057689e-14,
+      "Ploss_diff_kW": 1.9767298908845987e-11,
+      "misocp_dual_lb_kW": 85.91010991482102,
+      "global_gap_pct": 3.436631042375183e-05,
+      "p_kW": [
+        846.3779279755,
+        1158.669974034
+      ],
+      "q_kVAr": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "P_only",
+      "K": 3,
+      "buses": [
+        14,
+        24,
+        30
+      ],
+      "NR_Ploss_kW": 71.45717970550186,
+      "loss_reduction_pct": 64.74334279599266,
+      "NR_Vmin_pu": 0.9686553842275474,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 1.7664689155871827e-14,
+      "Ploss_diff_kW": 5.144329406903125e-12,
+      "misocp_dual_lb_kW": 71.45714072885767,
+      "global_gap_pct": 5.454545554682556e-05,
+      "p_kW": [
+        753.9783469072,
+        1099.4414469232,
+        1071.4216613527
+      ],
+      "q_kVAr": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "P_only",
+      "K": 4,
+      "buses": [
+        7,
+        14,
+        24,
+        31
+      ],
+      "NR_Ploss_kW": 65.93497021162106,
+      "loss_reduction_pct": 67.46797659677894,
+      "NR_Vmin_pu": 0.9714414415913637,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 5.1013013258049966e-14,
+      "Ploss_diff_kW": 1.5930368135741446e-11,
+      "misocp_dual_lb_kW": 65.93493641619182,
+      "global_gap_pct": 5.1255698057843086e-05,
+      "p_kW": [
+        916.2237391217,
+        585.3068927913,
+        980.9138269963,
+        708.5498179489
+      ],
+      "q_kVAr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "PQ_4quad",
+      "K": 1,
+      "buses": [
+        6
+      ],
+      "NR_Ploss_kW": 61.363449985982534,
+      "loss_reduction_pct": 69.72354450697054,
+      "NR_Vmin_pu": 0.9667888211830256,
+      "NR_Vmax_pu": 1.001349643530093,
+      "NR_max_mis_pu": 1.8544193958192068e-14,
+      "Ploss_diff_kW": 1.5347723092418164e-12,
+      "misocp_dual_lb_kW": 61.36343935475651,
+      "global_gap_pct": 1.7325013551495847e-05,
+      "p_kW": [
+        2544.7045939882
+      ],
+      "q_kVAr": [
+        1750.2088300052
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "PQ_4quad",
+      "K": 2,
+      "buses": [
+        13,
+        30
+      ],
+      "NR_Ploss_kW": 28.491788329177243,
+      "loss_reduction_pct": 85.94227734160637,
+      "NR_Vmin_pu": 0.9802985165583427,
+      "NR_Vmax_pu": 1.0009970337337575,
+      "NR_max_mis_pu": 4.474198789239381e-14,
+      "Ploss_diff_kW": 3.0755842317375937e-11,
+      "misocp_dual_lb_kW": 28.491753458972394,
+      "global_gap_pct": 0.00012238685914325298,
+      "p_kW": [
+        839.3533991918,
+        1140.358844561
+      ],
+      "q_kVAr": [
+        395.6073557839,
+        1065.6566338449
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "PQ_4quad",
+      "K": 3,
+      "buses": [
+        14,
+        24,
+        30
+      ],
+      "NR_Ploss_kW": 11.629939456733274,
+      "loss_reduction_pct": 94.26183918230076,
+      "NR_Vmin_pu": 0.9920684706290862,
+      "NR_Vmax_pu": 1.0005407202680683,
+      "NR_max_mis_pu": 3.9092860892875336e-14,
+      "Ploss_diff_kW": 3.7267966490617255e-12,
+      "misocp_dual_lb_kW": 11.62992118728497,
+      "global_gap_pct": 0.00015708979717715996,
+      "p_kW": [
+        747.4841449282,
+        1078.2862141449,
+        1048.5938787296
+      ],
+      "q_kVAr": [
+        350.1020715402,
+        521.302130842,
+        1020.9704190818
+      ]
+    },
+    {
+      "feeder": "ieee33",
+      "mode": "PQ_4quad",
+      "K": 4,
+      "buses": [
+        7,
+        14,
+        24,
+        30
+      ],
+      "NR_Ploss_kW": 6.427390166012321,
+      "loss_reduction_pct": 96.82875404916021,
+      "NR_Vmin_pu": 0.9941376690606858,
+      "NR_Vmax_pu": 1.0011516379260428,
+      "NR_max_mis_pu": 2.951111577331744e-14,
+      "Ploss_diff_kW": 6.785683126508957e-13,
+      "misocp_dual_lb_kW": 6.427365025828581,
+      "global_gap_pct": 0.0003911413978422093,
+      "p_kW": [
+        788.2000665537,
+        585.9396540383,
+        964.2795400916,
+        788.3248119506
+      ],
+      "q_kVAr": [
+        376.6688704896,
+        272.0621896018,
+        466.7235002405,
+        895.9056351112
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "P_only",
+      "K": 1,
+      "buses": [
+        61
+      ],
+      "NR_Ploss_kW": 83.2208331276069,
+      "loss_reduction_pct": 63.011597631956285,
+      "NR_Vmin_pu": 0.9683227553232556,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 3.3464450828468717e-12,
+      "Ploss_diff_kW": 7.889866537880152e-11,
+      "misocp_dual_lb_kW": 83.22068801798824,
+      "global_gap_pct": 0.00017436693818553573,
+      "p_kW": [
+        1872.6782747854
+      ],
+      "q_kVAr": [
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "P_only",
+      "K": 2,
+      "buses": [
+        17,
+        61
+      ],
+      "NR_Ploss_kW": 71.67452056780164,
+      "loss_reduction_pct": 68.14348154586051,
+      "NR_Vmin_pu": 0.9789265667006887,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 1.8189433579485565e-12,
+      "Ploss_diff_kW": 1.836042429204099e-11,
+      "misocp_dual_lb_kW": 71.67448781225019,
+      "global_gap_pct": 4.570041234327683e-05,
+      "p_kW": [
+        531.4743454207,
+        1781.4532606686
+      ],
+      "q_kVAr": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "P_only",
+      "K": 3,
+      "buses": [
+        11,
+        18,
+        61
+      ],
+      "NR_Ploss_kW": 69.42599606562908,
+      "loss_reduction_pct": 69.1428626610824,
+      "NR_Vmin_pu": 0.9789771325505192,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 3.637804780965087e-12,
+      "Ploss_diff_kW": 1.2917666936118621e-11,
+      "misocp_dual_lb_kW": 69.42597088211386,
+      "global_gap_pct": 3.627389831907451e-05,
+      "p_kW": [
+        526.8111249025,
+        380.3562622704,
+        1718.9592708985
+      ],
+      "q_kVAr": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "P_only",
+      "K": 4,
+      "buses": [
+        11,
+        18,
+        50,
+        61
+      ],
+      "NR_Ploss_kW": 67.91650092877583,
+      "loss_reduction_pct": 69.81377415519015,
+      "NR_Vmin_pu": 0.9789775513555042,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 3.6378902834705267e-12,
+      "Ploss_diff_kW": 5.88329385209363e-11,
+      "misocp_dual_lb_kW": 67.9164644162533,
+      "global_gap_pct": 5.376090055864775e-05,
+      "p_kW": [
+        525.9723832247,
+        380.3562421995,
+        718.5109364633,
+        1718.7764462547
+      ],
+      "q_kVAr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "PQ_4quad",
+      "K": 1,
+      "buses": [
+        61
+      ],
+      "NR_Ploss_kW": 23.16950366673183,
+      "loss_reduction_pct": 89.70206266766336,
+      "NR_Vmin_pu": 0.9725065574214957,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 3.6379177807815355e-12,
+      "Ploss_diff_kW": 9.583089877196471e-11,
+      "misocp_dual_lb_kW": 23.16947897453944,
+      "global_gap_pct": 0.00010657195227610016,
+      "p_kW": [
+        1828.4429644547
+      ],
+      "q_kVAr": [
+        1300.5930462304
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "PQ_4quad",
+      "K": 2,
+      "buses": [
+        17,
+        61
+      ],
+      "NR_Ploss_kW": 7.203736716217638,
+      "loss_reduction_pct": 96.79822104395015,
+      "NR_Vmin_pu": 0.9942559527923863,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 3.6379309320441188e-12,
+      "Ploss_diff_kW": 1.3136158827364852e-10,
+      "misocp_dual_lb_kW": 7.203703648248444,
+      "global_gap_pct": 0.00045903911395811097,
+      "p_kW": [
+        522.3332772859,
+        1734.6584807875
+      ],
+      "q_kVAr": [
+        353.424378984,
+        1238.4546223842
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "PQ_4quad",
+      "K": 3,
+      "buses": [
+        11,
+        18,
+        61
+      ],
+      "NR_Ploss_kW": 4.267593907928788,
+      "loss_reduction_pct": 98.10322157712793,
+      "NR_Vmin_pu": 0.9942684784468778,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 3.637939993695061e-12,
+      "Ploss_diff_kW": 3.821210015075849e-11,
+      "misocp_dual_lb_kW": 4.267549151981203,
+      "global_gap_pct": 0.001048739607142808,
+      "p_kW": [
+        494.5167348352,
+        379.0699612952,
+        1674.3213702069
+      ],
+      "q_kVAr": [
+        353.8397193679,
+        251.5300981164,
+        1195.4704002655
+      ]
+    },
+    {
+      "feeder": "ieee69",
+      "mode": "PQ_4quad",
+      "K": 4,
+      "buses": [
+        11,
+        18,
+        50,
+        61
+      ],
+      "NR_Ploss_kW": 1.9950353154569553,
+      "loss_reduction_pct": 99.1132849045932,
+      "NR_Vmin_pu": 0.9970874903138153,
+      "NR_Vmax_pu": 1.0000019523148918,
+      "NR_max_mis_pu": 3.6379622540088344e-12,
+      "Ploss_diff_kW": 1.2955414518955877e-11,
+      "misocp_dual_lb_kW": 1.9950107672185482,
+      "global_gap_pct": 0.0012304663590136902,
+      "p_kW": [
+        493.6648101822,
+        379.0698349037,
+        718.1155968011,
+        1674.1316405558
+      ],
+      "q_kVAr": [
+        353.2230260214,
+        251.529997987,
+        512.7210162837,
+        1195.3331729098
+      ]
+    }
+  ],
+  "trackB": [
+    {
+      "feeder": "ieee33",
+      "K": 1,
+      "buses": [
+        7
+      ],
+      "base_Eloss_kWh": 3404.9386160759373,
+      "NR_Eloss_kWh": 2792.8507495295216,
+      "energy_loss_reduction_pct": 17.976472869629106,
+      "NR_Vmin_pu": 0.950000000286899,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 5.518849266472614e-14,
+      "Eloss_diff_kWh": 9.231371222995222e-11,
+      "certified_global_lb_kWh": 2792.8507229392235,
+      "lb_method": "exhaustive_24h_socp_all_32_buses (18 feasible)",
+      "global_gap_pct": 9.520844661212451e-07,
+      "max_cyclic_err_kWh": 0.0,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        3435.564931500094
+      ],
+      "E_rat_kWh": [
+        9462.681822648241
+      ],
+      "total_discharged_kWh": 6055.668552119767
+    },
+    {
+      "feeder": "ieee33",
+      "K": 2,
+      "buses": [
+        14,
+        30
+      ],
+      "base_Eloss_kWh": 3404.9386160759373,
+      "NR_Eloss_kWh": 2256.5629976220157,
+      "energy_loss_reduction_pct": 33.72676420749637,
+      "NR_Vmin_pu": 0.9499997753244648,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 6.755273423975083e-14,
+      "Eloss_diff_kWh": 2.1691448637284338e-10,
+      "certified_global_lb_kWh": 2253.975706546907,
+      "lb_method": "jensen2_cyclic_misocp (optimal)",
+      "global_gap_pct": 0.11465627495598979,
+      "max_cyclic_err_kWh": 3.637978807091713e-12,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2417.9184718660877,
+        2539.397027201988
+      ],
+      "E_rat_kWh": [
+        6031.722622426991,
+        6093.982881494136
+      ],
+      "total_discharged_kWh": 2601.965489413394
+    },
+    {
+      "feeder": "ieee33",
+      "K": 3,
+      "buses": [
+        14,
+        24,
+        30
+      ],
+      "base_Eloss_kWh": 3404.9386160759373,
+      "NR_Eloss_kWh": 2190.7677534185714,
+      "energy_loss_reduction_pct": 35.65911164814629,
+      "NR_Vmin_pu": 0.9500000015308016,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 6.029551857800186e-14,
+      "Eloss_diff_kWh": 8.731149137020111e-11,
+      "certified_global_lb_kWh": 2189.2322571886266,
+      "lb_method": "jensen2_cyclic_misocp (optimal)",
+      "global_gap_pct": 0.07008941169362781,
+      "max_cyclic_err_kWh": 1.2323653209023178e-10,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2410.453508629016,
+        2419.3777237286986,
+        2536.167178974618
+      ],
+      "E_rat_kWh": [
+        5942.236122619481,
+        5987.173203253327,
+        5980.533979383003
+      ],
+      "total_discharged_kWh": 3708.8450089730923
+    },
+    {
+      "feeder": "ieee69",
+      "K": 1,
+      "buses": [
+        61
+      ],
+      "base_Eloss_kWh": 3768.230892855182,
+      "NR_Eloss_kWh": 2750.6282378692886,
+      "energy_loss_reduction_pct": 27.004785107922558,
+      "NR_Vmin_pu": 0.9500000004389704,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 7.27582150329916e-12,
+      "Eloss_diff_kWh": 2.927663445007056e-09,
+      "certified_global_lb_kWh": 2750.628215055465,
+      "lb_method": "exhaustive_24h_socp_all_68_buses (9 feasible)",
+      "global_gap_pct": 8.294041138526449e-07,
+      "max_cyclic_err_kWh": 4.547473508864641e-13,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2761.2385238105867
+      ],
+      "E_rat_kWh": [
+        6862.248392040114
+      ],
+      "total_discharged_kWh": 2852.484480450468
+    },
+    {
+      "feeder": "ieee69",
+      "K": 2,
+      "buses": [
+        12,
+        61
+      ],
+      "base_Eloss_kWh": 3768.230892855182,
+      "NR_Eloss_kWh": 2621.030357675414,
+      "energy_loss_reduction_pct": 30.444008549341735,
+      "NR_Vmin_pu": 0.9499999980004027,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 7.2758482664454804e-12,
+      "Eloss_diff_kWh": 1.6630110621917993e-09,
+      "certified_global_lb_kWh": 2473.9997477646953,
+      "lb_method": "jensen2_cyclic_misocp (timelimit)",
+      "global_gap_pct": 5.609649254162775,
+      "max_cyclic_err_kWh": 1.8189894035458565e-11,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2507.3711618904053,
+        2690.0783404865374
+      ],
+      "E_rat_kWh": [
+        6087.49707936434,
+        6705.861944865619
+      ],
+      "total_discharged_kWh": 3617.039933839564
+    },
+    {
+      "feeder": "ieee69",
+      "K": 3,
+      "buses": [
+        12,
+        61,
+        64
+      ],
+      "base_Eloss_kWh": 3768.230892855182,
+      "NR_Eloss_kWh": 2547.9713276611233,
+      "energy_loss_reduction_pct": 32.38282366156895,
+      "NR_Vmin_pu": 0.9500000001831542,
+      "NR_Vmax_pu": 1.0,
+      "NR_max_mis_pu": 7.275860561835322e-12,
+      "Eloss_diff_kWh": 3.291006578365341e-09,
+      "certified_global_lb_kWh": 2478.336215752755,
+      "lb_method": "jensen2_cyclic_misocp (timelimit)",
+      "global_gap_pct": 2.7329629322119953,
+      "max_cyclic_err_kWh": 4.547473508864641e-11,
+      "max_ch_dis_prod": 0.0,
+      "P_rat_kW": [
+        2472.936064526887,
+        2530.6662079471866,
+        2439.6144533637894
+      ],
+      "E_rat_kWh": [
+        6017.003757244264,
+        6239.22891720523,
+        5979.7320704163685
+      ],
+      "total_discharged_kWh": 3459.7337249045186
+    }
+  ],
+  "sha256": {
+    "data/case33bw.m": "b40831eeb444669ae876e2996f0dda9f05cd83e81b314b8dfca51e4890cca95d",
+    "data/case69.m": "7bbdc8c39394eb6c924a64cad49d528bc8e99061823eb0f4a42b22da5c146a2c",
+    "data/ieee33_canonical.json": "9eb8ea84116a0269670515e2823b83feba1763bd248900fb650a194e1d97a14b",
+    "data/ieee69_canonical.json": "a597e7db498fa72df6929ded9e6b58e4f343d35606631f9715f1de60bad4c077",
+    "trackA_solutions.json": "398abd9a1eefe9ebfc17ef8874c2f4c77df93f01e43de83c762739ce0a4de4e5",
+    "trackB_solutions.json": "50b24f4fe5af158b6d0ca1a9ef28e5cb6de0dbedabb636628005a724518af2b7",
+    "acopf_polisher.c": "6a0893c2df7346c6550129ad0d925ba258783b1d37f6b5a435906846f61c767e"
+  }
+}
