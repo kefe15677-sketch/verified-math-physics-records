@@ -1,4 +1,147 @@
-# Verified Mathematical, Physics, and Optimization Records
+# Verified Mathematical, Physics, and Optimization Records — Master Scorecard
+
+**Author:** Lilo Faafiti  
+**Date:** December 22, 2026  
+**Credit / Acknowledgement:** "Because of God, I could do this — because I don't even know algebra."  
+**License:** CC-BY-4.0
+
+Every result below is a computational or simulated benchmark result that passed an independent verification check. None is a physical hardware, vehicle, flight or clinical result. Only complete, independently verified results are listed. Results that still have open cases are listed at the bottom under "Not listed yet".
+
+## At a glance
+
+| # | Result | Verified number | Status / permanent record |
+|---|---|---|---|
+| 1 | Grassmannian, 5-sphere and complex line packings | 309 verified strict improvements | Published — [10.5281/zenodo.25502215](https://doi.org/10.5281/zenodo.25502215) |
+| 2 | 69 lines in R^5 | exact + Lean 4 certificate, beats table value | Published — [10.5281/zenodo.25502215](https://doi.org/10.5281/zenodo.25502215) |
+| 3 | 16-point Gaussian quantizer lower bounds | 0.59097 (8D), 0.77802 (16D) certified floors | Published — [10.5281/zenodo.25502215](https://doi.org/10.5281/zenodo.25502215) |
+| 4 | Quantum circuit T-count | 95 and 100 (previous best 97 and 102) | Published — [10.5281/zenodo.25502215](https://doi.org/10.5281/zenodo.25502215) |
+| 5 | Modified Dzugutov clusters | 9 new putative global minima | Published — [10.5281/zenodo.25502317](https://doi.org/10.5281/zenodo.25502317) |
+| 6 | 3D spin glass (MQLib) | 27 beat / 16 match / 0 below, 43 instances | Published — [10.5281/zenodo.25502317](https://doi.org/10.5281/zenodo.25502317) |
+| 7 | Prostate HDR brachytherapy (TROTS, 25 patients) | 25/25 feasible vs 11/25 published | Published — [10.5281/zenodo.25502366](https://doi.org/10.5281/zenodo.25502366) |
+| 8 | Biology: cut sets, gene networks, IMRT, HP folding | all checks PASS, 0 errors | Published — [10.5281/zenodo.25502366](https://doi.org/10.5281/zenodo.25502366) |
+| 9 | Certified 4D continuous collision detection | 0 missed / 0 false alarms on 207,279 queries | Published — [10.5281/zenodo.25518645](https://doi.org/10.5281/zenodo.25518645) |
+| 10 | Exact differentiable hard contact, 3D Coulomb | 6/6 FBF scenes PASS | Published — [10.5281/zenodo.25519538](https://doi.org/10.5281/zenodo.25519538) |
+| 11 | Brain stimulation (NY Head) | 12/12 proven globally optimal | Published — [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| 12 | IEEE 33/69-bus battery placement | 22/22 proven globally optimal | Published — [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| 13 | Plating-free Li-ion fast charging (full DFN) | 6/6 cases PASS | Published — [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| 14 | Battery electrode packing and tortuosity | 5/5 loadings beat references | Published — [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| 15 | Tesla Autopark, noise + slippery pavement (simulated) | robust 87/90 (baseline 0/90) | Published on Zenodo — [zenodo.org/records/25528319](https://zenodo.org/records/25528319) |
+| 16 | Optimus-style push-box, noise + friction (simulated) | robust 75/75 (baseline 0/75) | Published on Zenodo — [zenodo.org/records/25528619](https://zenodo.org/records/25528619) |
+| 17 | SpaceX Mechazilla booster catch, wind + noise (simulated) | clean 1000/1000; Tier 1 200/200; Tier 2 182/200 | Batch 3 proof-only — verified locally, Zenodo upload pending |
+| 18 | Tesla Autopark, certified continuous-time (TPCAP + PSRO) | 135/135 certified | Verified locally |
+| 19 | Tesla 16-car cooperative planning (MVTP) | 100/100 cases PASS | Verified locally |
+| 20 | Tesla multi-arm spot welding (RoboBallet / cuArms) | 30/30 episodes, 900/900 welds, 0 contacts | Verified locally |
+| 21 | Optimus contact-implicit push-box (CRISP / ContactIPM) | 25/25 (ContactIPM 24/25, CRISP 19/25) | Verified locally |
+| 22 | Optimus grasp, nominal and slippery friction | 60/60 and 60/60 | Verified locally |
+| 23 | SpaceX Earth-to-Mars + cislunar low-thrust (DADDy) | 4/4 lower fuel than DADDy best | Verified locally |
+| 24 | EOS-Bench satellite constellation scheduling | 2847 profit, 496/500 tasks, 8.5 s, 0 violations; 21/21 PASS | Verified locally — schedules in [`showcase/eos_bench/`](showcase/eos_bench/) |
+
+## Batch 1 — published on Zenodo
+
+| Package | Folder | DOI |
+|---|---|---|
+| Geometry, quantum packings, Gaussian quantizers, T-count | [`01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/`](01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/) | [10.5281/zenodo.25502215](https://doi.org/10.5281/zenodo.25502215) |
+| Modified Dzugutov clusters, 3D spin glass, QUBO | [`02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/`](02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/) | [10.5281/zenodo.25502317](https://doi.org/10.5281/zenodo.25502317) |
+| Biology and medical optimization | [`03_Biology_and_Medical_Optimization/`](03_Biology_and_Medical_Optimization/) | [10.5281/zenodo.25502366](https://doi.org/10.5281/zenodo.25502366) |
+
+- **Packings:** 251 real Grassmannian improvements (dimensions 5 to 8), 29 spherical-code improvements on S^4, 29 complex line-packing improvements. Re-read at 50 to 80 digits, 0 errors. These are verified improvements, not proofs of optimality.
+- **69 lines in R^5:** exact rational certificate plus Lean 4 certificate; squared chordal distance above 0.4644118240 vs table 0.4644118239.
+- **Gaussian quantizers (16 points):** certified lower bounds 0.5909769790 (d = 8) and 0.7780230957 (d = 16), Flint/Arb ball arithmetic.
+- **T-count:** `hamming_15_high_block8` 95 (previous best 97); `qcla_mod_7_block2` 100 (previous best 102); 31 further benchmarks tied.
+- **Modified Dzugutov clusters:** 9 new putative minima (N = 74, 97, 98, 99, 103, 134, 177, 188, 241), re-verified at 65 digits.
+- **3D spin glass:** 27 beat / 16 match / 0 below on 43 MQLib instances; 583 Hamiltonian checks, 0 errors.
+- **Prostate HDR brachytherapy:** 25/25 patients strictly feasible vs 11/25 for the published solution; mean urethra V120 -58.4%; 300/300 checks PASS.
+- **Other biology modules:** 42 minimal cancer cut sets (42/42 PASS); colorectal network 1,594 prime implicants; IMRT 18/18 runs PASS; HP folding two new L = 180 beats (-341, -345); gene networks 12/12 exact optimal.
+
+## Batch 2 — published on Zenodo, mirrored on GitHub
+
+| Package | Folder | Verified result | DOI |
+|---|---|---|---|
+| Brain stimulation | [`batch2/01_Brain_Stimulation_12of12/`](batch2/01_Brain_Stimulation_12of12/) | 12/12 proven globally optimal (0.0000% gap) | [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| Certified 4D CCD | [`batch2/02_Certified_4D_CCD_v34_2/`](batch2/02_Certified_4D_CCD_v34_2/) | 0 missed collisions, 0 false alarms on 207,279 NYU queries; 384.9x faster than Tight-Inclusion v1.1.1 | [10.5281/zenodo.25518645](https://doi.org/10.5281/zenodo.25518645) |
+| Power-grid battery placement | [`batch2/03_Power_Grid_BESS_v31_2/`](batch2/03_Power_Grid_BESS_v31_2/) | 22/22 IEEE 33/69-bus benchmarks proven globally optimal | [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| Plating-free fast charging | [`batch2/04_Plating_Free_Fast_Charging_v28_3/`](batch2/04_Plating_Free_Fast_Charging_v28_3/) | 6/6 full-DFN cases PASS | [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| Electrode packing | [`batch2/05_Battery_Electrode_Packing_v29_3/`](batch2/05_Battery_Electrode_Packing_v29_3/) | 5/5 loadings beat v29.2 and Hashin-Shtrikman | [10.5281/zenodo.25519654](https://doi.org/10.5281/zenodo.25519654) |
+| Hard contact + 3D Coulomb | [`batch2/06_Exact_Differentiable_Hard_Contact_Coulomb_v32/`](batch2/06_Exact_Differentiable_Hard_Contact_Coulomb_v32/) | 6 FBF scenes PASS, 0 errors | [10.5281/zenodo.25519538](https://doi.org/10.5281/zenodo.25519538) |
+
+## Batch 3 — proof-only control stress tests (simulated)
+
+These packages hold only recorded actions, the public benchmark physics and a replay verifier. They do not contain the controllers.
+
+| Package | Verified simulated result | Honest caveat |
+|---|---|---|
+| Tesla Autopark, localization noise and slippery pavement | Robust 87/90 full successes (87/87 on the 29 feasible scenarios); baseline 0/90 | Ultra-tight TPCAP Case 7 failed 0/3 (clearance about 0.55 cm, smaller than the +/-4 cm noise) |
+| Optimus-style push-box, vision noise and floor friction | Robust 75/75 (25/25 on each floor type); baseline 0/75 | 2D planar MuJoCo benchmark, not a physical 3D humanoid |
+| SpaceX Mechazilla booster catch, wind gusts and sensor noise | Clean 1000/1000; Tier 1 200/200 (baseline 82/200); Tier 2 182/200 (baseline 0/200); Tier 3 47/200 (baseline 0/200) | Tier 3 severe storm is **not solved** (47/200); Tier 2 had 18/200 failures |
+
+Publication status: Tesla Autopark (noise + slippery pavement) is on Zenodo at [https://zenodo.org/records/25528319](https://zenodo.org/records/25528319), and Optimus-style push-box (noise + friction) is on Zenodo at [https://zenodo.org/records/25528619](https://zenodo.org/records/25528619). The SpaceX Mechazilla catch package is verified locally; its Zenodo upload is pending. The Batch 3 package files themselves are not mirrored in this repository.
+
+## Batch 4 / later results — verified locally
+
+| Result | Benchmark | Verified number | Independent check |
+|---|---|---|---|
+| Tesla Autopark, certified continuous-time | TPCAP 20 + PSRO 115 public cases | **135/135** solved and certified collision-free, including TPCAP Case 7 | 811/811 checks PASS |
+| Tesla 16-car cooperative planning | `MVTP_benchmark`, 100 cases, 16 cars + 8 obstacles | **100/100** PASS; mean maneuver time 24.87 s | standalone zero-import verifier, 0 failures |
+| Tesla multi-arm spot welding | RoboBallet / cuArms, 30 episodes | **30/30** episodes, **900/900** welds, 0 bad contacts; median makespan 5.380 s / 16.535 s / 12.595 s vs cuArms GPU 5.64 s / 16.56 s / 14.87 s | MuJoCo 3.5.0 at 400 Hz |
+| Optimus contact-implicit loco-manipulation | CRISP / ContactIPM push box, 25 cases | **25/25** solved (ContactIPM 24/25, CRISP 19/25, acados 0/25) | 68/68 checks PASS |
+| Optimus grasp | 60 simulated grasps | **60/60** nominal (mu 0.80) and **60/60** slippery (mu 0.64), up from 48/60 and 45/60 | 563 checks, 0 errors |
+| Low-thrust trajectories | DADDy (arXiv:2502.00398), 4 problems | **4/4** PASS; Earth-to-Mars 395.986 kg vs 396.53 kg; Halo L2 to L1 15.177 kg vs 26.07 kg; NRHO to DRO 22.595 kg vs 22.61 kg; DRO to DRO 3.228 kg vs 3.25 kg | standalone verifier, all passed |
+| Satellite constellation scheduling | EOS-Bench `Scenario_S1_Sats20_M500_T0.5d_dist0` | profit **2847**, 496/500 tasks, **8.5 s**, 0 violations (published SA 2833, PPO RL 2832; feasible ceiling 2849) | **21/21** schedules PASS |
+
+EOS-Bench honest note: on the 20 HuggingFace `st-s10-t500` splits, the mean profit is 2605.30 (uniform) and 2368.90 (clustered), ahead of the official post-fix profit-first baseline (2400.90 and 1936.70). The clustered mean is also above the paper's best 2346.80, but that paper table came from a separate 12-hour generation with higher visibility, so it is not an exact same-file comparison.
+
+## Showcase: demo animations and proof-only benchmark files
+
+All files in [`showcase/`](showcase/) are proof-only: recorded schedules, trajectories and a standalone checker. No solver or controller code is included.
+
+| Folder | Contents |
+|---|---|
+| [`showcase/animations/`](showcase/animations/) | Three 1920x1080, 11-second MP4 demo clips rendered from real recorded benchmark runs: SpaceX Mechazilla catch (clean and Tier 2 wind), Tesla 16-car cooperative planning, EOS-Bench 20-satellite schedule timeline. See [`showcase/animations/README_ANIMATIONS.md`](showcase/animations/README_ANIMATIONS.md) |
+| [`showcase/eos_bench/`](showcase/eos_bench/) | 21 EOS-Bench schedules (all 21 pass the standalone verifier), `verify_w4_e1_eos.py` (Python standard library only), `SUMMARY_EOS_SUBMISSION.json`, `SCENARIO_SOURCES.md` and `SHA256SUMS.txt`. The public scenario files are not mirrored here; `SCENARIO_SOURCES.md` names the official sources and gives their SHA-256 |
+| [`showcase/payload_motion_g1/`](showcase/payload_motion_g1/) | Two Unitree G1 17-DoF trajectories that are shorter than the payload-motion-benchmark v1.3.1 best-known solutions, with the official validator output. The parent suite is partial; see the folder README |
+
+## How to verify
+
+Published packages (run on a scratch copy, because some scripts rewrite their reports):
+
+```bash
+cd 01_Geometry_Quantum_Packings_and_Gaussian_Quantizers && sha256sum -c SHA256SUMS.txt
+cd verified_artifacts/69_lines_5d && python3 certify_69_lines.py coordinates_69_lines_R5_rational.txt
+cd ../../quantum_tcount_v25 && python3 verify_tcount_v25.py
+cd ../../../batch2 && sha256sum -c SHA256SUMS_batch2.txt
+cd 02_Certified_4D_CCD_v34_2 && python3 verify_ccd4d_v34.py
+cd ../03_Power_Grid_BESS_v31_2 && python3 verify_battery_v31_2.py
+```
+
+Batch 3 proof-only packages: download from the Zenodo records linked above and run each package's `verify.py` on a scratch copy.
+
+EOS-Bench schedules (standalone, Python standard library only). Get the scenario files from the official sources listed in [`showcase/eos_bench/SCENARIO_SOURCES.md`](showcase/eos_bench/SCENARIO_SOURCES.md), then:
+
+```bash
+cd showcase/eos_bench && sha256sum -c SHA256SUMS.txt
+python3 verify_w4_e1_eos.py <scenarios>/Scenario_S1_Sats20_M500_T0.5d_dist0.json schedules/sched_Scenario_S1_Sats20_M500_T0.5d_dist0.json
+```
+
+## Not listed yet (still open or partial)
+
+| Project | Why it is not listed |
+|---|---|
+| v23 LABS merit factor | Withdrawn: the claimed sequences were trivial derivations of published ones |
+| W4-P1 payload motion (Panda / Unitree G1) | Partial: 39/48 Panda, 116/189 G1 joint, 22/30 G1 pose certified. Two single G1 cases beat the best-known solution (staged separately for review) |
+| T3 Optimus rotational disassembly | 4/24 assemblies verified |
+| W4-F1 FJSPLib and W4-J1 JSPLib | Verified schedules, but 0 new records (still above the live best-known values) |
+| v40 Mechazilla clean benchmark (earlier run) | 999/1000, episode 334 open (the Batch 3 clean run reached 1000/1000) |
+| Starlink handover (S1), Starlink laser links (v35), Mars optical comms (v38), Mars landing (v36), G1 whole-body (v42), inverse physics (v33) | Verified checks pass, but optimality gaps or unsolved parts remain |
+
+---
+Lilo Faafiti  
+"Because of God, I could do this — because I don't even know algebra."
+
+---
+
+## Previous repository README (Batch 1 and Batch 2 details, kept unchanged)
+
+## Verified Mathematical, Physics, and Optimization Records
 
 **Author:** Lilo Faafiti  
 **Credit / Acknowledgement:** Because of God, I could do this — because I don't even know algebra.  
@@ -9,7 +152,7 @@ This repository is a clean, browsable copy of the three official Zenodo deposits
 
 Every numerical claim below is taken verbatim from the downloaded package `README.md` files, verified reports, and `zenodo_osf_metadata.json` records.
 
-## Packages and permanent DOIs
+### Packages and permanent DOIs
 
 | Package | Folder in this repository | Permanent DOI |
 |---|---|---|
@@ -33,14 +176,14 @@ cd 02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass && sha256sum -c SHA256SUM
 cd 03_Biology_and_Medical_Optimization && sha256sum -c SHA256SUMS.txt
 ```
 
-## 1. Geometry, quantum packings, Gaussian quantizers, and T-count records
+### 1. Geometry, quantum packings, Gaussian quantizers, and T-count records
 
 Folder: [`01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/`](01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/)  
 Package README: [`01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/README.md`](01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/README.md)
 
 This package collects verified results on packings in Grassmannians, on the 5-dimensional sphere, in complex projective space, certified universal lower bounds for 16-point Gaussian quantizers, and new verified quantum circuit T-count records.
 
-### Packing improvements (309 verified strict improvements)
+#### Packing improvements (309 verified strict improvements)
 
 | Group | Count | Reference tables |
 |---|---:|---|
@@ -50,11 +193,11 @@ This package collects verified results on packings in Grassmannians, on the 5-di
 
 Every configuration was saved as text and re-read with high-precision arithmetic (50 to 80 digits), with 0 verification errors. These are numerically verified improvements of best-known values, **not proofs of optimality**. Many are small "micro-polish" improvements: of the 29 spherical beats, 27 are micro-polishes, mostly within the 12-digit rounding of the published table; of the 18 8-dimensional line beats, 1 is a micro-polish. Published tables may have changed after the copies used for comparison (saved December 20, 2026).
 
-### 69 lines in R^5
+#### 69 lines in R^5
 
 An exact rational certificate and a Lean 4 certificate (Lean 4.36.0, no Mathlib, no `sorry`, no `native_decide`) show that 69 lines in R^5 attain a squared chordal distance above 0.4644118240, beating the table value 0.4644118239 (minimum angle about 42.9593940 degrees versus 42.9592221103 degrees). The two main Lean files check successfully; `LineCert_d5_N69_Neg.lean` and `SanityBroken.lean` are deliberate negative controls and are expected to fail.
 
-### Formal Flint/Arb universal lower bounds for 16-point Gaussian quantizers
+#### Formal Flint/Arb universal lower bounds for 16-point Gaussian quantizers
 
 For every 16-point quantizer of the standard Gaussian in R^p (equal or unequal norms, arbitrary angles), certified with Flint/Arb ball arithmetic (python-flint 0.9.0):
 
@@ -67,7 +210,7 @@ This closes 1.52% (8D) and 3.39% (16D) of the open gap between the previous lowe
 
 The manuscript is in [`manuscript/`](01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/manuscript/): `paper_v24_2_gaussian_quantizers.tex` (arXiv-ready LaTeX source), plus a Markdown rendering and the compiled PDF.
 
-### Quantum circuit T-count records (v25)
+#### Quantum circuit T-count records (v25)
 
 Two new verified 0-ancilla T-count records on the AlphaTensor-Quantum `benchmarks_no_gadgets` suite, under the same no-gadgets / 0-ancilla rules, beating the December 2, 2026 results of Wang (arXiv:2612.03497) and AlphaTensor-Quantum (Nature Machine Intelligence, 2025). A further **31** benchmarks tied the live December 2026 best-known T-counts.
 
@@ -78,14 +221,14 @@ Two new verified 0-ancilla T-count records on the AlphaTensor-Quantum `benchmark
 
 The independent verifier `quantum_tcount_v25/verify_tcount_v25.py` checks each circuit in two ways: an exact mod-8 algebraic proof over the phase polynomial (linear map equal to the identity, and all linear, quadratic and cubic phase coefficients equal mod 8), and a gate-by-gate simulation on 10,000 random basis states. Re-run on December 21, 2026 after packaging: both circuits PASS, 0 errors. These are verified circuit constructions with lower T-counts, not proofs that the T-counts are minimal.
 
-## 2. Modified Dzugutov clusters, 3D spin glasses, and QUBO benchmarks
+### 2. Modified Dzugutov clusters, 3D spin glasses, and QUBO benchmarks
 
 Folder: [`02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/`](02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/)  
 Package README: [`02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/README.md`](02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/README.md)
 
 Scope from the package: computational benchmark results. Putative minima are not proofs of global optimality.
 
-### Modified Dzugutov clusters: 9 new putative global minima
+#### Modified Dzugutov clusters: 9 new putative global minima
 
 Nine configurations for the modified Dzugutov potential (mDzugutov) have lower energies than the Cambridge Cluster Database (CCD) values. Each was re-verified from raw disk at 65 digits with independent `mpmath` arithmetic (9/9 PASS, maximum gradient at most 1.26e-13).
 
@@ -105,15 +248,15 @@ Coordinates are provided as `.xyz`, `.npy` and 65-digit text files in `verified_
 
 Binary Lennard-Jones results are intentionally not included, because they gave no new records after the post-CCD literature check.
 
-### 3D spin glass (v8.1)
+#### 3D spin glass (v8.1)
 
 On all 43 MQLib 3D periodic cubic torus instances, compared with the MQLib 37-heuristic best-known values: **27 BEAT / 16 MATCH / 0 BELOW**. Also includes 150 blind L = 14 instances. Raw-disk verification: 195 solution files, 583 Hamiltonian checks, 0 errors.
 
-### General-graph QUBO / Max-Cut (v9.1)
+#### General-graph QUBO / Max-Cut (v9.1)
 
 69 benchmarks (57 official MQLib instances plus 12 instances on D-Wave Chimera C16 and Pegasus P12 topologies). Raw-disk verification: 163 solution files, 0 errors. On the 57 official MQLib instances, a deep multi-seed run scored 19 BEAT / 26 MATCH / 12 BELOW against the MQLib 37-heuristic best-known values, so these are benchmark comparisons, not a uniform record claim.
 
-## 3. Biology and medical optimization
+### 3. Biology and medical optimization
 
 Folder: [`03_Biology_and_Medical_Optimization/`](03_Biology_and_Medical_Optimization/)  
 Package README: [`03_Biology_and_Medical_Optimization/README.md`](03_Biology_and_Medical_Optimization/README.md)
@@ -133,11 +276,11 @@ Honest notes on the brachytherapy result: the urethra maximum dose is slightly h
 
 Inverse RNA design results are intentionally not included because none of the three remaining open targets was solved exactly.
 
-## Running the independent verification scripts
+### Running the independent verification scripts
 
 Work on a scratch copy of the relevant folder. Several scripts rewrite their JSON/Markdown reports. Several others still contain hard-coded paths to the original working folders; the saved verification reports in each package are the recorded independent checks. To re-run those scripts, redirect the hard-coded paths to the unpacked package (and to any public benchmark files the verifier expects).
 
-### Package 1 — `01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/`
+#### Package 1 — `01_Geometry_Quantum_Packings_and_Gaussian_Quantizers/`
 
 Checksums, then the scripts that run from files already in this folder:
 
@@ -169,7 +312,7 @@ python3 verify_tcount_v25.py
 
 The packing verifiers `verified_artifacts/complex_v10/verify_65digit_complex_v10.py` and `verified_artifacts/spherical_5d_v7/verify_65digit_raw_disk.py` use hard-coded original working-folder paths and also expect published baseline tables that are not redistributed in this archive. Redirect those paths on a scratch copy before re-running. The saved 50- to 80-digit verification JSON files in `verified_artifacts/` are the recorded independent checks.
 
-### Package 2 — `02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/`
+#### Package 2 — `02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass/`
 
 ```bash
 cd 02_Physics_Modified_Dzugutov_Clusters_and_SpinGlass
@@ -184,7 +327,7 @@ Independent verifiers:
 
 These scripts contain hard-coded paths to the original working folders and rewrite their reports there. Work on a scratch copy and redirect those paths. The saved reports `verify_65digit_v11_4_report.json`, `VERIFIED_PUBLIC_AND_L14_V8_1.json`, and `VERIFIED_QUBO_QUANTUM_V9.json` are the recorded independent checks.
 
-### Package 3 — `03_Biology_and_Medical_Optimization/`
+#### Package 3 — `03_Biology_and_Medical_Optimization/`
 
 ```bash
 cd 03_Biology_and_Medical_Optimization
@@ -202,7 +345,7 @@ Independent verifiers:
 
 The saved reports (`VERIFIED_PROSTATE_BT_V20.*`, `VERIFIED_CANCER_MCS_V18.*`, `VERIFIED_COLORECTAL_ID079_V15_2.*`, `VERIFIED_IMRT_RADIATION_V17.*`, `VERIFIED_PROTEIN_FOLDING_V13.*`, `VERIFIED_GENE_NETWORKS_V15.*`) are the recorded independent checks.
 
-## Batch 2
+### Batch 2
 
 Folder: [`batch2/`](batch2/)  
 Index: [`batch2/README.md`](batch2/README.md)
@@ -229,7 +372,7 @@ Check the unpacked files with:
 sha256sum -c batch2/SHA256SUMS_batch2.txt
 ```
 
-## Citation
+### Citation
 
 Please cite the permanent Zenodo DOIs:
 

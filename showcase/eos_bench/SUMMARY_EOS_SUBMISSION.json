@@ -1,0 +1,237 @@
+{
+ "title": "EOS-Bench multi-satellite scheduling - verified schedules (proof-only submission draft)",
+ "author": "Lilo Faafiti",
+ "credit": "Because of God, I could do this \u2014 because I don't even know algebra.",
+ "status": "DRAFT for Sir's review - UNTESTED IDEA - nothing submitted",
+ "benchmark": "Ethan19YQ/EOS-Bench, commit ffdad30, post-75f8c0f Standard-Agility rules",
+ "reverified_on": "2026-12-22 with verify_w4_e1_eos.py (Python standard library only)",
+ "schedules_passed": 21,
+ "schedules_total": 21,
+ "headline_S1_20sat_500task": {
+  "TP": 2847.0,
+  "tasks": "496/500",
+  "runtime_s": 8.5,
+  "violations": 0,
+  "published_docs_SA_c3_sa_p1": 2833.0,
+  "published_docs_PPO_c4_ppo": 2832.0,
+  "feasible_upper_bound_visible_tasks": 2849.0
+ },
+ "hf_s10_dist0_uniform_mean_TP": 2605.3,
+ "hf_s10_dist1_clustered_mean_TP": 2368.9,
+ "official_profit_first_same_files_mean_TP": {
+  "dist0": 2400.9,
+  "dist1": 1936.7
+ },
+ "per_schedule": [
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p10_seed298823398_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p10_seed298823398_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 468,
+   "total": 500,
+   "TP": 2668.0,
+   "TCR": 0.936,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p1_seed1880865215_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p1_seed1880865215_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 465,
+   "total": 500,
+   "TP": 2573.0,
+   "TCR": 0.93,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p2_seed53834293_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p2_seed53834293_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 469,
+   "total": 500,
+   "TP": 2591.0,
+   "TCR": 0.938,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p3_seed1695614386_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p3_seed1695614386_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 466,
+   "total": 500,
+   "TP": 2692.0,
+   "TCR": 0.932,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p4_seed787615345_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p4_seed787615345_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 465,
+   "total": 500,
+   "TP": 2573.0,
+   "TCR": 0.93,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p5_seed509672689_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p5_seed509672689_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 465,
+   "total": 500,
+   "TP": 2576.0,
+   "TCR": 0.93,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p6_seed1047772708_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p6_seed1047772708_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 458,
+   "total": 500,
+   "TP": 2544.0,
+   "TCR": 0.916,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p7_seed69532047_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p7_seed69532047_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 464,
+   "total": 500,
+   "TP": 2634.0,
+   "TCR": 0.928,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p8_seed478740494_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p8_seed478740494_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 458,
+   "total": 500,
+   "TP": 2528.0,
+   "TCR": 0.916,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist0_p9_seed1703266989_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist0_p9_seed1703266989_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 464,
+   "total": 500,
+   "TP": 2674.0,
+   "TCR": 0.928,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p10_seed298823398_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p10_seed298823398_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 416,
+   "total": 500,
+   "TP": 2370.0,
+   "TCR": 0.832,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p1_seed1880865215_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p1_seed1880865215_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 403,
+   "total": 500,
+   "TP": 2308.0,
+   "TCR": 0.806,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p2_seed53834293_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p2_seed53834293_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 410,
+   "total": 500,
+   "TP": 2382.0,
+   "TCR": 0.82,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p3_seed1695614386_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p3_seed1695614386_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 394,
+   "total": 500,
+   "TP": 2340.0,
+   "TCR": 0.788,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p4_seed787615345_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p4_seed787615345_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 414,
+   "total": 500,
+   "TP": 2447.0,
+   "TCR": 0.828,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p5_seed509672689_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p5_seed509672689_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 403,
+   "total": 500,
+   "TP": 2385.0,
+   "TCR": 0.806,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p6_seed1047772708_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p6_seed1047772708_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 417,
+   "total": 500,
+   "TP": 2378.0,
+   "TCR": 0.834,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p7_seed69532047_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p7_seed69532047_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 407,
+   "total": 500,
+   "TP": 2310.0,
+   "TCR": 0.814,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p8_seed478740494_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p8_seed478740494_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 405,
+   "total": 500,
+   "TP": 2325.0,
+   "TCR": 0.81,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Sats10_M500_T0.5d_dist1_p9_seed1703266989_Standard-Capacity.json",
+   "scenario": "Sats10_M500_T0.5d_dist1_p9_seed1703266989_Standard-Capacity.json",
+   "passed": true,
+   "assigned": 403,
+   "total": 500,
+   "TP": 2444.0,
+   "TCR": 0.806,
+   "errors": 0
+  },
+  {
+   "schedule": "sched_Scenario_S1_Sats20_M500_T0.5d_dist0.json",
+   "scenario": "Scenario_S1_Sats20_M500_T0.5d_dist0.json",
+   "passed": true,
+   "assigned": 496,
+   "total": 500,
+   "TP": 2847.0,
+   "TCR": 0.992,
+   "errors": 0
+  }
+ ]
+}
